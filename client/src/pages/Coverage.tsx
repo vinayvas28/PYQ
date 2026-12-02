@@ -1,0 +1,38 @@
+import { useApi } from '../hooks';
+
+type Row = { year: number; paper: string; totalInSource: number; extracted: number; verified: number; official: number; independent: number; awaitingVerification: number; disputed: number; classified: number; withExtractionNotes: number; explained: number; reconciled: boolean; questionPaper?: string; answerKey: string | null };
+
+export default function Coverage() {
+  const { data, error } = useApi<Row[]>('/coverage');
+  if (error) return <p role="alert" className="text-wrong">{error}</p>;
+  if (!data) return <p className="text-muted" role="status">Loading…</p>;
+  const years = Array.from({ length: 11 }, (_, i) => 2016 + i);
+  return (
+    <div className="mx-auto max-w-6xl">
+      <h1 className="h1">Research coverage</h1>
+      <p className="mt-1 max-w-3xl text-sm text-muted">How much of each original Paper I is in the bank. A year counts as complete only when the extracted count matches the source paper. Full source notes are in RESEARCH_SOURCES.md.</p>
+      <div className="panel mt-6 overflow-x-auto">
+        <table className="w-full text-sm">
+          <thead className="border-b border-line text-left text-muted">
+            <tr>{['Year', 'In source paper', 'Extracted', 'Verified answers', 'Awaiting verification', 'Disputed / dropped', 'Classified', 'Explained', 'Extraction notes', 'Status', 'Sources'].map(h => <th key={h} className="p-3 font-medium">{h}</th>)}</tr>
+          </thead>
+          <tbody className="divide-y divide-line tabular-nums">
+            {years.map(y => {
+              const r = data.find(d => d.year === y);
+              if (!r) return <tr key={y}><td className="p-3 font-semibold">{y}</td><td colSpan={10} className="p-3 text-muted">Not imported yet</td></tr>;
+              return (
+                <tr key={y}>
+                  <td className="p-3 font-semibold">{y}</td><td className="p-3">{r.totalInSource}</td><td className="p-3">{r.extracted}</td>
+                  <td className="p-3">{r.verified} <span className="text-xs text-muted">({r.official} official)</span></td>
+                  <td className="p-3">{r.awaitingVerification}</td><td className="p-3">{r.disputed}</td><td className="p-3">{r.classified}</td><td className="p-3">{r.explained}</td><td className="p-3">{r.withExtractionNotes}</td>
+                  <td className="p-3">{r.reconciled ? <span className="text-correct">Complete</span> : <span className="text-brass">{r.totalInSource - r.extracted} missing</span>}</td>
+                  <td className="p-3 whitespace-nowrap">{r.questionPaper && <a className="underline" href={r.questionPaper} target="_blank" rel="noreferrer">Paper</a>}{r.answerKey && <> · <a className="underline" href={r.answerKey} target="_blank" rel="noreferrer">Key</a></>}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}

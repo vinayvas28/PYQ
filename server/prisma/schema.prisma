@@ -1,0 +1,258 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum VerificationStatus {
+  OFFICIALLY_VERIFIED    // matches official UPSC answer key
+  INDEPENDENTLY_VERIFIED // no official key; answer cross-checked against authoritative references
+  NEEDS_REVIEW           // answer unknown / not yet checked / extraction uncertain
+  DISPUTED               // sources conflict, or UPSC dropped the question
+}
+
+enum SourceKind {
+  QUESTION_PAPER
+  ANSWER_KEY
+  NOTICE
+  OTHER
+}
+
+enum OptionLetter {
+  A
+  B
+  C
+  D
+}
+
+model User {
+  id        Int                 @id @default(autoincrement())
+  name      String              @default("Me")
+  createdAt DateTime            @default(now())
+  attempts  Attempt[]
+  states    UserQuestionState[]
+  mocks     MockAttempt[]
+}
+
+model Subject {
+  id       Int       @id @default(autoincrement())
+  slug     String    @unique
+  name     String
+  order    Int       @default(0)
+  chapters Chapter[]
+}
+
+model Chapter {
+  id        Int     @id @default(autoincrement())
+  subjectId Int
+  subject   Subject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  slug      String
+  name      String
+  order     Int     @default(0)
+  topics    Topic[]
+
+  @@unique([subjectId, slug])
+}
+
+model Topic {
+  id        Int             @id @default(autoincrement())
+  chapterId Int
+  chapter   Chapter         @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  slug      String
+  name      String
+  order     Int             @default(0)
+  questions QuestionTopic[]
+
+  @@unique([chapterId, slug])
+}
+
+/// One physical document (UPSC PDF, archived copy, notice) a question or answer came from.
+model SourceDocument {
+  id         Int        @id @default(autoincrement())
+  year       Int
+  kind       SourceKind
+  title      String
+  url        String     // original URL (upsc.gov.in where possible)
+  archiveUrl String?    // Wayback copy actually downloaded, if any
+  localPath  String?    // research/sources/... relative to repo root
+  sha256     String?
+  isOfficial Boolean    @default(false)
+  series     String?    // booklet series (A/B/C/D) for papers and keys
+  createdAt  DateTime   @default(now())
+
+  papersAsQuestionPaper ExamPaper[] @relation("qp")
+  papersAsAnswerKey     ExamPaper[] @relation("ak")
+
+  @@unique([url])
+}
+
+/// One sitting of Paper I in one year, with its own marking scheme (never hardcoded app-wide).
+model ExamPaper {
+  id                   Int             @id @default(autoincrement())
+  year                 Int
+  paper                String          @default("I")
+  title                String          @default("General Ability and Intelligence")
+  totalQuestions       Int             // as printed on the source paper
+  maxMarks             Float
+  durationMinutes      Int             @default(120)
+  negativeMarkFraction Float           // fraction of a question's marks deducted per wrong answer
+  series               String?         // booklet series the stored numbering follows
+  questionPaperId      Int?
+  questionPaper        SourceDocument? @relation("qp", fields: [questionPaperId], references: [id])
+  answerKeyId          Int?
+  answerKey            SourceDocument? @relation("ak", fields: [answerKeyId], references: [id])
+  notes                String?
+  questions            Question[]
+
+  @@unique([year, paper])
+}
+
+model Question {
+  id                     Int                @id @default(autoincrement())
+  examPaperId            Int
+  examPaper              ExamPaper          @relation(fields: [examPaperId], references: [id], onDelete: Restrict)
+  year                   Int
+  originalQuestionNumber Int
+  questionText           String
+  optionA                String
+  optionB                String
+  optionC                String
+  optionD                String
+  correctOption          OptionLetter?      // null when unknown or dropped
+  isDropped              Boolean            @default(false) // dropped by UPSC in final key
+  explanation            String?            // null = explanation pending
+  answerSource           String?
+  verificationStatus     VerificationStatus @default(NEEDS_REVIEW)
+  language               String             @default("en")
+  extractionNotes        String?            // OCR doubts, figures not reproducible, etc.
+  hasFigure              Boolean            @default(false)
+  createdAt              DateTime           @default(now())
+  updatedAt              DateTime           @updatedAt
+
+  topics        QuestionTopic[]
+  verifications AnswerVerification[]
+  attempts      Attempt[]
+  states        UserQuestionState[]
+  reports       ErrorReport[]
+  mockItems     MockTestQuestion[]
+
+  @@unique([examPaperId, originalQuestionNumber])
+  @@index([year])
+  @@index([verificationStatus])
+}
+
+/// Multi-tagging. Exactly one row per question should have isPrimary = true.
+model QuestionTopic {
+  questionId Int
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  topicId    Int
+  topic      Topic    @relation(fields: [topicId], references: [id], onDelete: Restrict)
+  isPrimary  Boolean  @default(false)
+
+  @@id([questionId, topicId])
+  @@index([topicId])
+}
+
+/// Append-only audit trail of every answer check / change.
+model AnswerVerification {
+  id         Int                @id @default(autoincrement())
+  questionId Int
+  question   Question           @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  answer     OptionLetter?
+  status     VerificationStatus
+  method     String             // e.g. "official-key", "reference-check", "manual-edit"
+  source     String?
+  notes      String?
+  createdAt  DateTime           @default(now())
+
+  @@index([questionId])
+}
+
+/// Every attempt is kept forever (never overwritten).
+model Attempt {
+  id             Int           @id @default(autoincrement())
+  userId         Int
+  user           User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  questionId     Int
+  question       Question      @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  selectedOption OptionLetter?
+  isCorrect      Boolean?      // null when the question has no known answer
+  revealed       Boolean       @default(true)
+  timeSpentSec   Int?
+  mode           String?       // practice mode name
+  mockAttemptId  Int?
+  createdAt      DateTime      @default(now())
+
+  @@index([userId, questionId])
+  @@index([userId, createdAt])
+}
+
+/// Latest-result snapshot + flags, one row per user/question.
+model UserQuestionState {
+  userId            Int
+  user              User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  questionId        Int
+  question          Question  @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  attemptsCount     Int       @default(0)
+  correctCount      Int       @default(0)
+  lastSelected      OptionLetter?
+  lastIsCorrect     Boolean?
+  lastAttemptAt     DateTime?
+  bookmarked        Boolean   @default(false)
+  markedForRevision Boolean   @default(false)
+  markedForReview   Boolean   @default(false)
+  draftSelected     OptionLetter? // selected but not yet revealed
+
+  @@id([userId, questionId])
+  @@index([userId, lastIsCorrect])
+}
+
+model ErrorReport {
+  id         Int      @id @default(autoincrement())
+  questionId Int
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  message    String
+  resolved   Boolean  @default(false)
+  createdAt  DateTime @default(now())
+}
+
+model MockTest {
+  id                   Int                @id @default(autoincrement())
+  title                String
+  year                 Int?               // null = mixed-year mock
+  durationMinutes      Int
+  marksPerQuestion     Float
+  negativeMarkFraction Float
+  createdAt            DateTime           @default(now())
+  questions            MockTestQuestion[]
+  attempts             MockAttempt[]
+}
+
+model MockTestQuestion {
+  mockTestId Int
+  mockTest   MockTest @relation(fields: [mockTestId], references: [id], onDelete: Cascade)
+  questionId Int
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Restrict)
+  position   Int
+
+  @@id([mockTestId, questionId])
+  @@unique([mockTestId, position])
+}
+
+model MockAttempt {
+  id          Int       @id @default(autoincrement())
+  userId      Int
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  mockTestId  Int
+  mockTest    MockTest  @relation(fields: [mockTestId], references: [id], onDelete: Cascade)
+  startedAt   DateTime  @default(now())
+  submittedAt DateTime?
+  responses   Json      @default("{}") // { [questionId]: { selected?: "A"|"B"|"C"|"D", review?: boolean } }
+  score       Float?
+  correct     Int?
+  incorrect   Int?
+  unanswered  Int?
+}

@@ -1,0 +1,12 @@
+{
+ "year": 2024, "paper": "I", "totalQuestions": 125, "maxMarks": 250, "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333, "series": "A",
+ "notes": "Booklet Series A (KSCB-A-GAI). Marking per instruction 10 on the booklet cover: one-third of the marks of a question deducted for each wrong answer.",
+ "questionPaper": {
+  "title": "UPSC CAPF (ACs) Examination 2024, Paper I: General Ability and Intelligence (Series A)",
+  "url": "https://upsc.gov.in/sites/default/files/QP_CAPF_2024_GEN-ABILITY-AND-INTELLI_05082024.pdf",
+  "archiveUrl": "https://web.archive.org/web/2026id_/https://upsc.gov.in/sites/default/files/QP_CAPF_2024_GEN-ABILITY-AND-INTELLI_05082024.pdf",
+  "localPath": "research/sources/upsc/2024_paper1.pdf", "isOfficial": true, "series": "A"
+ },
+ "answerKey": null
+}

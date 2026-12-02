@@ -1,0 +1,15 @@
+# local-name  original-url   (fetched directly if live, else via Wayback "id_" raw capture)
+2016_answerkey.pdf http://www.upsc.gov.in/sites/default/files/AnsKey_CAPFACs_Exam_20160001.pdf
+2017_answerkey.pdf http://www.upsc.gov.in/sites/default/files/AnsKey-CAPF-2017.pdf
+2018_paper1.pdf http://www.upsc.gov.in/sites/default/files/CAPF-2018-GENERAL-ABILITY.pdf
+2019_paper1.pdf https://upsc.gov.in/sites/default/files/QP-CAPF-19-GEA.pdf
+2019_answerkey.pdf https://upsc.gov.in/sites/default/files/AnsKey-CAPF-2019-270922.pdf
+2020_paper1.pdf https://upsc.gov.in/sites/default/files/QP-CAPF-20-Gen_Ability_Intelligence.pdf
+2020_answerkey.pdf https://upsc.gov.in/sites/default/files/AnsKey-CAPF-2020-040322.pdf
+2022_paper1.pdf https://www.upsc.gov.in/sites/default/files/QP-CAPF-22-GAI-080822.pdf
+2022_answerkey.pdf https://www.upsc.gov.in/sites/default/files/AnsKey-CAPF-2022-130923.pdf
+2023_paper1.pdf https://upsc.gov.in/sites/default/files/QP_CAPF_2023_GAI_07082023.pdf
+2023_answerkey.pdf https://upsc.gov.in/sites/default/files/AnsKey-CAPF-AC-2023-GAT-090724.pdf
+2024_paper1.pdf https://upsc.gov.in/sites/default/files/QP_CAPF_2024_GEN-ABILITY-AND-INTELLI_05082024.pdf
+2025_answerkey.pdf https://www.upsc.gov.in/sites/default/files/AnsKey-CAPFACs-Exam-2025-GAI-110826.pdf
+2026_paper1.pdf https://www.upsc.gov.in/uploads/2026/07/QP-CAPF-Exam-2026-GENERAL-ABILITY-AND-INTELLIGENCE-200726.pdf

@@ -1,0 +1,26 @@
+{
+ "year": 2022,
+ "paper": "I",
+ "totalQuestions": 125,
+ "maxMarks": 250,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "Booklet Series A (JDFG-U-PFT). Marking per booklet instruction 10: one-third of a question's marks deducted per wrong answer. Final key: 1 item dropped (Q40), 124 taken for scoring.",
+ "questionPaper": {
+  "title": "UPSC CAPF (ACs) Examination 2022, Paper I: General Ability and Intelligence (Series A)",
+  "url": "https://www.upsc.gov.in/sites/default/files/QP-CAPF-22-GAI-080822.pdf",
+  "archiveUrl": "https://web.archive.org/web/20230202221053id_/https://www.upsc.gov.in/sites/default/files/QP-CAPF-22-GAI-080822.pdf",
+  "localPath": "research/sources/upsc/2022_paper1.pdf",
+  "isOfficial": true,
+  "series": "A"
+ },
+ "answerKey": {
+  "title": "UPSC final answer key, CAPF (ACs) Examination 2022, General Ability and Intelligence (Series A)",
+  "url": "https://www.upsc.gov.in/sites/default/files/AnsKey-CAPF-2022-130923.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/upsc/2022_answerkey.pdf",
+  "isOfficial": true,
+  "series": "A"
+ }
+}

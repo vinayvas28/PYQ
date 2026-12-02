@@ -1,0 +1,2567 @@
+{
+ "year": 2022,
+ "paper": "I",
+ "totalQuestions": 125,
+ "maxMarks": 250,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "Booklet Series A (JDFG-U-PFT). Marking per booklet instruction 10: one-third of a question's marks deducted per wrong answer. Final key: 1 item dropped (Q40), 124 taken for scoring.",
+ "questionPaper": {
+  "title": "UPSC CAPF (ACs) Examination 2022, Paper I: General Ability and Intelligence (Series A)",
+  "url": "https://www.upsc.gov.in/sites/default/files/QP-CAPF-22-GAI-080822.pdf",
+  "archiveUrl": "https://web.archive.org/web/20230202221053id_/https://www.upsc.gov.in/sites/default/files/QP-CAPF-22-GAI-080822.pdf",
+  "localPath": "research/sources/upsc/2022_paper1.pdf",
+  "isOfficial": true,
+  "series": "A",
+  "sha256": "2a77cdf144fdb94b38edc291c1cf91ed5d16a6fa290bf3a8156d29c791c0aa74"
+ },
+ "answerKey": {
+  "title": "UPSC final answer key, CAPF (ACs) Examination 2022, General Ability and Intelligence (Series A)",
+  "url": "https://www.upsc.gov.in/sites/default/files/AnsKey-CAPF-2022-130923.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/upsc/2022_answerkey.pdf",
+  "isOfficial": true,
+  "series": "A",
+  "sha256": "4efe2ed0b62e7c1a59475a613474d0fb415f8fdc8a3fcfee85a8dc44cea32565"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "text": "Which one of the following is the difference of the sum of cubes of first ten natural numbers and the sum of squares of first ten natural numbers?",
+   "options": {
+    "A": "2400",
+    "B": "2640",
+    "C": "2880",
+    "D": "2000"
+   },
+   "topics": [
+    "gma/quant/number-system"
+   ],
+   "explanation": "Sum of cubes = (10·11/2)² = 3025; sum of squares = 10·11·21/6 = 385; difference = 2640.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 2,
+   "text": "A person buys an item from a shop for which the shopkeeper offers a discount of 10% on the marked price. The person pays using an e-wallet which gives 10% cash back. Which one of the following is the value of effective discount?",
+   "options": {
+    "A": "20%",
+    "B": "18%",
+    "C": "19%",
+    "D": "21%"
+   },
+   "topics": [
+    "gma/quant/profit-and-loss",
+    "gma/quant/percentage"
+   ],
+   "explanation": "The buyer finally pays 0.9 × 0.9 = 0.81 of the marked price, an effective discount of 19%.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 3,
+   "text": "A solid spherical ball made of iron is melted and two new balls are made whose diameters are in the ratio of 1: 2. The ratio of the volume of the smaller new ball to the original ball is",
+   "options": {
+    "A": "1 : 3",
+    "B": "1 : 5",
+    "C": "2 : 9",
+    "D": "1 : 9"
+   },
+   "topics": [
+    "gma/quant/mensuration"
+   ],
+   "explanation": "Volumes go as the cube of the diameter, so the new balls are in the ratio 1 : 8. Together they equal the original (9 parts), so smaller : original = 1 : 9.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 4,
+   "text": "Suppose a bank gives an interest of 10% per annum compounded annually for a fixed deposit for a period of two years. What should be the simple interest rate per annum if the maturity amount after two years is to remain the same?",
+   "options": {
+    "A": "10%",
+    "B": "10·5%",
+    "C": "11%",
+    "D": "12%"
+   },
+   "topics": [
+    "gma/quant/simple-and-compound-interest"
+   ],
+   "explanation": "Compound: 1.1² = 1.21, i.e. 21% interest in two years. Simple interest needs 2r = 21%, so r = 10.5%.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 5,
+   "text": "A runner's average speed reduces by 25% every hour. If he runs 16 km in the first hour and he runs for 3 hours, then what is his overall average speed?",
+   "options": {
+    "A": "12 km/hr",
+    "B": "12·33 km/hr",
+    "C": "10·33 km/hr",
+    "D": "13 km/hr"
+   },
+   "topics": [
+    "gma/quant/time-speed-and-distance"
+   ],
+   "explanation": "Distances: 16 + 12 + 9 = 37 km in 3 hours, average ≈ 12.33 km/h.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 6,
+   "text": "Trough and ridge are",
+   "options": {
+    "A": "elongated area of low pressure and of high pressure respectively",
+    "B": "elongated areas of low pressure",
+    "C": "elongated areas of high pressure",
+    "D": "elongated area of high pressure and of low pressure respectively"
+   },
+   "topics": [
+    "geography/climatology/winds-and-pressure-belts"
+   ],
+   "explanation": "A trough is an elongated region of low pressure; a ridge is an elongated region of high pressure.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 7,
+   "text": "The boundary layer of the forest at which the energy exchange occurs and some insolation is returned directly to space is",
+   "options": {
+    "A": "forest floor",
+    "B": "forest soil",
+    "C": "forest canopy",
+    "D": "forest litter"
+   },
+   "topics": [
+    "environment/ecology/ecosystems"
+   ],
+   "explanation": "The canopy is the forest's upper surface, where most radiation is absorbed and exchanged and part of the sunlight is reflected back to space.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 8,
+   "text": "The organisms that prefer high salt concentration habitats refer to as",
+   "options": {
+    "A": "alkaliphiles",
+    "B": "calcifuges",
+    "C": "halophiles",
+    "D": "nitrophiles"
+   },
+   "topics": [
+    "environment/ecology/ecosystems",
+    "biology/microbiology/bacteria"
+   ],
+   "explanation": "Halophiles ('salt-loving') thrive in high salt concentrations, e.g. halobacteria in salt pans.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 9,
+   "text": "Which one of the following is not an operating system?",
+   "options": {
+    "A": "MS-Windows",
+    "B": "Linux",
+    "C": "Ubuntu",
+    "D": "MS-Excel"
+   },
+   "topics": [
+    "scitech/it/computers-and-internet"
+   ],
+   "explanation": "MS-Excel is a spreadsheet application; Windows, Linux and Ubuntu (a Linux distribution) are operating systems.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 10,
+   "text": "Which one of the following protocols is not an application layer of the TCP/IP model?",
+   "options": {
+    "A": "FTP",
+    "B": "HTTP",
+    "C": "DNS",
+    "D": "IP"
+   },
+   "topics": [
+    "scitech/it/computers-and-internet"
+   ],
+   "explanation": "IP works at the internet (network) layer; FTP, HTTP and DNS are application-layer protocols.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 11,
+   "text": "Which one of the following is a semi-conductor device that is used to increase the power of the incoming signals by preserving the shape of the original signal?",
+   "options": {
+    "A": "Register",
+    "B": "Transistor",
+    "C": "Flip-flop",
+    "D": "Diode"
+   },
+   "topics": [
+    "physics/modern/semiconductors-and-electronics"
+   ],
+   "explanation": "A transistor can act as an amplifier, giving a larger output signal of the same shape.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 12,
+   "text": "Which of the following combinations correctly represents the genetic materials in prokaryotes and eukaryotes respectively?",
+   "options": {
+    "A": "Nucleoid and Chromatin",
+    "B": "Chromatin and Nucleoid",
+    "C": "Nucleoid and Nucleolus",
+    "D": "Nucleolus and Chromatin"
+   },
+   "topics": [
+    "biology/cell/cell-structure"
+   ],
+   "explanation": "Prokaryotic DNA lies in an unbounded nucleoid; eukaryotic DNA is packed with histones as chromatin inside the nucleus.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 13,
+   "text": "Lysosomes are sacs of the cell filled with digestive enzymes. These digestive enzymes are synthesized by",
+   "options": {
+    "A": "Golgi bodies",
+    "B": "smooth endoplasmic reticulum",
+    "C": "rough endoplasmic reticulum",
+    "D": "lysosome itself"
+   },
+   "topics": [
+    "biology/cell/cell-organelles"
+   ],
+   "explanation": "Lysosomal enzymes are proteins made on the ribosomes of the rough ER; the Golgi then packages them into lysosomes.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 14,
+   "text": "Which of the following best represents the cells of a meristem of plant?",
+   "options": {
+    "A": "Dense cytoplasm, thin cell wall, large nuclei and absence of vacuoles",
+    "B": "Dense cytoplasm, thin cell wall, large nuclei and large vacuoles",
+    "C": "Dense cytoplasm, thin cell wall, small nuclei and absence of vacuoles",
+    "D": "Dense cytoplasm, thick cell wall, small nuclei and large vacuoles"
+   },
+   "topics": [
+    "biology/plants/plant-structure"
+   ],
+   "explanation": "Meristematic cells divide actively: they have dense cytoplasm, thin cellulose walls, prominent nuclei and no (or tiny) vacuoles.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 15,
+   "text": "Which one of the following animals has a four-chambered heart?",
+   "options": {
+    "A": "King cobra",
+    "B": "Turtle",
+    "C": "Chameleon",
+    "D": "Crocodile"
+   },
+   "topics": [
+    "biology/classification/animal-kingdom"
+   ],
+   "explanation": "Most reptiles have a three-chambered heart with a partly divided ventricle; crocodilians have a fully four-chambered heart.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 16,
+   "text": "One way of incorporating desired characters into crop varieties is hybridization. In this process, there is crossing between genetically dissimilar plants. Which one of the following crossings will not refer to hybridization?",
+   "options": {
+    "A": "Intervarietal",
+    "B": "Interspecific",
+    "C": "Intergenic",
+    "D": "Intragenic"
+   },
+   "topics": [
+    "biology/genetics/general-miscellaneous",
+    "economy/agriculture/general-miscellaneous"
+   ],
+   "explanation": "Hybridization crosses genetically different plants: different varieties, species or genera. 'Intragenic' is not a cross between dissimilar plants.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 17,
+   "text": "Depending on the requirements, plant nutrients are classified as micronutrients and macronutrients. Which one of the following is an example of a macronutrient?",
+   "options": {
+    "A": "Manganese",
+    "B": "Copper",
+    "C": "Magnesium",
+    "D": "Chlorine"
+   },
+   "topics": [
+    "biology/plants/general-miscellaneous"
+   ],
+   "explanation": "Magnesium (a constituent of chlorophyll) is a macronutrient; manganese, copper and chlorine are micronutrients.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 18,
+   "text": "Buds produced in the notches along the leaf margin of Bryophyllum fall on soil and develop into new plants. This is an example of which one of the following types of reproduction?",
+   "options": {
+    "A": "Vegetative propagation",
+    "B": "Budding",
+    "C": "Spore formation",
+    "D": "Regeneration"
+   },
+   "topics": [
+    "biology/plants/plant-reproduction"
+   ],
+   "explanation": "New plants growing from leaf buds of Bryophyllum is vegetative propagation from a vegetative organ (the leaf).",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 19,
+   "text": "Phloem tissues are mostly responsible for transport of",
+   "options": {
+    "A": "water",
+    "B": "oxygen",
+    "C": "minerals",
+    "D": "food"
+   },
+   "topics": [
+    "biology/plants/plant-structure"
+   ],
+   "explanation": "Phloem carries food (mainly sucrose) from the leaves; xylem carries water and minerals.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 20,
+   "text": "Two objects, x and y, have equal mass and are moving with speeds u and 3u respectively. Their kinetic energies kₓ and kᵧ are related as",
+   "options": {
+    "A": "kₓ = kᵧ",
+    "B": "2kₓ = kᵧ",
+    "C": "9kₓ = kᵧ",
+    "D": "3kₓ = kᵧ"
+   },
+   "topics": [
+    "physics/mechanics/work-energy-and-power"
+   ],
+   "explanation": "KE = ½mv², so tripling the speed multiplies the KE by 9: kᵧ = 9kₓ.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 21,
+   "text": "Which one of the following is not the unit of pressure?",
+   "options": {
+    "A": "pascal (Pa)",
+    "B": "N/m²",
+    "C": "J/m²",
+    "D": "bar"
+   },
+   "topics": [
+    "physics/units/si-units",
+    "physics/mechanics/properties-of-matter-fluids-pressure-elasticity"
+   ],
+   "explanation": "Pressure is force per area: Pa = N/m², and the bar is 10⁵ Pa. J/m² equals N/m, a unit of surface tension, not pressure (J/m³ would be).",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 22,
+   "text": "Which one of the following materials cannot be used to make a convex lens?",
+   "options": {
+    "A": "Aluminium",
+    "B": "Glass",
+    "C": "Sapphire",
+    "D": "Water"
+   },
+   "topics": [
+    "physics/optics/refraction-and-lenses"
+   ],
+   "explanation": "A lens must be transparent; aluminium is opaque. Glass, sapphire and even a water drop can act as lenses.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 23,
+   "text": "The optical phenomenon responsible for the blue colour of sky is",
+   "options": {
+    "A": "dispersion",
+    "B": "reflection",
+    "C": "refraction",
+    "D": "scattering"
+   },
+   "topics": [
+    "physics/optics/dispersion-and-colour"
+   ],
+   "explanation": "Air molecules scatter short (blue) wavelengths far more than red (Rayleigh scattering ∝ 1/λ⁴).",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 24,
+   "text": "The electrical device used for converting mechanical energy into electrical energy is called",
+   "options": {
+    "A": "voltmeter",
+    "B": "ammeter",
+    "C": "motor",
+    "D": "generator"
+   },
+   "topics": [
+    "physics/magnetism/electromagnetic-induction"
+   ],
+   "explanation": "A generator (dynamo) converts mechanical energy to electrical energy by electromagnetic induction; a motor does the reverse.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 25,
+   "text": "The magnitude of focal length of a concave lens is 2 m. What is the power of the lens?",
+   "options": {
+    "A": "+0·5 dioptre",
+    "B": "–0·5 dioptre",
+    "C": "+2·0 dioptre",
+    "D": "–1·0 dioptre"
+   },
+   "topics": [
+    "physics/optics/refraction-and-lenses"
+   ],
+   "explanation": "P = 1/f (m); a concave lens has negative focal length, so P = 1/(−2) = −0.5 D.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 26,
+   "text": "At the time of short circuit, the current in an electric circuit",
+   "options": {
+    "A": "becomes zero",
+    "B": "remains same",
+    "C": "increases sharply",
+    "D": "decreases sharply"
+   },
+   "topics": [
+    "physics/electricity/electric-current-and-circuits"
+   ],
+   "explanation": "A short circuit bypasses the load, so the resistance falls almost to zero and the current (V/R) rises sharply.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 27,
+   "text": "If the linear momentum of a moving object changes by two times, then its kinetic energy will change by a factor of",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "6",
+    "D": "8"
+   },
+   "topics": [
+    "physics/mechanics/work-energy-and-power"
+   ],
+   "explanation": "KE = p²/2m, so doubling the momentum multiplies the KE by 4.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 28,
+   "text": "Which one of the following oxides reacts with both acid and base?",
+   "options": {
+    "A": "Aluminium oxide",
+    "B": "Calcium oxide",
+    "C": "Sodium oxide",
+    "D": "Potassium oxide"
+   },
+   "topics": [
+    "chemistry/metals/properties-of-metals",
+    "chemistry/acids/general-miscellaneous"
+   ],
+   "explanation": "Al₂O₃ is amphoteric: it forms AlCl₃ with HCl and sodium aluminate with NaOH. The others are basic oxides.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 29,
+   "text": "Which of the following makes bread soft and spongy when baking soda is added?",
+   "options": {
+    "A": "Sodium salt of acid",
+    "B": "NaHCO₃",
+    "C": "CO₂",
+    "D": "H₂O"
+   },
+   "topics": [
+    "chemistry/acids/common-salts-and-uses"
+   ],
+   "explanation": "On heating (or with an acid) baking soda releases carbon dioxide, whose bubbles make the dough rise and turn spongy.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 30,
+   "text": "The average age of father and elder son is 35 years, the average age of father and younger son is 32 years and the average age of the two sons is 17 years. What is the average age of the father and his two sons?",
+   "options": {
+    "A": "30 years",
+    "B": "27 years",
+    "C": "28 years",
+    "D": "29 years"
+   },
+   "topics": [
+    "gma/quant/average"
+   ],
+   "explanation": "F + E = 70, F + Y = 64, E + Y = 34. Adding: 2(F + E + Y) = 168, so the sum is 84 and the average is 28.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 31,
+   "text": "A number is 124 more than its one-third. What is that number?",
+   "options": {
+    "A": "194",
+    "B": "180",
+    "C": "189",
+    "D": "186"
+   },
+   "topics": [
+    "gma/quant/algebra"
+   ],
+   "explanation": "x − x/3 = 124 gives 2x/3 = 124, so x = 186.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 32,
+   "text": "A car travels 3/4th of the distance at a speed of 60 km/hr and the remaining 1/4th of the distance at a speed of v km/hr. If the average speed for the full journey is 50 km/hr, then the value of v is",
+   "options": {
+    "A": "40",
+    "B": "30",
+    "C": "100/3",
+    "D": "35"
+   },
+   "topics": [
+    "gma/quant/time-speed-and-distance"
+   ],
+   "explanation": "Take the distance as 1: 1/50 = (3/4)/60 + (1/4)/v, so 1/(4v) = 0.02 − 0.0125 = 0.0075 and v = 100/3 km/h.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 33,
+   "text": "Suppose A and B can complete a work together in 10 days. If B alone can complete the work in 15 days, then in how many days can A alone finish the work?",
+   "options": {
+    "A": "20 days",
+    "B": "24 days",
+    "C": "25 days",
+    "D": "30 days"
+   },
+   "topics": [
+    "gma/quant/time-and-work"
+   ],
+   "explanation": "A's rate = 1/10 − 1/15 = 1/30, so A takes 30 days.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 34,
+   "text": "If the average of the first four of five numbers in decreasing order is 25 and the average of the last four numbers is 20, then what is the difference between the first and the last number?",
+   "options": {
+    "A": "5",
+    "B": "10",
+    "C": "15",
+    "D": "20"
+   },
+   "topics": [
+    "gma/quant/average"
+   ],
+   "explanation": "a + b + c + d = 100 and b + c + d + e = 80; subtracting, a − e = 20.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 35,
+   "text": "Borax is prepared from",
+   "options": {
+    "A": "calcium carbonate",
+    "B": "magnesium carbonate",
+    "C": "potassium carbonate",
+    "D": "sodium carbonate"
+   },
+   "topics": [
+    "chemistry/acids/common-salts-and-uses"
+   ],
+   "explanation": "Borax (Na₂B₄O₇·10H₂O) is made by boiling the mineral colemanite with sodium carbonate solution.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 36,
+   "text": "Cinnabar is an ore of",
+   "options": {
+    "A": "mercury",
+    "B": "zinc",
+    "C": "copper",
+    "D": "lead"
+   },
+   "topics": [
+    "chemistry/metals/metallurgy-and-alloys"
+   ],
+   "explanation": "Cinnabar is mercury(II) sulphide, HgS, the main ore of mercury.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 37,
+   "text": "White gold is an alloy of",
+   "options": {
+    "A": "gold, nickel and palladium",
+    "B": "gold, cobalt and palladium",
+    "C": "gold, titanium and platinum",
+    "D": "gold, magnesium and palladium"
+   },
+   "topics": [
+    "chemistry/metals/metallurgy-and-alloys"
+   ],
+   "explanation": "White gold is gold alloyed with white metals, typically nickel and/or palladium (often rhodium-plated).",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 38,
+   "text": "Hydrogenation of alkenes can be carried out in the presence of",
+   "options": {
+    "A": "copper",
+    "B": "zinc",
+    "C": "aluminium",
+    "D": "nickel"
+   },
+   "topics": [
+    "chemistry/carbon/hydrocarbons"
+   ],
+   "explanation": "Finely divided nickel (or Pt/Pd) catalyses the addition of hydrogen to C=C bonds, e.g. in hardening vegetable oils.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 39,
+   "text": "Calcium oxide reacts with water to produce slaked lime. It is an example of",
+   "options": {
+    "A": "combination reaction",
+    "B": "decomposition reaction",
+    "C": "oxidation reaction",
+    "D": "addition reaction"
+   },
+   "topics": [
+    "chemistry/reactions/types-of-reactions"
+   ],
+   "explanation": "CaO + H₂O → Ca(OH)₂: two substances combine into one product (an exothermic combination reaction).",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 40,
+   "text": "The atomic radius of hydrogen atom is",
+   "options": {
+    "A": "37 nanometer",
+    "B": "37 picometer",
+    "C": "17 picometer",
+    "D": "57 picometer"
+   },
+   "topics": [
+    "chemistry/atomic/atomic-models"
+   ],
+   "explanation": null,
+   "hasFigure": false,
+   "answer": null,
+   "dropped": true,
+   "status": "DISPUTED",
+   "answerSource": "Dropped in UPSC final answer key (Series A)",
+   "notes": "Dropped by UPSC in the final key. (The covalent radius of hydrogen is about 37 pm, but its Bohr radius is about 53 pm.)"
+  },
+  {
+   "n": 41,
+   "text": "There is a group of 5 people among which there is one couple. In how many ways can these 5 people be seated in a row having 5 chairs if the couple is to be seated next to each other?",
+   "options": {
+    "A": "24",
+    "B": "48",
+    "C": "60",
+    "D": "120"
+   },
+   "topics": [
+    "gma/quant/probability-and-counting"
+   ],
+   "explanation": "Treat the couple as one unit: 4! = 24 arrangements, times 2 for the couple's order = 48.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 42,
+   "text": "Two friends 10 km apart start running towards each other at speeds of 10 km/hr and 14 km/hr respectively. After how much time will they meet each other?",
+   "options": {
+    "A": "20 minutes",
+    "B": "25 minutes",
+    "C": "28 minutes",
+    "D": "30 minutes"
+   },
+   "topics": [
+    "gma/quant/time-speed-and-distance"
+   ],
+   "explanation": "Relative speed is 24 km/h, so time = 10/24 h = 25 minutes.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 43,
+   "text": "A coin is tossed 3 times. The probability of getting exactly 2 heads is",
+   "options": {
+    "A": "1/3",
+    "B": "3/8",
+    "C": "1/2",
+    "D": "5/8"
+   },
+   "topics": [
+    "gma/quant/probability-and-counting"
+   ],
+   "explanation": "There are 3 favourable outcomes (HHT, HTH, THH) out of 8, so the probability is 3/8.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 44,
+   "text": "A test consists of 25 MCQs. Each correct answer gives +4 marks and incorrect answer gives –1 mark. If a candidate scores 74 marks, then how many questions were left unattempted?",
+   "options": {
+    "A": "4",
+    "B": "3",
+    "C": "5",
+    "D": "9"
+   },
+   "topics": [
+    "gma/quant/algebra"
+   ],
+   "explanation": "4c − w = 74 with c + w ≤ 25. c = 19, w = 2 works (21 attempted); c = 20 would need w = 6, i.e. 26 questions. So 25 − 21 = 4 were left.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 45,
+   "text": "A person has a total of 100 coins consisting of ₹2 and ₹5 coins. If the total value of the coins is ₹320, then the number of ₹2 coins is",
+   "options": {
+    "A": "40",
+    "B": "50",
+    "C": "60",
+    "D": "70"
+   },
+   "topics": [
+    "gma/quant/algebra"
+   ],
+   "explanation": "2x + 5(100 − x) = 320 gives 3x = 180, so x = 60.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 46,
+   "text": "The technology known as 'Electromagnetic Air Lift System' is sometimes talked about in reference to",
+   "options": {
+    "A": "launching guided missiles from silos",
+    "B": "launching aircraft from warships",
+    "C": "navigation of nuclear-powered submarines",
+    "D": "development of reusable rockets"
+   },
+   "topics": [
+    "scitech/defence/military-equipment-and-exercises"
+   ],
+   "explanation": "An electromagnetic aircraft launch system (EMALS) uses linear induction motors instead of steam catapults to launch aircraft from carriers.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": "The booklet prints 'Electromagnetic Air Lift System'; the usual name is Electromagnetic Aircraft Launch System."
+  },
+  {
+   "n": 47,
+   "text": "Consider the following statements :\n1. Aluminium powder is used as a solid fuel for rocket engines.\n2. Compared to liquid fuel propelled rocket engines, the thrust per amount of fuel burned is higher in solid fuel propelled rocket engines.\nWhich of the statements given above is/are correct?",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "scitech/space/satellites-and-launch-vehicles"
+   ],
+   "explanation": "Aluminium powder is the fuel in composite solid propellants (with ammonium perchlorate). Liquid engines generally have higher specific impulse (thrust per unit of propellant), so 2 is wrong.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 48,
+   "text": "Consider the following missiles :\n1. Agni-I\n2. BrahMos\n3. Dhanush\nWhich of the above is/are cruise missile/missiles?",
+   "options": {
+    "A": "1 and 2",
+    "B": "2 only",
+    "C": "1 and 3",
+    "D": "3 only"
+   },
+   "topics": [
+    "scitech/defence/missiles"
+   ],
+   "explanation": "BrahMos is a supersonic cruise missile. Agni-I and Dhanush (the naval Prithvi) are ballistic missiles.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 49,
+   "text": "With reference to India's defence, consider the following helicopters :\n1. Cheetah\n2. Chetak\n3. Rudra\nWhich of the above has/have turret gun, rocket system and air-to-air missile?",
+   "options": {
+    "A": "1 and 2",
+    "B": "2 only",
+    "C": "1 and 3",
+    "D": "3 only"
+   },
+   "topics": [
+    "scitech/defence/military-equipment-and-exercises"
+   ],
+   "explanation": "Rudra, the armed version of HAL's Dhruv, carries a 20 mm turret gun, rockets and air-to-air missiles. Cheetah and Chetak are utility helicopters.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 50,
+   "text": "Recently, India gave a coastal radar system to which one of the following countries?",
+   "options": {
+    "A": "Bangladesh",
+    "B": "Maldives",
+    "C": "Sri Lanka",
+    "D": "United Arab Emirates"
+   },
+   "topics": [
+    "current-affairs/international/bilateral-relations-and-summits",
+    "current-affairs/defence-security/general-miscellaneous"
+   ],
+   "explanation": "India handed over a coastal radar system to the Maldives in 2022 (inaugurated during the Defence Minister's visit in March 2023), part of its coastal surveillance network in the region.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 51,
+   "text": "Which one of the following artworks was hailed by Sister Nivedita as the 'first masterpiece of Indian art'?",
+   "options": {
+    "A": "Bharatmata by Abanindranath Tagore",
+    "B": "Arjuna and Subhadra by Raja Ravi Varma",
+    "C": "Sita in Captivity in Lanka by Abanindranath Tagore",
+    "D": "Sati by Nandalal Bose"
+   },
+   "topics": [
+    "history/art-culture/sculpture-and-painting",
+    "history/national-movement/partition-of-bengal-and-swadeshi"
+   ],
+   "explanation": "Abanindranath Tagore's 'Bharat Mata' (1905), painted during the Swadeshi movement, was praised by Sister Nivedita as the first masterpiece of Indian art.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 52,
+   "text": "'Operation Sankalp' was initiated and implemented by the",
+   "options": {
+    "A": "Indian Air Force",
+    "B": "Indian Army",
+    "C": "Indian Navy",
+    "D": "Ministry of Home Affairs"
+   },
+   "topics": [
+    "current-affairs/defence-security/exercises-and-operations"
+   ],
+   "explanation": "Operation Sankalp (from June 2019) is the Indian Navy's deployment to escort Indian-flagged ships through the Strait of Hormuz and the Gulf region.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 53,
+   "text": "Which one of the following statements is not true with regard to tribal welfare?",
+   "options": {
+    "A": "The Comprehensive Tribal Development Programme aims at land development activities, improvement of roof houses, infrastructure development and so on.",
+    "B": "As per the Scheduled Tribes and Other Traditional Forest Dwellers Act, villages in forests are provided with community rights.",
+    "C": "The Special Area Development Programme aims at distribution of forest area produces to the tribals equitably.",
+    "D": "The Special Central Assistance to Tribal Subplan provides dairy cows to tribal groups living below the poverty line."
+   },
+   "topics": [
+    "economy/poverty-employment/welfare-schemes",
+    "geography/human-economic/tribes"
+   ],
+   "explanation": "Area development programmes for tribal and backward regions (e.g. the Special Area Programme and the Hill Area and Border Area Development Programmes) fund integrated infrastructure and socio-economic development of the whole area. They do not distribute forest produce. Fair prices for minor forest produce are handled separately, through TRIFED and the MSP for MFP scheme. The other statements match the stated aims of the Comprehensive Tribal Development Programme, the Forest Rights Act, 2006 (community forest rights) and SCA to TSP income-generating assets such as milch cattle.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": "Statement C is judged against the general aims of area development programmes; the official key gives C."
+  },
+  {
+   "n": 54,
+   "text": "Which one of the following statements is not correct?",
+   "options": {
+    "A": "The 'Swarna Jayanti Shahari Rozgar Yojana' is an urban self-employment programme.",
+    "B": "Drought-Prone Area Programme and Desert Development Programme were launched in 1970s.",
+    "C": "The 'Sampoorna Grameen Rozgar Yojana' was launched after restructuring the 'Integrated Rural Development Programme' in 2001.",
+    "D": "The 'Swarna Jayanti Gram Swarozgar Yojana' is a rural self-employment programme."
+   },
+   "topics": [
+    "economy/poverty-employment/welfare-schemes"
+   ],
+   "explanation": "SGRY (2001) merged the Employment Assurance Scheme and the Jawahar Gram Samridhi Yojana. IRDP was restructured into SGSY in 1999. DPAP (1973) and DDP (1977–78) date from the 1970s.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 55,
+   "text": "The Battle of Rakshasi-Tangadi is popularly known as the",
+   "options": {
+    "A": "Battle of Talikota",
+    "B": "Battle of Khanwa",
+    "C": "Battle of Panipat",
+    "D": "Battle of Dharmat"
+   },
+   "topics": [
+    "history/medieval/vijayanagara-and-bahmani-kingdoms"
+   ],
+   "explanation": "The 1565 battle between Vijayanagara and the Deccan Sultanates, fought near the villages of Rakkasagi and Tangadagi, is known as the Battle of Talikota.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 56,
+   "text": "Ashokan inscriptions in Afghanistan are written in which one of the following scripts?",
+   "options": {
+    "A": "Brahmi",
+    "B": "Sharada",
+    "C": "Kharoshthi",
+    "D": "Greek-Aramaic"
+   },
+   "topics": [
+    "history/ancient/mauryan-empire"
+   ],
+   "explanation": "The Kandahar edicts are in Greek and Aramaic, including a bilingual Greek–Aramaic inscription.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 57,
+   "text": "Which one of the following statements about coins struck during 200 BCE to 300 CE in the Indian subcontinent is not correct?",
+   "options": {
+    "A": "The Indo-Greeks introduced bilingual and biscript legends on their coins.",
+    "B": "The Kushanas minted large quantities of gold coins as well as copper coins of low denomination.",
+    "C": "The Satavahanas issued coins of silver, copper, lead and potin.",
+    "D": "Absence of Negama coins suggests the declining power and authority of merchant guilds."
+   },
+   "topics": [
+    "history/ancient/post-mauryan-period"
+   ],
+   "explanation": "'Negama' coins were issued by merchant guilds (nigamas). Their presence, not their absence, shows the guilds' power and authority, so D is incorrect. The other three statements are standard facts about Indo-Greek, Kushana and Satavahana coinage.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 58,
+   "text": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (Vedic name of river) : A. Drishadvati  B. Askini  C. Vitasta  D. Purushni\nList-II (Modern name) : 1. Chenab  2. Chautang  3. Ravi  4. Jhelum\nCode : A B C D",
+   "options": {
+    "A": "2 4 1 3",
+    "B": "2 1 4 3",
+    "C": "3 1 4 2",
+    "D": "3 4 1 2"
+   },
+   "topics": [
+    "history/ancient/vedic-period"
+   ],
+   "explanation": "Drishadvati – Chautang; Askini – Chenab; Vitasta – Jhelum; Purushni (Parushni) – Ravi.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 59,
+   "text": "When was the Kothari Commission appointed by the Government of India to look into the education sector of India?",
+   "options": {
+    "A": "1967",
+    "B": "1966",
+    "C": "1965",
+    "D": "1964"
+   },
+   "topics": [
+    "economy/poverty-employment/human-development",
+    "history/modern/general-miscellaneous"
+   ],
+   "explanation": "The Education Commission under D.S. Kothari was appointed in July 1964 and reported in 1966.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 60,
+   "text": "Which one of the following is not correct?",
+   "options": {
+    "A": "The Gulf Stream is a warm ocean current.",
+    "B": "The North Atlantic Drift is a warm ocean current.",
+    "C": "The Labrador Current is a cold ocean current.",
+    "D": "The California Current is a warm ocean current."
+   },
+   "topics": [
+    "geography/oceanography/ocean-currents"
+   ],
+   "explanation": "The California Current flows south along the west coast of North America and is a cold current.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 61,
+   "text": "Which of the following statements about maps are correct?\n1. Maps that maintain the true shapes of areas are known as conformal maps.\n2. Maps are used to show spatial relationships.\n3. Maps cannot show route from one place to another.\nSelect the correct answer using the code given below.",
+   "options": {
+    "A": "2 and 3 only",
+    "B": "1 and 3 only",
+    "C": "1 and 2 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "geography/physical/general-miscellaneous"
+   ],
+   "explanation": "Conformal (orthomorphic) projections preserve local shapes, and maps show spatial relationships. Maps obviously can show routes, so 3 is wrong.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 62,
+   "text": "Which one of the following statements about 'great circle' is not correct?",
+   "options": {
+    "A": "Every great circle divides the Earth into equal halves.",
+    "B": "Every great circle is a circumference of the Earth.",
+    "C": "Great circles mark the longest travel routes between locations on the Earth's surface.",
+    "D": "Great circle is the largest circle that can be drawn around the Earth through two particular points."
+   },
+   "topics": [
+    "geography/physical/latitudes-longitudes-and-time"
+   ],
+   "explanation": "A great-circle arc is the shortest route between two points on a sphere, which is why aircraft follow great-circle routes; C reverses this.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 63,
+   "text": "Which one of the following statements is correct with reference to normal lapse rate?",
+   "options": {
+    "A": "Temperature is highest at ground level and decreases with increasing altitude.",
+    "B": "Temperature is lowest at ground level and increases with increasing altitude.",
+    "C": "Temperature remains stable with increasing altitude.",
+    "D": "Temperature first increases with increasing altitude and gradually starts decreasing."
+   },
+   "topics": [
+    "geography/climatology/atmosphere"
+   ],
+   "explanation": "In the troposphere temperature normally falls with height at about 6.5 °C per km (the normal lapse rate), because the air is heated from the ground.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 64,
+   "text": "Which one of the following is a tributary of the Brahmaputra River?",
+   "options": {
+    "A": "Ghaggar",
+    "B": "Mahi",
+    "C": "Kosi",
+    "D": "Manas"
+   },
+   "topics": [
+    "geography/indian/rivers-and-drainage"
+   ],
+   "explanation": "The Manas flows from Bhutan into the Brahmaputra in Assam. The Kosi joins the Ganga, the Mahi flows to the Gulf of Khambhat, and the Ghaggar is an inland river.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 65,
+   "text": "The landmark case of D. C. Wadhwa vs. State of Bihar in the Supreme Court is related to which one of the following powers of the Governor?",
+   "options": {
+    "A": "To repromulgate ordinances",
+    "B": "To appoint a Chief Minister",
+    "C": "To grant pardon, etc.",
+    "D": "To revise the emoluments and allowances of the MLAs"
+   },
+   "topics": [
+    "polity/state-government/governor",
+    "polity/judiciary/judicial-review-and-landmark-cases"
+   ],
+   "explanation": "In D.C. Wadhwa (1986) the Court struck down Bihar's practice of re-promulgating ordinances again and again without placing them before the legislature, calling it a fraud on the Constitution.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 66,
+   "text": "'Operation Flood' is also popularly known as",
+   "options": {
+    "A": "the Green Revolution",
+    "B": "the White Revolution",
+    "C": "the Blue Revolution",
+    "D": "the Yellow Revolution"
+   },
+   "topics": [
+    "economy/agriculture/general-miscellaneous",
+    "geography/indian/agriculture"
+   ],
+   "explanation": "Operation Flood (from 1970, led by Verghese Kurien and the NDDB) made India the largest milk producer and is known as the White Revolution.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 67,
+   "text": "The 'Stand-Up India Scheme' is related to which one of the following issues?",
+   "options": {
+    "A": "Social security during old age",
+    "B": "Providing technical knowhow to young, educated or skilled workers from rural areas",
+    "C": "Promoting entrepreneurship amongst women, SC and ST communities",
+    "D": "Insurance cover to people in the age group of 18–50 years"
+   },
+   "topics": [
+    "economy/poverty-employment/welfare-schemes",
+    "current-affairs/national/government-schemes"
+   ],
+   "explanation": "Stand-Up India (2016) provides bank loans of ₹10 lakh to ₹1 crore to at least one SC/ST and one woman borrower per bank branch for greenfield enterprises.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 68,
+   "text": "Which one of the following is not a feature of Indian federalism?",
+   "options": {
+    "A": "Courts can interpret the Constitution and powers of different levels of the Government.",
+    "B": "Sources of revenue for the Union Government and the State Governments are specified.",
+    "C": "Powers of the Union and the States are specified in the Constitution.",
+    "D": "Indian federalism is based on the principle of Separation of Powers."
+   },
+   "topics": [
+    "polity/federalism/centre-state-relations",
+    "polity/preamble-features/salient-features"
+   ],
+   "explanation": "Federalism divides power between levels of government; separation of powers divides it among the legislature, executive and judiciary. So D does not describe federalism (and India's parliamentary system has no strict separation of powers anyway).",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 69,
+   "text": "Consider the following statements :\n1. The early Malwa school of paintings was influenced by Shirazi school while the early Mughal paintings initially followed Bihzad school.\n2. The major exponents of Bihzad school in India were Sayyid Ali and Abdus Samad.\nWhich of the statements given above is/are correct?",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "history/art-culture/sculpture-and-painting",
+    "history/medieval/mughal-empire"
+   ],
+   "explanation": "Sultanate-period Malwa manuscripts (e.g. the Ni'matnama) show Shirazi (Turkman) influence, while Mughal painting began under Humayun with Persian masters of the Bihzad tradition, Mir Sayyid Ali and Abdus Samad.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 70,
+   "text": "Which of the following statements about 'Ek Bharat Shreshtha Bharat' programme is/are correct?\n1. It was announced in the year 2014.\n2. Its aim is to create an environment which promotes learning between the States by sharing best practices and experiences.\nSelect the correct answer using the code given below.",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "current-affairs/national/government-schemes"
+   ],
+   "explanation": "EBSB was announced on 31 October 2015 (Rashtriya Ekta Diwas), not 2014. It pairs States so they learn from each other's culture and best practices.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 71,
+   "text": "Consider the following statements :\n1. Mirage 2000 is a twin-engine fighter jet.\n2. HAL Tejas is a delta-winged fighter jet.\n3. Rafale is a hypersonic fighter jet.\nWhich of the statements given above is/are correct?",
+   "options": {
+    "A": "1 and 2",
+    "B": "2 only",
+    "C": "1 and 3",
+    "D": "3 only"
+   },
+   "topics": [
+    "scitech/defence/military-equipment-and-exercises"
+   ],
+   "explanation": "Tejas has a tailless compound-delta wing. The Mirage 2000 is single-engined, and the Rafale is supersonic (about Mach 1.8), not hypersonic.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 72,
+   "text": "Which one of the following aerospace companies designed and manufactured 'Falcon 9', a reusable rocket?",
+   "options": {
+    "A": "Blue Origin",
+    "B": "Boeing",
+    "C": "Lockheed Martin",
+    "D": "SpaceX"
+   },
+   "topics": [
+    "scitech/space/global-space-missions"
+   ],
+   "explanation": "Falcon 9, whose first stage lands and is reused, is built by SpaceX.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 73,
+   "text": "'The Kh-47M2 Kinzhal', a nuclear-capable hypersonic missile, belongs to which one of the following countries?",
+   "options": {
+    "A": "China",
+    "B": "France",
+    "C": "Russia",
+    "D": "USA"
+   },
+   "topics": [
+    "scitech/defence/missiles",
+    "current-affairs/international/global-events"
+   ],
+   "explanation": "Kinzhal ('dagger') is a Russian air-launched hypersonic ballistic missile, used in the war in Ukraine.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 74,
+   "text": "Mariupol city, frequently mentioned in news in the context of Russia-Ukraine conflict, is situated on the coast of",
+   "options": {
+    "A": "Aral Sea",
+    "B": "Baltic Sea",
+    "C": "Caspian Sea",
+    "D": "Sea of Azov"
+   },
+   "topics": [
+    "geography/world/places-in-news",
+    "current-affairs/places-events/places-in-news"
+   ],
+   "explanation": "Mariupol is a port in south-eastern Ukraine on the northern coast of the Sea of Azov.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 75,
+   "text": "Recently, with which one of the following countries did India sign the 'Comprehensive Economic Partnership Agreement'?",
+   "options": {
+    "A": "Egypt",
+    "B": "Israel",
+    "C": "South Africa",
+    "D": "United Arab Emirates"
+   },
+   "topics": [
+    "current-affairs/international/bilateral-relations-and-summits",
+    "economy/external/foreign-exchange-and-trade"
+   ],
+   "explanation": "India and the UAE signed a CEPA in February 2022; it came into force on 1 May 2022.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 76,
+   "text": "Which one of the following is the oldest Central Paramilitary Force in India?",
+   "options": {
+    "A": "The Central Reserve Police Force",
+    "B": "The Border Security Force",
+    "C": "The Assam Rifles",
+    "D": "The Commando Battalion for Resolute Action"
+   },
+   "topics": [
+    "current-affairs/defence-security/armed-forces-and-capfs"
+   ],
+   "explanation": "The Assam Rifles began in 1835 as the Cachar Levy. The CRPF dates from 1939, the BSF from 1965 and CoBRA from 2008.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 77,
+   "text": "Which of the following statements about 'Agency Houses' is/are correct?\n1. They were important commercial formations in the late eighteenth and nineteenth century India.\n2. The operation of managing agencies remained confined to Calcutta.\nSelect the correct answer using the code given below.",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "history/modern/economic-impact-of-british-rule"
+   ],
+   "explanation": "Agency houses were major commercial firms from the late 18th century. Managing agencies operated in Bombay, Madras and elsewhere too, not only Calcutta.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 78,
+   "text": "Which one of the following statements about Tolkappiyam is not correct?",
+   "options": {
+    "A": "It is a treatise on grammar.",
+    "B": "It was composed between first to fourth century CE.",
+    "C": "It was part of the Sangam corpus.",
+    "D": "It was composed by Panini."
+   },
+   "topics": [
+    "history/ancient/sangam-age"
+   ],
+   "explanation": "Tolkappiyam, the oldest Tamil grammar, is attributed to Tolkappiyar. Panini wrote the Sanskrit grammar Ashtadhyayi.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 79,
+   "text": "Which one of the following statements about 'Princely States' in India is not correct?",
+   "options": {
+    "A": "The British Government declared that States were free to join either India or Pakistan or remain independent.",
+    "B": "The decision to join either India or Pakistan or remain independent was left not to the people of Princely States but to the Princely Rulers.",
+    "C": "The Ruler of Travancore first decided to remain independent.",
+    "D": "The State of Travancore finally joined India through a plebiscite."
+   },
+   "topics": [
+    "history/national-movement/partition-and-independence"
+   ],
+   "explanation": "Travancore's Dewan C.P. Ramaswami Iyer declared independence in June 1947, but the Maharaja acceded to India in July 1947 after protests; there was no plebiscite. Plebiscites were held in Junagadh.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 80,
+   "text": "Which one of the following books was authored by Harshavardhana?",
+   "options": {
+    "A": "Harshacharita",
+    "B": "Kadambari",
+    "C": "Ratnavali",
+    "D": "Gitagovinda"
+   },
+   "topics": [
+    "history/ancient/post-gupta-and-early-medieval-kingdoms",
+    "history/ancient/ancient-literature-and-sources"
+   ],
+   "explanation": "Harsha wrote the plays Ratnavali, Priyadarshika and Nagananda. Harshacharita and Kadambari are by Banabhatta; Gitagovinda is by Jayadeva.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 81,
+   "text": "'The King of Dance' is a description of",
+   "options": {
+    "A": "Trimurti at Elephanta Caves",
+    "B": "Kaliyamardan of Krishna",
+    "C": "Bodhisattva Maitreya at Gandhara",
+    "D": "Bronze Nataraja of the Cholas"
+   },
+   "topics": [
+    "history/art-culture/sculpture-and-painting",
+    "history/medieval/early-medieval-south-india-cholas-chalukyas-pallavas"
+   ],
+   "explanation": "Nataraja ('King of Dance') shows Shiva's cosmic dance; the Chola bronzes are the best-known examples.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 82,
+   "text": "Anasagar Lake is located in which one of the following States?",
+   "options": {
+    "A": "Gujarat",
+    "B": "Uttarakhand",
+    "C": "Rajasthan",
+    "D": "Karnataka"
+   },
+   "topics": [
+    "geography/indian/states-borders-and-places"
+   ],
+   "explanation": "Anasagar is an artificial lake at Ajmer, Rajasthan, built by Arnoraja (Anaji) Chauhan in the 12th century.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 83,
+   "text": "The World Wetland Day is celebrated on which one of the following dates every year?",
+   "options": {
+    "A": "10th June",
+    "B": "13th February",
+    "C": "9th March",
+    "D": "2nd February"
+   },
+   "topics": [
+    "current-affairs/places-events/important-days-and-themes",
+    "environment/conventions/international-conventions"
+   ],
+   "explanation": "World Wetlands Day, 2 February, marks the adoption of the Ramsar Convention in 1971.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 84,
+   "text": "Ganga water is being shared at Farakka with which one of the following countries?",
+   "options": {
+    "A": "Nepal",
+    "B": "Bhutan",
+    "C": "Bangladesh",
+    "D": "Myanmar"
+   },
+   "topics": [
+    "geography/indian/rivers-and-drainage",
+    "current-affairs/international/bilateral-relations-and-summits"
+   ],
+   "explanation": "The 1996 Ganga Waters Treaty governs sharing of the Ganga's lean-season flow at Farakka between India and Bangladesh.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 85,
+   "text": "Which one of the following is a part of Deccan Plateau?",
+   "options": {
+    "A": "Aravalli Hills",
+    "B": "Karbi Anglong Hills",
+    "C": "Shivalik Hills",
+    "D": "Vindhyan Hills"
+   },
+   "topics": [
+    "geography/indian/location-and-physiography"
+   ],
+   "explanation": "The Meghalaya plateau and the Karbi Anglong hills of Assam are an extension of the Peninsular (Deccan) plateau, separated from it by the Malda gap.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 86,
+   "text": "In which one of the following States, more than 50% area is under Jhum cultivation?",
+   "options": {
+    "A": "Manipur",
+    "B": "Assam",
+    "C": "Sikkim",
+    "D": "Mizoram"
+   },
+   "topics": [
+    "geography/indian/agriculture"
+   ],
+   "explanation": "Shifting (jhum) cultivation is most widespread in Mizoram among the options.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": "The source of the 'more than 50% area' figure is not cited; the official key gives D."
+  },
+  {
+   "n": 87,
+   "text": "'Dhivehi' is a principal language of which one of the following Union Territories?",
+   "options": {
+    "A": "Puducherry",
+    "B": "Ladakh",
+    "C": "Lakshadweep",
+    "D": "Jammu and Kashmir"
+   },
+   "topics": [
+    "geography/indian/states-borders-and-places",
+    "history/art-culture/literature-and-languages"
+   ],
+   "explanation": "Dhivehi (Mahl), the language of the Maldives, is spoken on Minicoy island in Lakshadweep.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 88,
+   "text": "Which of the following is/are source/sources of Law in India?\n1. Constitution of India\n2. Statutes\n3. Customary Law\n4. Case Law\nSelect the correct answer using the code given below.",
+   "options": {
+    "A": "1 only",
+    "B": "1, 2 and 4 only",
+    "C": "2 and 3 only",
+    "D": "1, 2, 3 and 4"
+   },
+   "topics": [
+    "polity/background/sources-of-the-constitution",
+    "polity/judiciary/general-miscellaneous"
+   ],
+   "explanation": "Indian law comes from the Constitution, statutes (and delegated legislation), customs recognised by courts, and judicial precedent (Article 141).",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 89,
+   "text": "Which among the following is/are the function/functions of the Cabinet Secretariat?\n1. To ensure interministerial coordination\n2. Management of major crisis situations in the country\nSelect the correct answer using the code given below.",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "polity/union-executive/prime-minister-and-council-of-ministers"
+   ],
+   "explanation": "The Cabinet Secretariat assists the Cabinet, coordinates between ministries and manages major crises (the Cabinet Secretary chairs the National Crisis Management Committee).",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 90,
+   "text": "Which of the following statements about the Committee on Public Undertakings is/are correct?\n1. There are more members from the Rajya Sabha than the Lok Sabha in the Committee.\n2. The Chairperson of the Committee is appointed by the Speaker of the Lok Sabha.\nSelect the correct answer using the code given below.",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "polity/parliament/parliamentary-committees"
+   ],
+   "explanation": "The Committee has 22 members: 15 from the Lok Sabha and 7 from the Rajya Sabha. The Speaker appoints its chairperson from the Lok Sabha members.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 91,
+   "text": "Which one of the following statements is not correct?",
+   "options": {
+    "A": "A censure motion can be moved against a single Minister of the Council of Ministers.",
+    "B": "A motion of no-confidence cannot be moved against the Prime Minister alone.",
+    "C": "A censure motion cannot be moved against the entire Council of Ministers.",
+    "D": "A censure motion can be moved against a group of Ministers."
+   },
+   "topics": [
+    "polity/parliament/parliamentary-procedure"
+   ],
+   "explanation": "A censure motion can be moved against one minister, a group of ministers or the whole Council of Ministers. A no-confidence motion is moved against the Council as a whole.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 92,
+   "text": "Which one of the following is not a thrust area of the 'Atal Mission for Rejuvenation and Urban Transformation (AMRUT)'?",
+   "options": {
+    "A": "Water supply",
+    "B": "Storm water drainage to reduce flooding",
+    "C": "Motorized urban transport and capacity building",
+    "D": "Green spaces and park"
+   },
+   "topics": [
+    "economy/poverty-employment/welfare-schemes",
+    "current-affairs/national/government-schemes"
+   ],
+   "explanation": "AMRUT's thrust areas include water supply, sewerage, storm-water drainage, non-motorized urban transport, and green spaces and parks. It covers non-motorized, not motorized, transport.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 93,
+   "text": "Nowadays, 'nonfungible tokens' are talked about in the context of",
+   "options": {
+    "A": "digital assets on a blockchain",
+    "B": "operations of 'banking correspondents' in rural areas",
+    "C": "multifactor authentication security requirement in banking transactions",
+    "D": "transactions through 'small finance banks'"
+   },
+   "topics": [
+    "scitech/it/computers-and-internet"
+   ],
+   "explanation": "An NFT is a unique, non-interchangeable token on a blockchain that records ownership of a digital asset.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 94,
+   "text": "The term 'Sagittarius A*', sometimes mentioned in news, refers to",
+   "options": {
+    "A": "a supermassive black hole in our Milky Way Galaxy",
+    "B": "two giant black holes spiralling around each other several light-years away from the Earth",
+    "C": "a Supernova explosion seen in real time for the first time ever by scientists",
+    "D": "a huge asteroid that passed by very close to the Earth"
+   },
+   "topics": [
+    "scitech/space/global-space-missions",
+    "current-affairs/scitech/missions-and-discoveries"
+   ],
+   "explanation": "Sagittarius A* is the supermassive black hole at the centre of the Milky Way; the Event Horizon Telescope released its first image in May 2022.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 95,
+   "text": "Consider the following statements with reference to the latest guidelines issued by the Indian Computer Emergency Response Team (CERT-In) :\n1. Data centres and service providers shall compulsorily report cyber security breaches within 24 hours.\n2. Virtual Private Network providers shall retain user data for at least five years and share records with authorities when required.\nWhich of the statements given above is/are correct?",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "scitech/it/cyber-security"
+   ],
+   "explanation": "CERT-In's April 2022 directions require incidents to be reported within 6 hours (not 24), and VPN, VPS and data-centre providers to keep subscriber records for 5 years.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 96,
+   "text": "The principle of 'common but differentiated responsibilities and respective capabilities', often talked about in media, refers to",
+   "options": {
+    "A": "WHO's COVID-19 Global Vaccination Drive",
+    "B": "contributions to the International Monetary Fund",
+    "C": "reduction of greenhouse gas emissions",
+    "D": "contributions to the United Nations Peacekeeping Operations"
+   },
+   "topics": [
+    "environment/conventions/international-conventions",
+    "environment/climate-change/greenhouse-effect-and-global-warming"
+   ],
+   "explanation": "CBDR-RC, set out in the UNFCCC (1992), holds that all countries must act on climate change but developed countries bear greater responsibility for cutting emissions.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 97,
+   "text": "With reference to Indian economy, the term 'bad bank', frequently mentioned in news, refers to",
+   "options": {
+    "A": "an asset reconstruction company",
+    "B": "an asset management company",
+    "C": "a bank with huge 'nonperforming assets'",
+    "D": "a bank that has become insolvent"
+   },
+   "topics": [
+    "economy/banking/non-banking-and-financial-institutions"
+   ],
+   "explanation": "A 'bad bank' takes over stressed loans from banks to resolve them. India's National Asset Reconstruction Company Ltd (NARCL, 2021) is an asset reconstruction company.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 98,
+   "text": "Which one of the following was not a feature of the art of painting in India in the 19th century?",
+   "options": {
+    "A": "Art was being produced for the open market.",
+    "B": "The artist (Shilpi) became distinct from the artisan (Karigar).",
+    "C": "The technique of oil painting was developed.",
+    "D": "The distinction between elite and popular art widened."
+   },
+   "topics": [
+    "history/art-culture/sculpture-and-painting",
+    "history/modern/general-miscellaneous"
+   ],
+   "explanation": "In the 19th century the market, printing presses and lithography (Kalighat pats, Ravi Varma's oleographs) made pictures cheap and widely available, so the line between elite and popular art blurred rather than widened. The other three statements are features of the period: art was made for the open market, art schools separated the 'artist' from the hereditary craftsman, and oil painting on canvas was taken up (e.g. Raja Ravi Varma).",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": "Explanation pending: needs a source on 19th-century Indian art (e.g. Kalighat painting blurring elite and popular art). Official key gives D."
+  },
+  {
+   "n": 99,
+   "text": "As part of the Look/Act East Policy, which one of the following capitals of North-East Indian States is proposed to be connected with Bangladesh via rail route?",
+   "options": {
+    "A": "Agartala",
+    "B": "Kohima",
+    "C": "Imphal",
+    "D": "Itanagar"
+   },
+   "topics": [
+    "current-affairs/international/bilateral-relations-and-summits",
+    "geography/indian/transport"
+   ],
+   "explanation": "The Agartala–Akhaura rail link connects Tripura's capital with Bangladesh's rail network.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 100,
+   "text": "Which one of the following is correct in respect of the appointment of District Judges?",
+   "options": {
+    "A": "They are appointed by the Chief Justice of the concerned High Court.",
+    "B": "They are appointed by the President of India on the advice of the Chief Justice of the concerned High Court.",
+    "C": "They are appointed by the Governor in consultation with the High Court of the concerned State.",
+    "D": "They are appointed by the Supreme Court on the advice of the concerned High Court."
+   },
+   "topics": [
+    "polity/judiciary/subordinate-courts-and-tribunals"
+   ],
+   "explanation": "Under Article 233, district judges are appointed by the Governor in consultation with the High Court.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 101,
+   "text": "Consider the following historical events in India carefully :\n1. The Indian press failed to protest against the Vernacular Press Act of 1878.\n2. The Vernacular Press Act of 1878 was introduced by Viceroy Lytton against the counsel of his own Law Member.\nWhich of the above is/are correct?",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "history/modern/press-and-education"
+   ],
+   "explanation": "The 'gagging Act' met strong protest (e.g. Amrita Bazar Patrika turned into an English paper overnight to escape it), so 1 is wrong. The official key accepts statement 2.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": "Statement 2 needs a citation naming the Law Member who opposed the Act."
+  },
+  {
+   "n": 102,
+   "text": "Which of the following pairs of years and historical events is correctly matched?",
+   "options": {
+    "A": "1878 : Second Anglo-Afghan War",
+    "B": "1885 : Ilbert Bill Controversy",
+    "C": "1785 : Fox's India Bill",
+    "D": "1898 : Lord Curzon becomes the Viceroy"
+   },
+   "topics": [
+    "history/modern/expansion-of-british-rule"
+   ],
+   "explanation": "The Second Anglo-Afghan War began in 1878. The Ilbert Bill dispute was in 1883, Fox's India Bill in 1783, and Curzon became Viceroy in January 1899.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 103,
+   "text": "Which of the following sets of Indian States are landlocked and do not have an international boundary?",
+   "options": {
+    "A": "Andhra Pradesh, Chhattisgarh, Haryana, Jharkhand and Madhya Pradesh",
+    "B": "Chhattisgarh, Haryana, Jharkhand, Madhya Pradesh and Telangana",
+    "C": "Chhattisgarh, Haryana, Himachal Pradesh, Madhya Pradesh and Telangana",
+    "D": "Andhra Pradesh, Chhattisgarh, Haryana, Himachal Pradesh and Madhya Pradesh"
+   },
+   "topics": [
+    "geography/indian/states-borders-and-places"
+   ],
+   "explanation": "Andhra Pradesh has a coastline and Himachal Pradesh borders China (Tibet). Chhattisgarh, Haryana, Jharkhand, MP and Telangana have neither a coast nor a foreign border.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 104,
+   "text": "Arrange the following passes from West to East direction :\n1. Bara Lacha La\n2. Shipki La\n3. Jelep La\n4. Bomdi La\nSelect the correct answer using the code given below.",
+   "options": {
+    "A": "1-2-3-4",
+    "B": "1-3-2-4",
+    "C": "2-3-4-1",
+    "D": "2-4-3-1"
+   },
+   "topics": [
+    "geography/indian/location-and-physiography"
+   ],
+   "explanation": "Bara Lacha La (Lahaul, Himachal) lies west of Shipki La (Kinnaur, Himachal–Tibet); then Jelep La (Sikkim) and Bomdi La (Arunachal Pradesh).",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 105,
+   "text": "Which of the following statements is/are correct?\n1. The jet streams are high altitude easterly winds.\n2. El Niño is a warm ocean current.\n3. El Niño appears along the Peru coast.\nSelect the correct answer using the code given below.",
+   "options": {
+    "A": "1 only",
+    "B": "2 and 3 only",
+    "C": "1 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "geography/climatology/winds-and-pressure-belts",
+    "geography/oceanography/ocean-currents"
+   ],
+   "explanation": "El Niño is a warm current that appears off the coast of Peru (replacing the cold Humboldt current). The main jet streams (subtropical and polar) are westerly; the tropical easterly jet is a seasonal exception.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 106,
+   "text": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (Type of plain) : A. Bhabar  B. Bhangar  C. Khadar  D. Delta\nList-II (Characteristic feature) : 1. Marsh  2. Silt  3. Gravels  4. Kankar\nCode : A B C D",
+   "options": {
+    "A": "3 2 4 1",
+    "B": "3 4 2 1",
+    "C": "1 4 2 3",
+    "D": "1 2 4 3"
+   },
+   "topics": [
+    "geography/indian/location-and-physiography"
+   ],
+   "explanation": "Bhabar – pebbles and gravels at the foothills; Bhangar – old alluvium with kankar nodules; Khadar – new silt of the floodplains; Delta – marshy, swampy land.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 107,
+   "text": "A non-banking financial company cannot",
+   "options": {
+    "A": "give loans",
+    "B": "make investments",
+    "C": "borrow from bank",
+    "D": "seek demand deposits from public and cannot issue cheques"
+   },
+   "topics": [
+    "economy/banking/non-banking-and-financial-institutions"
+   ],
+   "explanation": "NBFCs lend, invest and borrow from banks, but cannot accept demand deposits or issue cheques drawn on themselves, as they are not part of the payment and settlement system.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 108,
+   "text": "The Swaran Singh Committee recommended the insertion of which one of the following provisions into the Constitution of India?",
+   "options": {
+    "A": "Doctrine of Pleasure",
+    "B": "Fundamental Duties",
+    "C": "Nomination of Anglo-Indian Members to the Lok Sabha",
+    "D": "Impeachment of the President of India"
+   },
+   "topics": [
+    "polity/rights-duties/fundamental-duties",
+    "polity/amendments/important-amendments"
+   ],
+   "explanation": "On the Swaran Singh Committee's recommendation (1976), the 42nd Amendment added Fundamental Duties as Part IV-A (Article 51A).",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 109,
+   "text": "The proceeds from disinvestment are included as",
+   "options": {
+    "A": "non-tax revenue",
+    "B": "revenue receipts",
+    "C": "capital receipts",
+    "D": "tax revenue"
+   },
+   "topics": [
+    "economy/fiscal/budget-and-deficits"
+   ],
+   "explanation": "Disinvestment reduces the government's assets, so its proceeds are non-debt capital receipts.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 110,
+   "text": "GST is a/an",
+   "options": {
+    "A": "destination-based consumption tax",
+    "B": "origin-based production tax",
+    "C": "destination-based sales tax on transaction",
+    "D": "origin-based tax on sales transaction"
+   },
+   "topics": [
+    "economy/fiscal/taxation-and-gst"
+   ],
+   "explanation": "GST is levied on consumption and the revenue accrues to the State where the goods or services are consumed (the destination).",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 111,
+   "text": "In the first quarter of fiscal year 2020–21, GDP contracted by 23·9 percent and in the second quarter, by 7·5 percent. The Economic Survey, 2020–21 preferred to call it a recovery in",
+   "options": {
+    "A": "U-shape",
+    "B": "V-shape",
+    "C": "K-shape",
+    "D": "W-shape"
+   },
+   "topics": [
+    "economy/national-income/gdp-gnp-and-nnp",
+    "current-affairs/economy/economic-developments"
+   ],
+   "explanation": "The Economic Survey 2020–21 described the sharp rebound after the lockdown slump as a V-shaped recovery.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 112,
+   "text": "Based on the scoring on SDG (Sustainable Development Goals) India Index, the NITI Aayog has classified various States into certain categories. Which one of the following is not one of the categories?",
+   "options": {
+    "A": "Aspirants",
+    "B": "Performers",
+    "C": "Fast runners",
+    "D": "Achievers"
+   },
+   "topics": [
+    "current-affairs/economy/reports-and-indices",
+    "polity/non-constitutional-bodies/niti-aayog"
+   ],
+   "explanation": "The SDG India Index groups States as Aspirant (0–49), Performer (50–64), Front Runner (65–99) and Achiever (100). There is no 'Fast runner' category.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 113,
+   "text": "Who among the following is credited with the introduction and popularization of Dhrupad form of music?",
+   "options": {
+    "A": "Raja Man Singh Tomar of Gwalior",
+    "B": "Tansen",
+    "C": "Naik Gopal",
+    "D": "Shaikh Bahauddin of Barnawa"
+   },
+   "topics": [
+    "history/art-culture/music-and-dance",
+    "history/medieval/general-miscellaneous"
+   ],
+   "explanation": "Dhrupad flourished at the court of Raja Man Singh Tomar of Gwalior (r. 1486–1516), who is credited with popularising it; Tansen later became its most famous exponent.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 114,
+   "text": "Who among the following is the author of the famous partition narrative, The Other Side of Silence?",
+   "options": {
+    "A": "Amrita Pritam",
+    "B": "Urvashi Butalia",
+    "C": "Saadat Hasan Manto",
+    "D": "Manju Kapur"
+   },
+   "topics": [
+    "current-affairs/awards-sports/books-and-authors",
+    "history/national-movement/partition-and-independence"
+   ],
+   "explanation": "'The Other Side of Silence: Voices from the Partition of India' (1998) is an oral history by Urvashi Butalia.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 115,
+   "text": "Which one of the following cities on the banks of Ganges declined in importance when the railway link to Bombay started operating?",
+   "options": {
+    "A": "Benaras",
+    "B": "Kanpur",
+    "C": "Mirzapur",
+    "D": "Patna"
+   },
+   "topics": [
+    "history/modern/economic-impact-of-british-rule"
+   ],
+   "explanation": "Mirzapur had been the river port collecting Deccan cotton and goods; once the railway reached Bombay, that trade bypassed it and the town declined (NCERT, 'Colonial Cities').",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 116,
+   "text": "When was the first All India Census attempted?",
+   "options": {
+    "A": "1871",
+    "B": "1872",
+    "C": "1881",
+    "D": "1861"
+   },
+   "topics": [
+    "geography/indian/population",
+    "history/modern/british-policies-and-administration"
+   ],
+   "explanation": "The first (non-synchronous) all-India census was attempted in 1872 under Lord Mayo; the first synchronous census was in 1881.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 117,
+   "text": "Consider the following statements about the seaports in India :\n1. There are 4 major and 25 minor seaports in India.\n2. The major ports are under the administrative control of the Ministry of Ports, Shipping and Waterways.\n3. The minor ports are under the jurisdiction of respective State Maritime Board/State Government.\nWhich of the statements given above is/are correct?",
+   "options": {
+    "A": "1, 2 and 3",
+    "B": "3 only",
+    "C": "1 and 2 only",
+    "D": "2 and 3 only"
+   },
+   "topics": [
+    "geography/indian/transport"
+   ],
+   "explanation": "India has 12 major ports (under the Union Ministry of Ports, Shipping and Waterways) and about 200 non-major ports under State maritime boards or governments, so 1 is wrong.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 118,
+   "text": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (Regional block) : A. ASEAN  B. CIS  C. EU  D. OPEC\nList-II (Headquarters) : 1. Brussels  2. Vienna  3. Minsk  4. Jakarta\nCode : A B C D",
+   "options": {
+    "A": "4 3 1 2",
+    "B": "4 1 3 2",
+    "C": "2 1 3 4",
+    "D": "2 3 1 4"
+   },
+   "topics": [
+    "current-affairs/international/international-organisations"
+   ],
+   "explanation": "ASEAN – Jakarta; CIS – Minsk; EU – Brussels; OPEC – Vienna.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 119,
+   "text": "Solifluction is a geomorphic process involving a special type of soil flow that is noticed in",
+   "options": {
+    "A": "desert regions",
+    "B": "karst regions",
+    "C": "permafrost regions",
+    "D": "savanna regions"
+   },
+   "topics": [
+    "geography/geomorphology/weathering-and-erosion"
+   ],
+   "explanation": "Solifluction is the slow downslope flow of water-saturated soil over frozen ground, typical of periglacial and permafrost areas.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 120,
+   "text": "Which one of the following geologic time periods is associated with the first appearance of the marsupials?",
+   "options": {
+    "A": "Lower Cretaceous",
+    "B": "Upper Cretaceous",
+    "C": "Early Jurassic",
+    "D": "Middle Jurassic"
+   },
+   "topics": [
+    "geography/physical/general-miscellaneous",
+    "biology/genetics/evolution"
+   ],
+   "explanation": "The oldest known metatherians (the marsupial lineage) date from the Lower (Early) Cretaceous, about 125 million years ago. The usual example is Sinodelphys szalayi from the Yixian Formation of China, which was described as the earliest marsupial relative.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": "A 2021 re-study argued Sinodelphys is a eutherian. Other Early Cretaceous metatherian fossils keep the answer at the Lower Cretaceous."
+  },
+  {
+   "n": 121,
+   "text": "Which of the following statements about the Border Roads Organization (BRO) is/are correct?\n1. BRO is concerned with the construction and maintenance of roads in strategically sensitive areas.\n2. BRO undertakes snow clearance in high altitude areas.\nSelect the correct answer using the code given below.",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "current-affairs/defence-security/armed-forces-and-capfs",
+    "geography/indian/transport"
+   ],
+   "explanation": "BRO builds and maintains roads, bridges and tunnels in border and strategic areas, and clears snow on high passes such as Zojila and Rohtang.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 122,
+   "text": "Which among the following countries is not a member of the North Atlantic Treaty Organization (NATO)?",
+   "options": {
+    "A": "Hungary",
+    "B": "Poland",
+    "C": "Belarus",
+    "D": "Turkey"
+   },
+   "topics": [
+    "current-affairs/international/international-organisations"
+   ],
+   "explanation": "Belarus is a Russian ally (CSTO member), not a NATO member. Turkey joined NATO in 1952, and Hungary and Poland in 1999.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 123,
+   "text": "Which of the following statements is/are correct?\n1. The 15th ASEAN-India Summit was held virtually in March 2022.\n2. European Union is India's largest regional trading partner.\nSelect the correct answer using the code given below.",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "current-affairs/international/bilateral-relations-and-summits"
+   ],
+   "explanation": "The 15th ASEAN–India Summit was held in Manila in November 2017; the virtual one in October 2021 was the 18th. The EU, taken as a bloc, is one of India's largest trading partners and is described as its largest regional trading partner.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 124,
+   "text": "What is the term of office of the Chairperson and Members of the National Human Rights Commission?",
+   "options": {
+    "A": "5 years or up to 70 years of age",
+    "B": "3 years or up to 70 years of age",
+    "C": "5 years or up to 65 years of age",
+    "D": "3 years or up to 65 years of age"
+   },
+   "topics": [
+    "polity/non-constitutional-bodies/human-rights-commissions"
+   ],
+   "explanation": "The Protection of Human Rights (Amendment) Act, 2019 cut the term to 3 years or until age 70, whichever is earlier (it was 5 years earlier).",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  },
+  {
+   "n": 125,
+   "text": "Which of the following sets of nations are members of the BIMSTEC Initiative?",
+   "options": {
+    "A": "Bangladesh, Bhutan, Nepal, India and Sri Lanka",
+    "B": "Bangladesh, Bhutan, Nepal, India, Sri Lanka, Thailand and Myanmar",
+    "C": "Bangladesh, Bhutan, Nepal, India, Sri Lanka and Maldives",
+    "D": "Bangladesh, Bhutan, Nepal, India, Myanmar, Sri Lanka and Indonesia"
+   },
+   "topics": [
+    "current-affairs/international/international-organisations"
+   ],
+   "explanation": "BIMSTEC has seven members: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "OFFICIALLY_VERIFIED",
+   "answerSource": "UPSC final answer key, Series A",
+   "notes": null
+  }
+ ]
+}

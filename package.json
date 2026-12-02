@@ -1,0 +1,12 @@
+{
+  "name": "capf-pyq-master",
+  "private": true,
+  "scripts": {
+    "db": "npm --prefix server run db",
+    "dev:api": "npm --prefix server run dev",
+    "dev:web": "npm --prefix client run dev",
+    "setup": "npm --prefix server install && npm --prefix client install && npm --prefix server run migrate && npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build"
+  }
+}

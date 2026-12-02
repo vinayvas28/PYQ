@@ -1,0 +1,146 @@
+{
+  "_note": "Subject > Chapter > Topic. Every chapter ends with a 'General / Miscellaneous' topic so a question is never forced into a wrong topic. Syllabus mapping (UPSC CAPF Paper I): General Mental Ability -> gma; General Science -> physics, chemistry, biology, environment, scitech; Current Events -> current-affairs; Indian Polity and Economy -> polity, economy; History of India -> history; Indian and World Geography -> geography.",
+  "subjects": [
+    {
+      "slug": "history", "name": "History",
+      "chapters": [
+        { "slug": "ancient", "name": "Ancient History", "topics": ["Prehistoric Period", "Indus Valley Civilization", "Vedic Period", "Mahajanapadas", "Buddhism", "Jainism", "Mauryan Empire", "Post-Mauryan Period", "Sangam Age", "Gupta Empire", "Post-Gupta and Early Medieval Kingdoms", "Ancient Literature and Sources", "General / Miscellaneous"] },
+        { "slug": "medieval", "name": "Medieval History", "topics": ["Early Medieval South India (Cholas, Chalukyas, Pallavas)", "Rajputs", "Arab and Turkish Invasions", "Delhi Sultanate", "Vijayanagara and Bahmani Kingdoms", "Mughal Empire", "Marathas", "Bhakti Movement", "Sufi Movement", "Sikhism", "Medieval Administration and Economy", "General / Miscellaneous"] },
+        { "slug": "modern", "name": "Modern History", "topics": ["Advent of Europeans", "Expansion of British Rule", "British Policies and Administration", "Economic Impact of British Rule", "Socio-Religious Reform Movements", "Peasant and Tribal Movements", "Revolt of 1857", "Constitutional Developments", "Press and Education", "General / Miscellaneous"] },
+        { "slug": "national-movement", "name": "Indian National Movement", "topics": ["Rise of Nationalism", "Indian National Congress", "Moderates and Extremists", "Partition of Bengal and Swadeshi", "Revolutionary Movement", "Gandhian Era", "Non-Cooperation and Khilafat", "Civil Disobedience", "Quit India Movement", "INA and Subhas Chandra Bose", "Partition and Independence", "Personalities", "General / Miscellaneous"] },
+        { "slug": "art-culture", "name": "Art and Culture", "topics": ["Architecture and Temples", "Sculpture and Painting", "Music and Dance", "Literature and Languages", "Religion and Philosophy", "Festivals, Fairs and Heritage", "General / Miscellaneous"] },
+        { "slug": "world", "name": "World History", "topics": ["Revolutions", "World Wars", "Colonialism and Decolonisation", "General / Miscellaneous"] }
+      ]
+    },
+    {
+      "slug": "geography", "name": "Geography",
+      "chapters": [
+        { "slug": "physical", "name": "Physical Geography", "topics": ["Universe and Solar System", "Earth: Interior and Structure", "Latitudes, Longitudes and Time", "Rocks and Minerals", "General / Miscellaneous"] },
+        { "slug": "geomorphology", "name": "Geomorphology", "topics": ["Plate Tectonics", "Earthquakes and Volcanoes", "Landforms", "Weathering and Erosion", "General / Miscellaneous"] },
+        { "slug": "climatology", "name": "Climatology", "topics": ["Atmosphere", "Winds and Pressure Belts", "Cyclones and Air Masses", "Climate Types", "General / Miscellaneous"] },
+        { "slug": "oceanography", "name": "Oceanography", "topics": ["Ocean Relief", "Ocean Currents", "Tides", "General / Miscellaneous"] },
+        { "slug": "indian", "name": "Indian Geography", "topics": ["Location and Physiography", "Rivers and Drainage", "Climate and Monsoon", "Soils", "Natural Vegetation", "Mineral and Energy Resources", "Agriculture", "Industries", "Transport", "Population", "States, Borders and Places", "General / Miscellaneous"] },
+        { "slug": "world", "name": "World Geography", "topics": ["Continents and Countries", "Rivers, Lakes and Mountains", "Straits, Seas and Islands", "Places in News", "General / Miscellaneous"] },
+        { "slug": "human-economic", "name": "Human and Economic Geography", "topics": ["Population and Settlement", "Tribes", "Economic Activities", "General / Miscellaneous"] }
+      ]
+    },
+    {
+      "slug": "polity", "name": "Indian Polity and Constitution",
+      "chapters": [
+        { "slug": "background", "name": "Historical Background and Making of the Constitution", "topics": ["Historical Background", "Constituent Assembly", "Sources of the Constitution", "General / Miscellaneous"] },
+        { "slug": "preamble-features", "name": "Preamble and Salient Features", "topics": ["Preamble", "Salient Features", "Union and its Territory", "Citizenship", "General / Miscellaneous"] },
+        { "slug": "rights-duties", "name": "Fundamental Rights, DPSP and Duties", "topics": ["Fundamental Rights", "Writs", "Directive Principles of State Policy", "Fundamental Duties", "General / Miscellaneous"] },
+        { "slug": "union-executive", "name": "Union Executive", "topics": ["President", "Vice-President", "Prime Minister and Council of Ministers", "Attorney General", "General / Miscellaneous"] },
+        { "slug": "parliament", "name": "Parliament", "topics": ["Lok Sabha and Rajya Sabha", "Parliamentary Procedure", "Money Bill and Budget Procedure", "Parliamentary Committees", "General / Miscellaneous"] },
+        { "slug": "judiciary", "name": "Judiciary", "topics": ["Supreme Court", "High Courts", "Judicial Review and Landmark Cases", "Subordinate Courts and Tribunals", "General / Miscellaneous"] },
+        { "slug": "state-government", "name": "State Government", "topics": ["Governor", "Chief Minister and Council of Ministers", "State Legislature", "General / Miscellaneous"] },
+        { "slug": "federalism", "name": "Federalism and Centre-State Relations", "topics": ["Centre-State Relations", "Schedules", "Special Provisions and Scheduled Areas", "Inter-State Relations", "General / Miscellaneous"] },
+        { "slug": "emergency", "name": "Emergency Provisions", "topics": ["National Emergency", "President's Rule", "Financial Emergency", "General / Miscellaneous"] },
+        { "slug": "local-government", "name": "Local Government", "topics": ["Panchayati Raj", "Municipalities", "General / Miscellaneous"] },
+        { "slug": "constitutional-bodies", "name": "Constitutional Bodies", "topics": ["Election Commission", "UPSC and State PSCs", "Finance Commission", "CAG", "National Commissions (SC/ST/BC)", "General / Miscellaneous"] },
+        { "slug": "non-constitutional-bodies", "name": "Non-Constitutional and Statutory Bodies", "topics": ["NITI Aayog", "Human Rights Commissions", "Lokpal, CVC and CBI", "General / Miscellaneous"] },
+        { "slug": "amendments", "name": "Constitutional Amendments", "topics": ["Amendment Procedure", "Important Amendments", "Basic Structure", "General / Miscellaneous"] },
+        { "slug": "elections", "name": "Elections and Political Parties", "topics": ["Electoral System", "Anti-Defection Law", "Political Parties", "General / Miscellaneous"] }
+      ]
+    },
+    {
+      "slug": "economy", "name": "Indian Economy",
+      "chapters": [
+        { "slug": "basics", "name": "Basic Economics", "topics": ["Demand, Supply and Markets", "Economic Systems", "General / Miscellaneous"] },
+        { "slug": "national-income", "name": "National Income", "topics": ["GDP, GNP and NNP", "Measurement Methods", "General / Miscellaneous"] },
+        { "slug": "banking", "name": "Banking and Financial Markets", "topics": ["Commercial Banks", "RBI", "Non-Banking and Financial Institutions", "Capital Markets", "Financial Inclusion", "General / Miscellaneous"] },
+        { "slug": "monetary", "name": "Money, Inflation and Monetary Policy", "topics": ["Money Supply", "Inflation", "Monetary Policy Tools", "General / Miscellaneous"] },
+        { "slug": "fiscal", "name": "Fiscal Policy, Budget and Taxation", "topics": ["Budget and Deficits", "Taxation and GST", "Public Debt", "General / Miscellaneous"] },
+        { "slug": "planning", "name": "Economic Planning and Development", "topics": ["Five-Year Plans", "Economic Reforms (LPG)", "Indian Economic Development", "General / Miscellaneous"] },
+        { "slug": "poverty-employment", "name": "Poverty, Unemployment and Inclusive Growth", "topics": ["Poverty", "Unemployment", "Human Development", "Welfare Schemes", "General / Miscellaneous"] },
+        { "slug": "agriculture", "name": "Agriculture", "topics": ["Agricultural Policy and MSP", "Land Reforms", "Food Security and PDS", "General / Miscellaneous"] },
+        { "slug": "industry", "name": "Industry and Infrastructure", "topics": ["Industrial Policy", "MSMEs", "Infrastructure", "General / Miscellaneous"] },
+        { "slug": "external", "name": "External Sector", "topics": ["Balance of Payments", "Foreign Exchange and Trade", "International Economic Organisations", "General / Miscellaneous"] }
+      ]
+    },
+    {
+      "slug": "biology", "name": "Biology",
+      "chapters": [
+        { "slug": "cell", "name": "Cell Biology", "topics": ["Cell Structure", "Cell Organelles", "Cell Division (Mitosis and Meiosis)", "DNA and RNA", "Biomolecules and Enzymes", "General / Miscellaneous"] },
+        { "slug": "physiology", "name": "Human Physiology", "topics": ["Digestive System", "Respiratory System", "Circulatory System and Blood", "Excretory System", "Nervous System and Sense Organs", "Endocrine System and Hormones", "Skeletal and Muscular System", "General / Miscellaneous"] },
+        { "slug": "genetics", "name": "Genetics and Evolution", "topics": ["Mendelian Inheritance", "Chromosomes and Sex Determination", "Genetic Disorders", "Evolution", "General / Miscellaneous"] },
+        { "slug": "plants", "name": "Plant Biology", "topics": ["Plant Structure", "Photosynthesis", "Plant Hormones", "Plant Reproduction", "General / Miscellaneous"] },
+        { "slug": "reproduction", "name": "Reproduction", "topics": ["Human Reproduction", "Reproductive Health", "General / Miscellaneous"] },
+        { "slug": "classification", "name": "Classification of Organisms", "topics": ["Taxonomy", "Animal Kingdom", "Plant Kingdom", "General / Miscellaneous"] },
+        { "slug": "microbiology", "name": "Microbiology", "topics": ["Bacteria", "Viruses", "Fungi and Protozoa", "General / Miscellaneous"] },
+        { "slug": "diseases", "name": "Diseases and Immunity", "topics": ["Communicable Diseases", "Non-Communicable Diseases", "Immunity and Vaccines", "General / Miscellaneous"] },
+        { "slug": "nutrition", "name": "Nutrition and Health", "topics": ["Vitamins", "Minerals", "Balanced Diet and Deficiency Diseases", "General / Miscellaneous"] },
+        { "slug": "biotech", "name": "Biotechnology", "topics": ["Genetic Engineering", "Applications of Biotechnology", "General / Miscellaneous"] }
+      ]
+    },
+    {
+      "slug": "physics", "name": "Physics",
+      "chapters": [
+        { "slug": "units", "name": "Units and Measurement", "topics": ["SI Units", "Dimensions", "General / Miscellaneous"] },
+        { "slug": "mechanics", "name": "Mechanics", "topics": ["Motion", "Force and Laws of Motion", "Work, Energy and Power", "Gravitation", "Properties of Matter (Fluids, Pressure, Elasticity)", "General / Miscellaneous"] },
+        { "slug": "heat", "name": "Heat and Thermodynamics", "topics": ["Temperature and Heat", "Heat Transfer", "Thermodynamics", "General / Miscellaneous"] },
+        { "slug": "optics", "name": "Light and Optics", "topics": ["Reflection", "Refraction and Lenses", "Dispersion and Colour", "Human Eye and Optical Instruments", "General / Miscellaneous"] },
+        { "slug": "waves", "name": "Sound and Waves", "topics": ["Sound", "Waves", "General / Miscellaneous"] },
+        { "slug": "electricity", "name": "Electricity", "topics": ["Electric Current and Circuits", "Electrostatics", "General / Miscellaneous"] },
+        { "slug": "magnetism", "name": "Magnetism", "topics": ["Magnetic Effects of Current", "Electromagnetic Induction", "General / Miscellaneous"] },
+        { "slug": "modern", "name": "Modern Physics", "topics": ["Atoms and Nuclei", "Radioactivity", "Semiconductors and Electronics", "General / Miscellaneous"] }
+      ]
+    },
+    {
+      "slug": "chemistry", "name": "Chemistry",
+      "chapters": [
+        { "slug": "matter", "name": "Matter and Its Nature", "topics": ["States of Matter", "Mixtures and Separation", "General / Miscellaneous"] },
+        { "slug": "atomic", "name": "Atomic Structure", "topics": ["Atomic Models", "Isotopes and Isobars", "General / Miscellaneous"] },
+        { "slug": "periodic", "name": "Periodic Table", "topics": ["Periodic Classification", "Periodic Properties", "General / Miscellaneous"] },
+        { "slug": "bonding", "name": "Chemical Bonding", "topics": ["Ionic and Covalent Bonds", "General / Miscellaneous"] },
+        { "slug": "reactions", "name": "Chemical Reactions", "topics": ["Types of Reactions", "Oxidation and Reduction", "Electrochemistry", "General / Miscellaneous"] },
+        { "slug": "acids", "name": "Acids, Bases and Salts", "topics": ["pH", "Common Salts and Uses", "General / Miscellaneous"] },
+        { "slug": "metals", "name": "Metals and Non-Metals", "topics": ["Properties of Metals", "Metallurgy and Alloys", "Non-Metals", "General / Miscellaneous"] },
+        { "slug": "carbon", "name": "Carbon and Organic Chemistry", "topics": ["Allotropes of Carbon", "Hydrocarbons", "Polymers", "General / Miscellaneous"] },
+        { "slug": "everyday", "name": "Everyday Chemistry", "topics": ["Chemicals in Daily Life", "Fertilisers and Pesticides", "Fuels", "General / Miscellaneous"] }
+      ]
+    },
+    {
+      "slug": "environment", "name": "Environment and Ecology",
+      "chapters": [
+        { "slug": "ecology", "name": "Ecosystems and Ecology", "topics": ["Ecosystems", "Food Chains and Food Webs", "Ecological Pyramids", "Biogeochemical Cycles", "General / Miscellaneous"] },
+        { "slug": "biodiversity", "name": "Biodiversity and Conservation", "topics": ["Biodiversity", "Endangered Species", "Protected Areas", "Conservation Programmes", "General / Miscellaneous"] },
+        { "slug": "pollution", "name": "Environmental Pollution", "topics": ["Air Pollution", "Water Pollution", "Soil and Solid Waste", "General / Miscellaneous"] },
+        { "slug": "climate-change", "name": "Climate Change", "topics": ["Greenhouse Effect and Global Warming", "Ozone Depletion", "General / Miscellaneous"] },
+        { "slug": "conventions", "name": "Environmental Conventions and Institutions", "topics": ["International Conventions", "Indian Laws and Institutions", "General / Miscellaneous"] }
+      ]
+    },
+    {
+      "slug": "scitech", "name": "Science and Technology",
+      "chapters": [
+        { "slug": "space", "name": "Space Technology", "topics": ["ISRO Missions", "Satellites and Launch Vehicles", "Global Space Missions", "General / Miscellaneous"] },
+        { "slug": "defence", "name": "Defence Technology", "topics": ["Missiles", "Military Equipment and Exercises", "General / Miscellaneous"] },
+        { "slug": "it", "name": "Information and Communication Technology", "topics": ["Computers and Internet", "Cyber Security", "Artificial Intelligence", "General / Miscellaneous"] },
+        { "slug": "nuclear", "name": "Nuclear Technology", "topics": ["Nuclear Energy", "General / Miscellaneous"] },
+        { "slug": "emerging", "name": "Emerging Technologies", "topics": ["Biotechnology Applications", "Nanotechnology", "Energy Technologies", "General / Miscellaneous"] }
+      ]
+    },
+    {
+      "slug": "gma", "name": "General Mental Ability",
+      "chapters": [
+        { "slug": "verbal-reasoning", "name": "Verbal and Logical Reasoning", "topics": ["Analogy", "Classification (Odd One Out)", "Coding-Decoding", "Blood Relations", "Direction and Distance", "Syllogisms", "Statements and Conclusions", "Seating and Arrangement", "Logical Puzzles", "General / Miscellaneous"] },
+        { "slug": "series", "name": "Series", "topics": ["Number Series", "Alphabet Series", "General / Miscellaneous"] },
+        { "slug": "non-verbal", "name": "Non-Verbal Reasoning", "topics": ["Figures and Patterns", "Mirror and Water Images", "Cubes and Dice", "General / Miscellaneous"] },
+        { "slug": "quant", "name": "Quantitative Aptitude", "topics": ["Number System", "HCF and LCM", "Percentage", "Ratio and Proportion", "Average", "Profit and Loss", "Simple and Compound Interest", "Time and Work", "Time, Speed and Distance", "Mensuration", "Algebra", "Probability and Counting", "Calendar and Clock", "General / Miscellaneous"] },
+        { "slug": "data", "name": "Data Interpretation and Sufficiency", "topics": ["Data Interpretation", "Data Sufficiency", "General / Miscellaneous"] }
+      ]
+    },
+    {
+      "slug": "current-affairs", "name": "Current Affairs",
+      "chapters": [
+        { "slug": "national", "name": "National Affairs", "topics": ["Government Schemes", "Policies and Legislation", "Important Appointments", "General / Miscellaneous"] },
+        { "slug": "international", "name": "International Affairs", "topics": ["International Organisations", "Bilateral Relations and Summits", "Global Events", "General / Miscellaneous"] },
+        { "slug": "defence-security", "name": "Defence and Security", "topics": ["Internal Security", "Armed Forces and CAPFs", "Exercises and Operations", "General / Miscellaneous"] },
+        { "slug": "economy", "name": "Economy in News", "topics": ["Reports and Indices", "Economic Developments", "General / Miscellaneous"] },
+        { "slug": "scitech", "name": "Science and Technology in News", "topics": ["Missions and Discoveries", "General / Miscellaneous"] },
+        { "slug": "awards-sports", "name": "Awards, Sports and Personalities", "topics": ["Awards and Honours", "Sports", "Books and Authors", "Personalities", "General / Miscellaneous"] },
+        { "slug": "places-events", "name": "Places, Days and Events", "topics": ["Places in News", "Important Days and Themes", "General / Miscellaneous"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+ "year": 2023,
+ "paper": "I",
+ "totalQuestions": 125,
+ "maxMarks": 250,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "Booklet Series A (FWLB-F-GAI). Marking per booklet instruction 10: one-third of a question's marks deducted per wrong answer. Final key: 3 items dropped (Q70, Q102, Q111), 122 taken for scoring.",
+ "questionPaper": {
+  "title": "UPSC CAPF (ACs) Examination 2023, Paper I: General Ability and Intelligence (Series A)",
+  "url": "https://upsc.gov.in/sites/default/files/QP_CAPF_2023_GAI_07082023.pdf",
+  "archiveUrl": "https://web.archive.org/web/20240506113555id_/https://upsc.gov.in/sites/default/files/QP_CAPF_2023_GAI_07082023.pdf",
+  "localPath": "research/sources/upsc/2023_paper1.pdf",
+  "isOfficial": true,
+  "series": "A"
+ },
+ "answerKey": {
+  "title": "UPSC final answer key, CAPF (ACs) Examination 2023, General Ability and Intelligence (Series A)",
+  "url": "https://upsc.gov.in/sites/default/files/AnsKey-CAPF-AC-2023-GAT-090724.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/upsc/2023_answerkey.pdf",
+  "isOfficial": true,
+  "series": "A"
+ }
+}

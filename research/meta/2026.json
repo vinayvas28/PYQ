@@ -1,0 +1,19 @@
+{
+ "year": 2026,
+ "paper": "I",
+ "totalQuestions": 125,
+ "maxMarks": 250,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "Booklet Series A (TARP-A-GAT). Marking per instruction 10 on the booklet cover: one-third of the marks of a question deducted for each wrong answer. UPSC publishes the final key only after the final result, so answers are provisional.",
+ "questionPaper": {
+  "title": "UPSC CAPF (ACs) Examination 2026, Paper I: General Ability and Intelligence (Series A)",
+  "url": "https://www.upsc.gov.in/uploads/2026/07/QP-CAPF-Exam-2026-GENERAL-ABILITY-AND-INTELLIGENCE-200726.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/upsc/2026_paper1.pdf",
+  "isOfficial": true,
+  "series": "A"
+ },
+ "answerKey": null
+}

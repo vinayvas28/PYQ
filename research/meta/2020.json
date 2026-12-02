@@ -1,0 +1,17 @@
+{
+ "year": 2020, "paper": "I", "totalQuestions": 125, "maxMarks": 250, "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333, "series": "A",
+ "notes": "Booklet Series A (VMI-U-LHW), exam held 20 December 2020. Marking per booklet instruction 10: one-third of a question's marks deducted per wrong answer. Final key: no items dropped.",
+ "questionPaper": {
+  "title": "UPSC CAPF (ACs) Examination 2020, Paper I: General Ability and Intelligence (Series A)",
+  "url": "https://upsc.gov.in/sites/default/files/QP-CAPF-20-Gen_Ability_Intelligence.pdf",
+  "archiveUrl": "https://web.archive.org/web/20220816024347id_/https://upsc.gov.in/sites/default/files/QP-CAPF-20-Gen_Ability_Intelligence.pdf",
+  "localPath": "research/sources/upsc/2020_paper1.pdf", "isOfficial": true, "series": "A"
+ },
+ "answerKey": {
+  "title": "UPSC final answer key, CAPF (ACs) Examination 2020, General Ability and Intelligence (Series A)",
+  "url": "https://upsc.gov.in/sites/default/files/AnsKey-CAPF-2020-040322.pdf",
+  "archiveUrl": "https://web.archive.org/web/20220722095857id_/https://upsc.gov.in/sites/default/files/AnsKey-CAPF-2020-040322.pdf",
+  "localPath": "research/sources/upsc/2020_answerkey.pdf", "isOfficial": true, "series": "A"
+ }
+}
