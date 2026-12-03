@@ -1,0 +1,19 @@
+{
+ "year": 2018,
+ "paper": "I",
+ "totalQuestions": 125,
+ "maxMarks": 250,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "Booklet Series A (BTS-U-GHYT). Marking per booklet instruction 10: one-third of a question's marks deducted per wrong answer. No official final key located, so answers are provisional.",
+ "questionPaper": {
+  "title": "UPSC CAPF (ACs) Examination 2018, Paper I: General Ability and Intelligence (Series A)",
+  "url": "https://www.upsc.gov.in/sites/default/files/CAPF-2018-GENERAL-ABILITY.pdf",
+  "archiveUrl": "https://web.archive.org/web/20180826142542id_/http://www.upsc.gov.in:80/sites/default/files/CAPF-2018-GENERAL-ABILITY.pdf",
+  "localPath": "research/sources/upsc/2018_paper1.pdf",
+  "isOfficial": true,
+  "series": "A"
+ },
+ "answerKey": null
+}

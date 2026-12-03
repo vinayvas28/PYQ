@@ -24,7 +24,7 @@ Last updated: 2 December 2026.
 | 3. Question bank | **Done** | CRUD, taxonomy navigation, filters, search, MCQ rendering, reveal + explanation |
 | 4. User progress | **Done** | Attempts, history, bookmarks, revision, review marks, drafts, backup/restore |
 | 5. Analytics & mocks | **Done** | Charts, subject/chapter/topic tables, weak areas, 8 practice modes, timed mocks with palette and auto-submit |
-| 6. PYQ ingestion | **In progress (6 of 11 years, 750 questions)** | **2019, 2020, 2022, 2023: 125/125 each, officially verified** (5 dropped items stored as Disputed). 2024 and 2026: 125/125 each, answers provisional (no official key yet). See RESEARCH_SOURCES.md |
+| 6. PYQ ingestion | **Done (11 of 11 years, 1,375 questions)** | Officially verified: 2016, 2017, 2019, 2020, 2022, 2023. Provisional: 2018, 2021, 2024, 2025, 2026. 2016, 2017 and 2025 question text is from non-official scans. See RESEARCH_SOURCES.md |
 | 7. Testing & deployment | **Partly done** | 23 automated tests, browser end-to-end check, deployment notes in SETUP.md |
 
 ## Verified so far
@@ -42,6 +42,6 @@ Last updated: 2 December 2026.
 
 ## Next steps (in order)
 
-1. Find the 2016, 2017, 2021 and 2025 question papers and a complete 2018 paper; find the 2018, 2021 and 2024 keys. Apply the 2026 key once UPSC publishes it (transcription is done).
-2. Settle the questions left without an answer (2024: 14; 2026: 10), then explain them; write the 2023 Q105 explanation once a source is found.
-3. Review the 2020 items where the official key conflicts with standard sources (Q50, Q57, Q72).
+1. Find official keys for 2018, 2021, 2024 and 2025, and apply the 2026 key when UPSC publishes it (`build_paper.py` re-checks every answer).
+2. Replace the non-official 2016, 2017 and 2025 paper copies with official ones if they can be obtained.
+3. Review questions flagged "LOW CONFIDENCE", "AMBIGUITY" or "NO SOURCE FOUND", and the 2020 items where the official key conflicts with standard sources (Q50, Q57, Q72).

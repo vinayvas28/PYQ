@@ -213,13 +213,13 @@
    "topics": [
     "physics/magnetism/electromagnetic-induction"
    ],
-   "explanation": null,
+   "explanation": "Transformers and induction cookers work by electromagnetic induction, and a moving-coil galvanometer uses induced eddy currents in its metal frame to damp the coil's swings. An electron microscope focuses electrons with steady magnetic fields (magnetic lenses), not induction.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "D",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Both a galvanometer (torque on a current loop) and an electron microscope (magnetic lenses) work without relying on induction; answer left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: Without the eddy-current damping point, a galvanometer (a coil turned by a magnetic torque) could also be called unrelated to induction. D is the most defensible answer; confirm with the official key."
   },
   {
    "n": 11,
@@ -395,13 +395,13 @@
    "topics": [
     "chemistry/everyday/chemicals-in-daily-life"
    ],
-   "explanation": null,
+   "explanation": "Titanium dioxide occurs naturally (rutile, anatase); white lead is a manufactured (synthetic) basic lead carbonate; red lead reacts with the oil binder and steel (an anti-rust primer); chalk is an inert pigment, or extender.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "D",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Classification of these pigments varies between sources; answer left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: Pigment classifications differ between textbooks: chalk is sometimes called a 'natural' pigment and TiO₂ a synthetic one, which gives option A. D follows the usual chemistry-textbook reading of chalk as an inert extender."
   },
   {
    "n": 20,
@@ -759,13 +759,13 @@
    "topics": [
     "geography/climatology/atmosphere"
    ],
-   "explanation": null,
+   "explanation": "Hail falls from dense cumulonimbus clouds and hailstones show concentric layers of ice (NCERT describes hail as rain passing through colder layers and freezing). In India hailstorms are mainly a pre-monsoon (March–May) and winter event, not a monsoon-season one, so A is the incorrect statement.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "A",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Option (a) is wrong for India (hail is mainly pre-monsoon), and (c) describes sleet rather than hail; answer left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: Option C's wording (rain from a warmer upper layer freezing in a sub-freezing lower layer) is really the definition of sleet, so C can also be called incorrect. A is chosen because C follows NCERT's wording for hail."
   },
   {
    "n": 38,
@@ -800,13 +800,13 @@
     "environment/biodiversity/endangered-species",
     "current-affairs/places-events/places-in-news"
    ],
-   "explanation": null,
+   "explanation": "Similipal's black tigers are commonly called melanistic tigers (strictly pseudo-melanistic, caused by a mutation in the Taqpep gene), and in the wild they are known in India only from Similipal Tiger Reserve, Odisha.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "C",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Similipal tigers are pseudo-melanistic, though widely called melanistic; answer left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: Scientifically they are 'pseudo-melanistic', not truly melanistic, so a strict reading would reject statement 1 (answer B)."
   },
   {
    "n": 40,
@@ -1102,13 +1102,13 @@
    "topics": [
     "gma/quant/time-and-work"
    ],
-   "explanation": "A and B fill 7/60 of the tank per minute, so after 5 minutes it is 35/60 full. With C open the net rate is 7/60 − 10/60 = −3/60 per minute, so it empties 35/3 = 11 2/3 minutes after C is opened (16 2/3 minutes after the start).",
+   "explanation": "A and B fill 1/20 + 1/15 = 7/60 of the tank per minute, so after 5 minutes the tank is 7/12 full. With C open the net rate is 7/60 − 10/60 = −1/20 per minute, so the tank empties in (7/12) ÷ (1/20) = 35/3 = 11 2/3 minutes after C is opened.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "D",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Literal reading gives 16 2/3 min (not an option); 11 2/3 min is the time after tap C opens. Await official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: The question asks for the time 'after the start', which is 5 + 11 2/3 = 16 2/3 minutes and not among the options. Option D matches the time after tap C opens, so it is the intended answer."
   },
   {
    "n": 55,
@@ -1445,13 +1445,13 @@
     "history/ancient/mauryan-empire",
     "history/ancient/ancient-literature-and-sources"
    ],
-   "explanation": null,
+   "explanation": "Kautilya treats the king as the protector of svadharma, the varna order and the ashrama order (Arthashastra I.3–4), and in the conquered territory the new ruler is to keep that order in force.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "B",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Answer not confidently determinable without the specific source text; await official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: LOW CONFIDENCE: no passage of Book XIII (on conquered territory) was found that settles the exact wording. B is the reading most consistent with the Arthashastra's general scheme."
   },
   {
    "n": 72,
@@ -1507,13 +1507,13 @@
     "history/medieval/bhakti-movement",
     "history/art-culture/general-miscellaneous"
    ],
-   "explanation": null,
+   "explanation": "Bhuni, pachara and dopati appear in the carita (biography) literature of Sankaradeva and Madhavadeva as items of dress: cloth wraps and two-piece garments worn by men.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "D",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Answer not confidently determinable from general references; await official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: LOW CONFIDENCE: no glossary of these terms was found. D is chosen because 'dopati' (a two-piece cloth) and 'pachara' are recognisably garment words in Assamese."
   },
   {
    "n": 75,
@@ -1609,13 +1609,13 @@
    "topics": [
     "history/medieval/marathas"
    ],
-   "explanation": null,
+   "explanation": "Shivaji's navy was based on a chain of sea forts. He built Sindhudurg (1664–67) and fortified Kolaba (1680), and he captured and rebuilt Suvarnadurg and Vijaydurg as naval strongholds. Standard accounts list all four as Shivaji's naval forts.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "A",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Several of these forts pre-date Shivaji and were rebuilt/strengthened by him; answer depends on interpretation. Await official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: Suvarnadurg and Vijaydurg existed before Shivaji, who rebuilt and strengthened them. If 'erected' means newly built, only Sindhudurg and Kolaba qualify (option C)."
   },
   {
    "n": 80,
@@ -1629,13 +1629,13 @@
    "topics": [
     "history/medieval/medieval-administration-and-economy"
    ],
-   "explanation": null,
+   "explanation": "Accounts of Ahom Assam (e.g. in the NCERT/NIOS medieval history and Ahom chronicles) record that the Ahoms cast good matchlocks and cannon and made gunpowder. They also note that brass/bell-metal casting and refined sugar-making spread in this period, and that Sarthebari in Kamrup became famous for bell-metal (kanh) casting.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "D",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Statement-level sourcing needed (regional economic history); await official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: LOW CONFIDENCE on statement 2: no primary source was found that dates brass-casting and granulated-sugar making to this period as new crafts."
   },
   {
    "n": 81,
@@ -1795,13 +1795,13 @@
     "polity/background/historical-background",
     "polity/non-constitutional-bodies/general-miscellaneous"
    ],
-   "explanation": null,
+   "explanation": "The separation of accounts from audit was taken up as a financial reform in the 1920s, following the recommendations of the Reforms Enquiry (Muddiman) Committee of 1924, and was tried experimentally from 1924. The Indian Institute of Public Administration (1954) was set up on the recommendation of Paul H. Appleby's 1953 report.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "C",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Statement 2 is correct (IIPA, 1954, followed Appleby's report). Statement 1 needs a primary source; await official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: Statement 1 could not be checked against the Muddiman Committee report itself; some accounts credit the separation to the Montford-era financial reforms generally."
   },
   {
    "n": 89,
@@ -1875,13 +1875,13 @@
    "topics": [
     "polity/constitutional-bodies/upsc-and-state-pscs"
    ],
-   "explanation": null,
+   "explanation": "The Kothari Committee (1976) introduced the present preliminary + main (written and interview) structure. The Satish Chandra Committee (1989) reviewed the scheme, adding the essay paper and widening the optional subjects. The P.C. Hota Committee (2004) suggested an early, post-Class XII entry route. The Alagh Committee (2001) called for more objective methods of personality assessment.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "A",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Kothari Commission (1976) introduced the Mains (written + interview) structure; remaining pairings need verification. Await official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: LOW CONFIDENCE for B, C and D: only A-4 (Kothari) is firmly established, and options A and B differ only in the B and C pairings. Confirm with the official key."
   },
   {
    "n": 93,
@@ -1957,13 +1957,13 @@
     "polity/constitutional-bodies/finance-commission",
     "economy/fiscal/general-miscellaneous"
    ],
-   "explanation": null,
+   "explanation": "The 15th Finance Commission added 'tax and fiscal effort' (2.5% weight) as a horizontal devolution criterion, which the 14th did not use. The 14th FC used the 1971 population (17.5%) together with the 2011 population, while the 15th FC used the 2011 population, so statement 2 is wrong.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "A",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Statement 1 is correct (15th FC: tax and fiscal effort 2.5%). Statement 2 depends on whether 'demographic performance' (which uses 1971 population) counts; await official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: The 15th FC's 'demographic performance' criterion is built on 1971-based fertility data, so statement 2 can be read as correct, which would give C."
   },
   {
    "n": 97,
@@ -1978,13 +1978,13 @@
     "economy/poverty-employment/human-development",
     "current-affairs/economy/reports-and-indices"
    ],
-   "explanation": null,
+   "explanation": "Between NFHS-4 (2015–16) and NFHS-5 (2019–21), rural infant mortality and total fertility both fell (improved), but anaemia among rural children aged 6–59 months rose from about 59% to about 68%.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "C",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Both obesity in women and anaemia in children worsened in rural areas between NFHS-4 and NFHS-5; await official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: Obesity/overweight among rural women also rose (about 15% to 19.7%), so B also shows no improvement. C is chosen because anaemia in children is the headline deterioration."
   },
   {
    "n": 98,
@@ -2142,13 +2142,13 @@
     "economy/banking/financial-inclusion",
     "current-affairs/national/government-schemes"
    ],
-   "explanation": null,
+   "explanation": "PMMY was launched in April 2015 and its loans are collateral-free. MUDRA loans cover both term loans and working capital (including the MUDRA card), so C is not correct.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "C",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Both (b) (limit was ₹10 lakh, raised to ₹20 lakh in 2024) and (c) (Mudra covers working capital too) appear incorrect; await official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: B is also inaccurate at the time of the exam: the ceiling was ₹10 lakh, raised to ₹20 lakh only for Tarun Plus in October 2024, never ₹15 lakh. So the question has two incorrect statements; C is the one about the scheme's design."
   },
   {
    "n": 106,

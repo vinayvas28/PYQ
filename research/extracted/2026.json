@@ -52,13 +52,13 @@
     "current-affairs/economy/reports-and-indices",
     "geography/indian/mineral-and-energy-resources"
    ],
-   "explanation": null,
+   "explanation": "IRENA's Renewable Energy Statistics 2026 put India third in installed renewable capacity (about 250 GW at end-2025, after China and the USA, overtaking Brazil). GWEC's 2026 report ranks India fourth in cumulative wind capacity (after China, the USA and Germany).",
    "hasFigure": false,
-   "answer": null,
+   "answer": "C",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Depends on IRENA's Renewable Energy Statistics 2026 rankings, which need checking; left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "Sources: PIB/MNRE release of April 2026 on the IRENA statistics; GWEC Global Wind Report 2026, as reported in the press."
   },
   {
    "n": 3,
@@ -113,13 +113,13 @@
    "topics": [
     "current-affairs/national/general-miscellaneous"
    ],
-   "explanation": null,
+   "explanation": "The Black Swan Summit India 2026 (Bhubaneswar, 5–6 February 2026) was organised by the Government of Odisha with the Global Finance & Technology Network (GFTN) under the BharatNetra initiative, to promote Odisha as an AI, FinTech and InsurTech hub. Andhra Pradesh was not a co-organiser.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "B",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "2026 event; organiser details not verified. Left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "Sources: All India Radio / IBEF reports of February 2026."
   },
   {
    "n": 6,
@@ -154,13 +154,13 @@
     "scitech/nuclear/nuclear-energy",
     "current-affairs/national/policies-and-legislation"
    ],
-   "explanation": null,
+   "explanation": "The SHANTI Act, 2025 opens the civil nuclear sector to licensed private companies for plant operations, power generation and equipment manufacturing (plus selected activities such as fuel fabrication), while the Centre keeps control of the sensitive fuel cycle.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "A",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Needs the text of the SHANTI Act, 2025 to confirm which activities are licensed; left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "Sources: PIB explainer (Dec 2025) and legal commentaries; the Act's clause-level text was not checked."
   },
   {
    "n": 8,
@@ -214,13 +214,13 @@
    "topics": [
     "current-affairs/international/global-events"
    ],
-   "explanation": null,
+   "explanation": "Mundial do Queijo do Brasil is an international cheese and dairy competition held in São Paulo. At its 2026 edition Indian artisanal cheeses won four medals (one Super Gold, two Gold and one Silver), which the Prime Minister acknowledged in April 2026.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "C",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Statement 1 is correct (Mundial do Queijo is a cheese competition held in São Paulo); the number of Indian medals in 2026 is not verified. Left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "Sources: PM India release and press reports of 22 April 2026."
   },
   {
    "n": 11,
@@ -337,13 +337,13 @@
    "topics": [
     "economy/industry/industrial-policy"
    ],
-   "explanation": null,
+   "explanation": "The PLI schemes are part of the Make in India push, whose stated goal is to raise manufacturing's share of GDP to 25% and make India a leading manufacturing economy. Incentives are given on incremental sales over a base year, at sector-specific rates (typically about 4–6%), not a uniform 10–14%.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "A",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "The incentive rate differs by sector (often 4–6%, higher in some), so statement 2 depends on the source the examiner used; left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: the incentive rates differ by sector, and some sectors' slabs are higher, so statement 2 could be judged differently. Confirm with the official key."
   },
   {
    "n": 17,
@@ -482,13 +482,13 @@
     "economy/fiscal/budget-and-deficits",
     "current-affairs/economy/economic-developments"
    ],
-   "explanation": null,
+   "explanation": "Budget 2026–27 estimates gross tax revenue at ₹44.04 lakh crore, about 11.2% of GDP, and cuts the tariff on all dutiable goods imported for personal use from 20% to 10% (from 1 April 2026). Direct taxes (about 61% of the total) exceed indirect taxes, and effective capital expenditure (₹17.15 lakh crore, which adds capital grants) is higher than capital expenditure (₹12.22 lakh crore). So 2 and 3 are wrong.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "D",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Needs the Budget 2026–27 documents; not verified. Left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "Sources: PRS Budget Analysis 2026–27, RBI Bulletin, press reports of 1 February 2026."
   },
   {
    "n": 24,
@@ -563,13 +563,13 @@
    "topics": [
     "history/modern/press-and-education"
    ],
-   "explanation": null,
+   "explanation": "The first book printed in Tamil script, Thambiran Vanakkam (a translation of the Doctrina Christiana), was printed at Kollam in 1578. The first press in Bombay was imported from England in the 1670s through the efforts of the merchant Bhimji Parekh.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "C",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Sources differ: Thambiran Vanakkam (Tamil script) is dated 1578, while NCERT gives 1579 at Cochin. Bhimji Parekh's 1670s Bombay press is variously described. Left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: NCERT (Class X, 'Print Culture') dates the first Tamil book to 1579 at Cochin, which would make statement 1 wrong and give B."
   },
   {
    "n": 28,
@@ -623,13 +623,13 @@
    "topics": [
     "history/medieval/bhakti-movement"
    ],
-   "explanation": null,
+   "explanation": "The Bauls of Bengal, wandering mystic minstrels, grew partly out of the Sahajiya offshoot of Chaitanya's Vaishnavism from Nadia and have both Hindu and Muslim (Sufi-influenced) followers. Gaudiya Vaishnavism is the main tradition itself, and Ekasarana is Sankaradeva's Assamese order.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "D",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Both Sahajiya and Baul are linked to the post-Chaitanya tradition; the Bauls draw both Hindu and Muslim followers. Left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: the Vaishnava Sahajiyas (B) are the more direct offshoot of the Chaitanya tradition, but the clue 'followed by both Hindus and Muslims' points to the Bauls."
   },
   {
    "n": 31,
@@ -644,13 +644,13 @@
     "history/medieval/medieval-administration-and-economy",
     "history/art-culture/general-miscellaneous"
    ],
-   "explanation": null,
+   "explanation": "The Zawar mines (Udaipur, Rajasthan) worked zinc-bearing ores mixed with lead, silver and copper; by about the 14th century zinc was being produced there by downward distillation in retorts, which was unique to India. Abul Fazl's Ain-i Akbari speaks of zinc as a metal unknown to the ancients.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "D",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "Needs a citation on the Zawar (Rajasthan) zinc-distillation chronology and Abul Fazl's remark. Left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: statement 3 rests on the Ain-i Akbari passage as cited in Irfan Habib's 'Technology in Medieval India'; it was not checked against the Ain itself."
   },
   {
    "n": 32,
@@ -848,13 +848,13 @@
     "polity/rights-duties/general-miscellaneous",
     "current-affairs/international/international-organisations"
    ],
-   "explanation": null,
+   "explanation": "The UDHR (1948) contains all four: freedom from arbitrary arrest (Art. 9), from slavery (Art. 4), and from torture or inhuman or degrading treatment (Art. 5), and the right to rest and leisure (Art. 24). As printed, no option is correct.",
    "hasFigure": false,
-   "answer": null,
+   "answer": "D",
    "dropped": false,
    "status": "NEEDS_REVIEW",
-   "answerSource": null,
-   "notes": "All four appear in the UDHR (Articles 9, 4, 5 and 24), so the item has no correct option as printed; possible drop. Left for the official key."
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: likely to be dropped by UPSC. D is recorded only as the most probable intended answer, since examiners tend to treat rest and leisure as a socio-economic right outside the 'core' UDHR."
   },
   {
    "n": 42,

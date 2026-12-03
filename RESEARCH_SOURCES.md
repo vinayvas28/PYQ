@@ -19,19 +19,25 @@ Coaching websites (Aglasem, Jagran Josh, Prepp, Careers360, etc.) were used **on
 
 ## Inventory (Paper I – General Ability and Intelligence)
 
-| Year | Question paper (official) | Final answer key (official) | In the bank |
+All 11 years are in the bank: **1,375 questions**.
+
+| Year | Question paper | Answer key | In the bank |
 |---|---|---|---|
-| 2016 | **Not found yet** | ✅ `AnsKey_CAPFACs_Exam_20160001.pdf` (Series A, 2 dropped) | — |
-| 2017 | **Not found yet** | ✅ `AnsKey-CAPF-2017.pdf` | — |
-| 2018 | ⚠ `CAPF-2018-GENERAL-ABILITY.pdf` known, but only truncated or failed captures so far | **Not found yet** | — |
-| 2019 | ✅ `QP-CAPF-19-GEA.pdf` (Series A, 48 pp) | ✅ `AnsKey-CAPF-2019-270922.pdf` (Series A, 1 dropped) | **125/125, officially verified** (Q14 dropped) |
-| 2020 | ✅ `QP-CAPF-20-Gen_Ability_Intelligence.pdf` (Series A) | ✅ `AnsKey-CAPF-2020-040322.pdf` (Series A, none dropped) | **125/125, all officially verified** |
-| 2021 | **Not found yet** | **Not found yet** | — |
-| 2022 | ✅ `QP-CAPF-22-GAI-080822.pdf` (Series A, 48 pp) | ✅ `AnsKey-CAPF-2022-130923.pdf` (Series A, 1 dropped) | **125/125, officially verified** (Q40 dropped) |
-| 2023 | ✅ `QP_CAPF_2023_GAI_07082023.pdf` (44 pp) | ✅ `AnsKey-CAPF-AC-2023-GAT-090724.pdf` (Series A, 3 dropped) | **125/125, officially verified** (Q70, Q102, Q111 dropped) |
-| 2024 | ✅ `QP_CAPF_2024_GEN-ABILITY-AND-INTELLI_05082024.pdf` (Series A) | **Not found yet** | **125/125, answers provisional** |
-| 2025 | **Not found yet** | ⚠ `AnsKey-CAPFACs-Exam-2025-GAI-110826.pdf` known, but the capture is an HTML page, not the PDF | — |
-| 2026 | ✅ `QP-CAPF-Exam-2026-GENERAL-ABILITY-AND-INTELLIGENCE-200726.pdf` (Series A, live on the new UPSC site) | **Not published yet** (UPSC releases final keys after the final result) | **125/125, answers provisional** |
+| 2016 | ⚠ Scan of the original Series A booklet via IASExamPortal (no upsc.gov.in copy found) | ✅ Official (Series A, 2 dropped) | 125/125, officially verified answers |
+| 2017 | ⚠ Scan of the original Series A booklet via IASExamPortal | ✅ Official (Series A, 1 dropped) | 125/125, officially verified answers |
+| 2018 | ✅ Official `CAPF-2018-GENERAL-ABILITY.pdf` (Series A, full 2018 capture) | **Not found** | 125/125, provisional answers |
+| 2019 | ✅ Official (Series A) | ✅ Official (1 dropped) | 125/125, officially verified |
+| 2020 | ✅ Official (Series A) | ✅ Official | 125/125, officially verified |
+| 2021 | ✅ Official `GENERAL ABILITY AND INTELLIGENCE_0.pdf` (Series A, archived 2022) | **Not found** | 125/125, provisional answers |
+| 2022 | ✅ Official (Series A) | ✅ Official (1 dropped) | 125/125, officially verified |
+| 2023 | ✅ Official (Series A) | ✅ Official (3 dropped) | 125/125, officially verified |
+| 2024 | ✅ Official (Series A) | **Not found** | 125/125, provisional answers |
+| 2025 | ⚠ Phone photos of a candidate's Series C booklet via Testbook | ⚠ Official key not retrievable; Testbook's unofficial key used only for cross-checking | 125/125, provisional answers |
+| 2026 | ✅ Official (Series A) | Not yet published | 125/125, provisional answers |
+
+**Non-official copies (2016, 2017, 2025).** UPSC no longer hosts these papers and no archived copy was found. The question text was transcribed from scans/photos of the printed booklets, which carry the booklet's own series code and page layout. They are marked `isOfficial: false` in the paper metadata. For 2016 and 2017 every transcribed question was checked against the official UPSC key with no disagreements, which confirms the scans match the official Series A booklets.
+
+**Provisional answers.** For 2018, 2021, 2024, 2025 and 2026 the answers are the maintainer's own and are labelled provisional in the app. Wherever an answer is uncertain, ambiguous, or has no source, the question's note says so (look for "AMBIGUITY", "LOW CONFIDENCE" or "NO SOURCE FOUND"). For 2025, every answer that differs from Testbook's unofficial key (22 questions) says so in its note.
 
 All the papers are bilingual scans with no text layer, so text extraction needs OCR or manual transcription (see DATA_IMPORT_GUIDE.md).
 
@@ -63,7 +69,7 @@ All the papers are bilingual scans with no text layer, so text extraction needs 
 
 ## Known limitations
 
-- **Missing originals**: question papers for 2016, 2017, 2021 and 2025, and a complete 2018 file. Coaching-site copies exist but are not used. Possible routes: an RTI request to UPSC, a library or institute archive, or further Wayback captures.
-- **Missing keys**: 2018, 2021, 2024 (not yet located) and 2026 (not yet published). Until then those answers can at best be *independently verified* with a cited reference per question.
+- **Non-official paper copies**: 2016, 2017 and 2025 come from coaching-site scans of the printed booklets. Official copies would still be preferable (RTI request to UPSC, or further Wayback captures).
+- **Missing keys**: 2018, 2021, 2024 and 2025 (not retrievable) and 2026 (not yet published). Re-run `build_paper.py` with a `keys/<year>.json` when one is found.
 - **Hindi text** is not transcribed yet (the schema supports `language`; English only for now).
 - **Current-affairs questions** are dated: answers reflect the facts at exam time, and explanations say so where relevant.

@@ -1,0 +1,26 @@
+{
+ "year": 2017,
+ "paper": "I",
+ "totalQuestions": 125,
+ "maxMarks": 250,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "Booklet Series A (U-GIA-JBOS). Question text transcribed from a scan of the original UPSC booklet hosted by IASExamPortal (no copy on upsc.gov.in found). Answers from the official UPSC final key (Series A): 1 item dropped (Q25). Marking per booklet instruction 10: one-third negative.",
+ "questionPaper": {
+  "title": "UPSC CAPF (ACs) Examination 2017, Paper I: General Ability and Intelligence (Series A), scanned booklet via IASExamPortal",
+  "url": "https://iasexamportal.com/sites/default/files/Download-UPSC-CAPF-AC-Exam-Paper-2017-general-ability-and-intelligence_www.iasexaportal.com_.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/thirdparty/2017_iasexamportal.pdf",
+  "isOfficial": false,
+  "series": "A"
+ },
+ "answerKey": {
+  "title": "UPSC final answer key, CAPF (ACs) Examination 2017, General Ability and Intelligence (Series A)",
+  "url": "http://www.upsc.gov.in/sites/default/files/AnsKey-CAPF-2017.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/upsc/2017_answerkey.pdf",
+  "isOfficial": true,
+  "series": "A"
+ }
+}

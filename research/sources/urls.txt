@@ -13,3 +13,8 @@
 2024_paper1.pdf https://upsc.gov.in/sites/default/files/QP_CAPF_2024_GEN-ABILITY-AND-INTELLI_05082024.pdf
 2025_answerkey.pdf https://www.upsc.gov.in/sites/default/files/AnsKey-CAPFACs-Exam-2025-GAI-110826.pdf
 2026_paper1.pdf https://www.upsc.gov.in/uploads/2026/07/QP-CAPF-Exam-2026-GENERAL-ABILITY-AND-INTELLIGENCE-200726.pdf
+2021_paper1.pdf https://upsc.gov.in/sites/default/files/GENERAL%20ABILITY%20AND%20INTELLIGENCE_0.pdf
+# Non-official copies (no upsc.gov.in copy found); kept in research/sources/thirdparty/
+# thirdparty/2016_iasexamportal.pdf https://iasexamportal.com/sites/default/files/Download-UPSC-CAPF-AC-Exam-Paper-2016-General-Ability-and-Intelligence_www.iasexaportal.com_.pdf
+# thirdparty/2017_iasexamportal.pdf https://iasexamportal.com/sites/default/files/Download-UPSC-CAPF-AC-Exam-Paper-2017-general-ability-and-intelligence_www.iasexaportal.com_.pdf
+# thirdparty/2025_testbook_setC.pdf https://cdn.testbook.com/1754209553241-UPSC%20CAPF%20AC%20Set-%20C%20Answer%20Key%20%26%20Question%20Paper.pdf/1754209555.pdf

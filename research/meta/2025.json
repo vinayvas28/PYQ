@@ -1,0 +1,19 @@
+{
+ "year": 2025,
+ "paper": "I",
+ "totalQuestions": 125,
+ "maxMarks": 250,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "C",
+ "notes": "Booklet Series C (FKKB-O-GAIT), exam held 3 August 2025. Question text transcribed from phone photographs of a candidate's original booklet published by Testbook (pen marks on the photos ignored). The official UPSC key (AnsKey-CAPFACs-Exam-2025-GAI-110826.pdf) could not be retrieved, so answers are the maintainer's provisional answers; where an unofficial Testbook key disagrees, the question notes say so.",
+ "questionPaper": {
+  "title": "UPSC CAPF (ACs) Examination 2025, Paper I: General Ability and Intelligence (Series C), photographed booklet via Testbook",
+  "url": "https://cdn.testbook.com/1754209553241-UPSC%20CAPF%20AC%20Set-%20C%20Answer%20Key%20%26%20Question%20Paper.pdf/1754209555.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/thirdparty/2025_testbook_setC.pdf",
+  "isOfficial": false,
+  "series": "C"
+ },
+ "answerKey": null
+}
