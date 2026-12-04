@@ -25,11 +25,13 @@ Last updated: 2 December 2026.
 | 4. User progress | **Done** | Attempts, history, bookmarks, revision, review marks, drafts, backup/restore |
 | 5. Analytics & mocks | **Done** | Charts, subject/chapter/topic tables, weak areas, 8 practice modes, timed mocks with palette and auto-submit |
 | 6. PYQ ingestion | **Done (11 of 11 years, 1,375 questions)** | Officially verified: 2016, 2017, 2019, 2020, 2022, 2023. Provisional: 2018, 2021, 2024, 2025, 2026. 2016, 2017 and 2025 question text is from non-official scans. See RESEARCH_SOURCES.md |
+| 6b. CDS GK ingestion | **Done (6 sittings, 720 questions)** | 2024-I to 2026-II. Officially verified: 2024-I, 2025-II. Provisional: 2024-II, 2025-I, 2026-I, 2026-II. New `exam` field (CAPF / CDS-I / CDS-II) on papers and questions; Exam filter in Practice; full-paper and mixed CDS mocks. See RESEARCH_SOURCES.md |
+| 6c. CSE Prelims GS I ingestion | **Done (2 years, 200 questions)** | 2025 officially verified, 2026 provisional. Exam value `CSE`, paper `GS-I`; Exam filter option and a mixed 100-question CSE mock. CSAT out of scope. See RESEARCH_SOURCES.md |
 | 7. Testing & deployment | **Partly done** | 23 automated tests, browser end-to-end check, deployment notes in SETUP.md |
 
 ## Verified so far
 
-- `npm test`: 23/23 passing. Covers creation and retrieval, classification, correct/incorrect evaluation, answer hiding and reveal, attempt history (wrong then right), bookmarks, revision, accuracy, mock scoring with negative marking, dropped-question exclusion, persistence through a fresh DB connection, JSON/CSV import validation, admin audit trail, export, coverage reconciliation, backup round-trip, and Unicode text.
+- `npm test`: 24/24 passing (the new test checks that a CDS paper of the same year stays separate and that the exam filter works). Covers creation and retrieval, classification, correct/incorrect evaluation, answer hiding and reveal, attempt history (wrong then right), bookmarks, revision, accuracy, mock scoring with negative marking, dropped-question exclusion, persistence through a fresh DB connection, JSON/CSV import validation, admin audit trail, export, coverage reconciliation, backup round-trip, and Unicode text.
 - Browser end-to-end check (headless Chrome): choose an option → *Show answer* shows red/green → reload → the palette still shows the results.
 - Screenshots checked at 1400 px and 420 px wide.
 
@@ -44,4 +46,6 @@ Last updated: 2 December 2026.
 
 1. Find official keys for 2018, 2021, 2024 and 2025, and apply the 2026 key when UPSC publishes it (`build_paper.py` re-checks every answer).
 2. Replace the non-official 2016, 2017 and 2025 paper copies with official ones if they can be obtained.
-3. Review questions flagged "LOW CONFIDENCE", "AMBIGUITY" or "NO SOURCE FOUND", and the 2020 items where the official key conflicts with standard sources (Q50, Q57, Q72).
+3. CDS GK: apply official keys for 2024-II, 2025-I, 2026-I and 2026-II when found (UPSC posts them under `www.upsc.gov.in/uploads/YYYY/MM/` a few days after each final result), and replace the re-typeset 2025-II copy with the official booklet if it appears.
+4. CSE Prelims: apply the official 2026 GS I key when UPSC publishes it (after the final CSE 2026 result) as `research/keys/cse2026.json`, then re-run `build_paper.py cse2026`.
+5. Review questions flagged "LOW CONFIDENCE", "AMBIGUITY" or "NO SOURCE FOUND", and the 2020 items where the official key conflicts with standard sources (Q50, Q57, Q72).

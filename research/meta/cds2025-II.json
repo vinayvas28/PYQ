@@ -1,0 +1,28 @@
+{
+ "exam": "CDS-II",
+ "year": 2025,
+ "paper": "GK",
+ "title": "General Knowledge",
+ "totalQuestions": 120,
+ "maxMarks": 100,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "CDS Examination (II) 2025 (14 September 2025), General Knowledge, booklet Series A (ANFB-S-GKL). 120 questions, 100 marks, one-third negative marking. The official UPSC question paper could not be found online (not on upsc.gov.in, not archived); question text comes from a re-typeset copy of the Series A booklet published by a coaching institute (The Cavalier), so wording may differ slightly from the printed booklet. Answers are from the official UPSC final answer key (Series A, no questions dropped), which agreed with the maintainer's independent answers on every question.",
+ "questionPaper": {
+  "title": "CDS Examination (II) 2025: General Knowledge, Series A (ANFB-S-GKL), re-typeset copy by The Cavalier",
+  "url": "https://www.cavalier.in/pyq-pdf/cds-ii-2025-general-knowledge-question-paper.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/thirdparty/cds2025-II_gk_cavalier.pdf",
+  "isOfficial": false,
+  "series": "A"
+ },
+ "answerKey": {
+  "title": "UPSC CDS Examination (II) 2025: General Knowledge final answer key (Series A)",
+  "url": "https://www.upsc.gov.in/uploads/2026/08/AnsKey-CDS-II-Examination-2025-GK-130826.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/upsc/cds/2025-II_gk_answerkey.pdf",
+  "isOfficial": true,
+  "series": "A"
+ }
+}

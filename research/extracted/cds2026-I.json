@@ -1,0 +1,2453 @@
+{
+ "exam": "CDS-I",
+ "year": 2026,
+ "paper": "GK",
+ "title": "General Knowledge",
+ "totalQuestions": 120,
+ "maxMarks": 100,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "CDS Examination (I) 2026, General Knowledge, booklet Series A (KPRS-S-KLG). 120 questions, 100 marks; one-third of a question's marks deducted per wrong answer (instruction 10 on the cover). No official UPSC final answer key located yet, so answers are provisional.",
+ "questionPaper": {
+  "title": "UPSC CDS Examination (I) 2026: General Knowledge (Series A)",
+  "url": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/upsc/cds/2026-I_gk.pdf",
+  "isOfficial": true,
+  "series": "A",
+  "sha256": "6671f97485021a43c6d1e194cd02663e873b4aacf989a7478d9d43faa6723628"
+ },
+ "answerKey": null,
+ "questions": [
+  {
+   "n": 1,
+   "text": "The central cytoplasmic region of a prokaryotic cell containing nucleic acids is called :",
+   "options": {
+    "A": "Nucleus",
+    "B": "Nucleoid",
+    "C": "Nucleolus",
+    "D": "Plastid"
+   },
+   "topics": [
+    "biology/cell/cell-structure",
+    "biology/microbiology/bacteria"
+   ],
+   "explanation": "Prokaryotes have no membrane-bound nucleus. Their DNA lies in an irregular cytoplasmic region called the nucleoid.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 2,
+   "text": "Nearly all infants benefit from milk, but most adults cannot properly digest milk. If an elderly person can still digest milk, his body is producing enough of which enzyme ?",
+   "options": {
+    "A": "Cellulase",
+    "B": "Amylase",
+    "C": "Pectase",
+    "D": "Lactase"
+   },
+   "topics": [
+    "biology/physiology/digestive-system",
+    "biology/cell/biomolecules-and-enzymes"
+   ],
+   "explanation": "Lactase splits milk sugar (lactose). Most adults stop making enough of it, which is lactose intolerance; people with 'lactase persistence' keep producing it.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 3,
+   "text": "The antibiotic penicillin can kill invading bacteria without harming human cells because it targets bacterial :",
+   "options": {
+    "A": "Cell wall",
+    "B": "Plasma membrane",
+    "C": "Ribosome",
+    "D": "Chromosome"
+   },
+   "topics": [
+    "biology/microbiology/bacteria",
+    "biology/diseases/communicable-diseases"
+   ],
+   "explanation": "Penicillin blocks the building of the peptidoglycan cell wall. Human cells have no cell wall, so they are unaffected.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 4,
+   "text": "A researcher is studying different types of cells. In which cell type will he/she encounter the highest number of lysosomes ?",
+   "options": {
+    "A": "Pancreatic cell",
+    "B": "Ovarian cell",
+    "C": "Muscle cell in the thigh of a runner",
+    "D": "White blood cell"
+   },
+   "topics": [
+    "biology/cell/cell-organelles"
+   ],
+   "explanation": "Phagocytic white blood cells engulf and digest microbes, so they are packed with lysosomes.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 5,
+   "text": "Which one of the following is not a function of the pigment carotenoid ?",
+   "options": {
+    "A": "Responsible for yellow-orange hues of autumnal leaves",
+    "B": "Protecting chlorophyll from photo-oxidation",
+    "C": "Photoprotective role in our eyes",
+    "D": "Reaction centre in the pigment system"
+   },
+   "topics": [
+    "biology/plants/photosynthesis"
+   ],
+   "explanation": "Carotenoids are accessory pigments: they give autumn colours, protect chlorophyll from photo-oxidation, and (as lutein and zeaxanthin) protect the retina. The reaction centre is chlorophyll a (P680/P700).",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 6,
+   "text": "A world chess champion has curly hair, attached earlobes and freckles. Which one of the following traits is not likely to be passed on to his/her offsprings ?",
+   "options": {
+    "A": "Chess skills",
+    "B": "Curly hair",
+    "C": "Attached earlobes",
+    "D": "Freckles"
+   },
+   "topics": [
+    "biology/genetics/mendelian-inheritance"
+   ],
+   "explanation": "Hair form, earlobe attachment and freckling are inherited traits. Chess skill is acquired through learning and practice, so it is not passed on genetically.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 7,
+   "text": "In humans, which chamber of the heart receives oxygen-rich blood from the lungs first ?",
+   "options": {
+    "A": "Left atrium",
+    "B": "Right atrium",
+    "C": "Left ventricle",
+    "D": "Right ventricle"
+   },
+   "topics": [
+    "biology/physiology/circulatory-system-and-blood"
+   ],
+   "explanation": "The pulmonary veins return oxygenated blood from the lungs to the left atrium, which passes it to the left ventricle.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 8,
+   "text": "Consider the following statements with reference to manure and organic farming :\n1. Vermicompost is rich in organic matter and nutrients.\n2. Biofertilizers and bio-pesticides are not used in organic farming.\n3. Crop rotation is beneficial in controlling insects, pests and weeds.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 only",
+    "B": "1 and 3 only",
+    "C": "2 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "economy/agriculture/general-miscellaneous",
+    "chemistry/everyday/fertilisers-and-pesticides"
+   ],
+   "explanation": "Vermicompost is nutrient-rich, and crop rotation breaks pest and weed cycles. Organic farming relies on biofertilisers and bio-pesticides instead of synthetic chemicals, so statement 2 is wrong.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 9,
+   "text": "Match List-I with List-II and select the answer using the codes given below the Lists :\nList-I (Structure / Organelle)\nA. Mitochondria\nB. Cytoskeleton\nC. Smooth ER\nD. Vacuoles\nList-II (Function)\n1. Maintenance of cell shape\n2. Detoxification in liver cells\n3. Storage of chemicals and cell enlargement\n4. Cellular respiration",
+   "options": {
+    "A": "A-4, B-2, C-1, D-3",
+    "B": "A-4, B-1, C-2, D-3",
+    "C": "A-3, B-1, C-2, D-4",
+    "D": "A-3, B-2, C-1, D-4"
+   },
+   "topics": [
+    "biology/cell/cell-organelles"
+   ],
+   "explanation": "Mitochondria carry out cellular respiration, the cytoskeleton maintains cell shape, smooth ER detoxifies (e.g. in liver cells), and vacuoles store substances and enlarge plant cells. So A-4, B-1, C-2, D-3.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 10,
+   "text": "Which one among the following pairs of diseases and their types is not correctly matched ?",
+   "options": {
+    "A": "Polio – Viral disease",
+    "B": "Athlete's foot – Fungal disease",
+    "C": "Dengue fever – Non-viral disease",
+    "D": "Whooping cough – Bacterial disease"
+   },
+   "topics": [
+    "biology/diseases/communicable-diseases"
+   ],
+   "explanation": "Dengue is caused by a flavivirus spread by Aedes mosquitoes, so it is a viral disease.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 11,
+   "text": "Which one of the following statements qualitatively explains the second law of motion ?",
+   "options": {
+    "A": "The rate of change of angular momentum of a body is equal to the applied force.",
+    "B": "The rate of change of displacement of a body is directly proportional to the applied force.",
+    "C": "The rate of change of acceleration of a body is directly proportional to the applied force.",
+    "D": "The rate of change of momentum of a body is equal to the applied force."
+   },
+   "topics": [
+    "physics/mechanics/force-and-laws-of-motion"
+   ],
+   "explanation": "Newton's second law: F = dp/dt. Rate of change of angular momentum equals torque, not force.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 12,
+   "text": "Which one of the following gives the triple point of water ?",
+   "options": {
+    "A": "Temperature 273·16 K and Pressure 1 Pa",
+    "B": "Temperature 273·16 K and Pressure 6·11 × 10⁻³ Pa",
+    "C": "Temperature 0 K and Pressure 10³ Pa",
+    "D": "Temperature 373 K and Pressure 6·11 × 10⁻³ Pa"
+   },
+   "topics": [
+    "physics/heat/temperature-and-heat"
+   ],
+   "explanation": "Water's triple point is 273.16 K at about 611.7 Pa (6.11 x 10² Pa, or 6.11 x 10⁻³ atm). Option (b) is the only one with the right temperature and the 6.11 figure.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "AMBIGUITY: the printed pressure 6·11 × 10⁻³ Pa is wrong as written (it should be 6·11 × 10² Pa or 6·11 × 10⁻³ atm); (b) is still the intended option."
+  },
+  {
+   "n": 13,
+   "text": "Which one among the following has the least coefficient of thermal conductivity ?",
+   "options": {
+    "A": "H2",
+    "B": "H2O",
+    "C": "Cu",
+    "D": "Al"
+   },
+   "topics": [
+    "physics/heat/heat-transfer"
+   ],
+   "explanation": "Thermal conductivities (W/m·K): copper about 400, aluminium about 237, water about 0.6, hydrogen gas about 0.18. Hydrogen, a gas, conducts least.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 14,
+   "text": "Which one among the following generation computers used microprocessors in their hardware technology ?",
+   "options": {
+    "A": "Second Generation",
+    "B": "Third Generation",
+    "C": "Fourth Generation",
+    "D": "Fifth Generation"
+   },
+   "topics": [
+    "scitech/it/computers-and-internet"
+   ],
+   "explanation": "Computer generations: 1st vacuum tubes, 2nd transistors, 3rd integrated circuits, 4th microprocessors (VLSI, from 1971), 5th AI-oriented.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 15,
+   "text": "An X-ray beam can be deflected by :",
+   "options": {
+    "A": "An electric field",
+    "B": "A magnetic field",
+    "C": "An electric as well as a magnetic field",
+    "D": "Neither an electric field nor a magnetic field"
+   },
+   "topics": [
+    "physics/modern/general-miscellaneous"
+   ],
+   "explanation": "X-rays are uncharged electromagnetic radiation, so electric and magnetic fields cannot deflect them.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 16,
+   "text": "An object is placed at a distance of 15 cm in front of a concave mirror with a radius of curvature of 20 cm. Which one among the following statements is correct for the image formed ?",
+   "options": {
+    "A": "The image is 30 cm from the mirror on the same side as the object.",
+    "B": "The image is formed at a distance of 30 cm behind the mirror.",
+    "C": "The image is 60 cm from the mirror on the same side as the object.",
+    "D": "The image is formed at a distance of 60 cm behind the mirror."
+   },
+   "topics": [
+    "physics/optics/reflection"
+   ],
+   "explanation": "f = R/2 = 10 cm. Using 1/v + 1/u = 1/f with u = -15 and f = -10 gives v = -30 cm: a real image 30 cm in front of the mirror, on the object's side.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 17,
+   "text": "Which one among the following statements regarding the electrical resistivity of a conducting wire is correct ?",
+   "options": {
+    "A": "The resistivity of the conductor increases if the length of the wire is increased.",
+    "B": "The resistivity of the conductor decreases if the length of the wire is increased.",
+    "C": "The resistivity of the conductor remains the same if the length of the wire is changed.",
+    "D": "The resistivity of the conductor increases if the cross-sectional area of the wire is increased."
+   },
+   "topics": [
+    "physics/electricity/electric-current-and-circuits"
+   ],
+   "explanation": "Resistivity is a property of the material (and temperature). Resistance R = ρL/A changes with length and area, but ρ does not.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 18,
+   "text": "Which one among the following statements related to electric cells is correct ?",
+   "options": {
+    "A": "A primary cell is rechargeable.",
+    "B": "A secondary cell can be used only once.",
+    "C": "The emf of a battery is the power provided by the battery per unit current.",
+    "D": "The unit of emf is Joule."
+   },
+   "topics": [
+    "physics/electricity/electric-current-and-circuits"
+   ],
+   "explanation": "emf is energy per unit charge (volts), which equals power per unit current (P/I). Primary cells are single-use, secondary cells are rechargeable, and emf is measured in volts.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 19,
+   "text": "An object is launched horizontally from a height of 45 m above the ground with a speed of 10 m/s. The time at which the object will hit the ground is : (Take g = 10 m/s²)",
+   "options": {
+    "A": "6 s",
+    "B": "4 s",
+    "C": "3 s",
+    "D": "2 s"
+   },
+   "topics": [
+    "physics/mechanics/motion"
+   ],
+   "explanation": "The vertical motion is independent of the horizontal speed: 45 = ½ x 10 x t², so t = 3 s.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 20,
+   "text": "Consider the following statements regarding waves :\n1. If the particles of a medium move along the direction of motion of the wave, the wave is called a longitudinal wave.\n2. If the particles of a medium move perpendicular to the direction of motion of the wave, the wave is called a transverse wave.\n3. Transverse waves may involve change in the shape of the medium, whereas longitudinal waves involve change in the density of the medium.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "1 only",
+    "C": "2 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "physics/waves/waves"
+   ],
+   "explanation": "All three are standard. Longitudinal waves (compressions and rarefactions) change density; transverse waves involve shearing, a change of shape.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 21,
+   "text": "Match List-I with List-II and select the answer using the codes given below the Lists :\nList-I (Symbol of Element)\nA. Sm\nB. Cs\nC. Os\nD. Np\nList-II (Group of Element)\n1. Transition Elements\n2. Alkali Metals\n3. Actinoid Elements\n4. Lanthanoid Elements",
+   "options": {
+    "A": "A-4, B-2, C-1, D-3",
+    "B": "A-4, B-1, C-2, D-3",
+    "C": "A-3, B-1, C-2, D-4",
+    "D": "A-3, B-2, C-1, D-4"
+   },
+   "topics": [
+    "chemistry/periodic/periodic-classification"
+   ],
+   "explanation": "Samarium is a lanthanoid, caesium an alkali metal, osmium a transition metal and neptunium an actinoid. So A-4, B-2, C-1, D-3.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 22,
+   "text": "Consider the following statements regarding matter :\n1. Elements cannot be broken down into simpler substances.\n2. A compound has variable composition and can be broken down into elements.\n3. The solution of sulphur in carbon disulphide is an example of a homogeneous mixture.\nWhich of the statements given above is/are not correct ?",
+   "options": {
+    "A": "2 only",
+    "B": "1 and 3",
+    "C": "3 only",
+    "D": "1 and 2"
+   },
+   "topics": [
+    "chemistry/matter/mixtures-and-separation"
+   ],
+   "explanation": "A compound has a fixed composition (law of definite proportions), so statement 2 is wrong. Statements 1 and 3 are correct; sulphur in CS₂ is a true solution.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 23,
+   "text": "Consider the following statements :\n1. Concentrated H2SO4 is used as a dehydrating agent in esterification reaction.\n2. The hydrophilic part of soap is oil and it dissolves in water.\n3. Nickel is used as a catalyst in converting vegetable oil into fat.\nWhich of the statements given above are correct ?",
+   "options": {
+    "A": "1, 2, 3 and 4",
+    "B": "1 and 2 only",
+    "C": "2 and 3 only",
+    "D": "1 and 3 only"
+   },
+   "topics": [
+    "chemistry/carbon/hydrocarbons",
+    "chemistry/everyday/chemicals-in-daily-life"
+   ],
+   "explanation": "Concentrated H₂SO₄ removes the water formed in esterification, and nickel catalyses hydrogenation of oils into fats (vanaspati). The hydrophilic part of soap is its ionic head (-COO⁻Na⁺); the oil-loving part is the hydrocarbon tail.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "Option (a) refers to a statement 4 that is not printed; transcribed as printed."
+  },
+  {
+   "n": 24,
+   "text": "Which one among the following pairs is not correctly matched ?",
+   "options": {
+    "A": "Nitrogen : Three unpaired electrons",
+    "B": "Carbon : Tetravalent",
+    "C": "Chlorine : Two stable isotopic forms",
+    "D": "Helium : Diatomic gas"
+   },
+   "topics": [
+    "chemistry/periodic/periodic-properties"
+   ],
+   "explanation": "Helium is a monatomic noble gas. Nitrogen (2p³) has three unpaired electrons, carbon is tetravalent, and chlorine has two stable isotopes (³⁵Cl and ³⁷Cl).",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 25,
+   "text": "Consider the following statements :\n1. Packaged foods are purged with nitrogen gas in order to prevent their oxidation.\n2. Tooth decay starts when pH of the mouth is lower than 5·5.\n3. The reactivity of metals decreases in the order : Mg > Fe > Zn.\nWhich of the statements given above is/are not correct ?",
+   "options": {
+    "A": "2 and 3",
+    "B": "1 and 3",
+    "C": "1 and 2",
+    "D": "3 only"
+   },
+   "topics": [
+    "chemistry/acids/ph",
+    "chemistry/metals/properties-of-metals"
+   ],
+   "explanation": "The activity series is Mg > Zn > Fe, so zinc is more reactive than iron and statement 3 is wrong. Nitrogen flushing prevents rancidity, and enamel starts dissolving below pH 5.5 (NCERT).",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 26,
+   "text": "Which one among the following pairs of compound and chemical formula is not correctly matched ?",
+   "options": {
+    "A": "Bleaching powder : CaOCl2",
+    "B": "Soda ash : Na2CO3",
+    "C": "Baking powder : NaHCl2",
+    "D": "Plaster of Paris : 2CaSO4.H2O"
+   },
+   "topics": [
+    "chemistry/acids/common-salts-and-uses"
+   ],
+   "explanation": "Baking powder is sodium hydrogencarbonate (NaHCO₃) mixed with a mild acid such as tartaric acid. 'NaHCl₂' is not a real compound. The other formulae are correct.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 27,
+   "text": "Consider the following statements :\n1. The temporary hardness in water is due to the presence of bicarbonates of calcium.\n2. The permanent hardness in water is due to the presence of soluble chlorides and sulphates of calcium and magnesium.\n3. The permanent hardness in water is removed by adding Na2CO3 to water.\nWhich of the statements given above are correct ?",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "2 and 3 only",
+    "C": "1 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "chemistry/everyday/chemicals-in-daily-life"
+   ],
+   "explanation": "Temporary hardness comes from calcium (and magnesium) bicarbonates and is removed by boiling. Permanent hardness comes from chlorides and sulphates of Ca and Mg and is removed by washing soda (Na₂CO₃), which precipitates them as carbonates.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 28,
+   "text": "Which one among the following statements regarding micelles is not correct ?",
+   "options": {
+    "A": "Soap molecules are sodium or potassium salts of long-chain carboxylic acids.",
+    "B": "Micelles precipitate out of solution because of ion-ion repulsion.",
+    "C": "Grease gets collected in the centre of the micelle.",
+    "D": "Soap micelles scatter light."
+   },
+   "topics": [
+    "chemistry/everyday/chemicals-in-daily-life"
+   ],
+   "explanation": "Ion-ion repulsion between the charged micelle surfaces keeps micelles dispersed in solution; they do not precipitate. Grease is trapped in the hydrocarbon core, and micelles are large enough to scatter light (NCERT).",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 29,
+   "text": "Consider the following statements regarding bases and alkalis :\n1. All bases dissolve in water.\n2. Bases which are soluble in water are called alkalis.\n3. An alkali is soapy to touch, bitter and corrosive.\n4. Addition of water to an alkali generates heat.\nWhich of the statements given above are correct ?",
+   "options": {
+    "A": "1, 2, 3 and 4",
+    "B": "2, 3 and 4 only",
+    "C": "1 and 2 only",
+    "D": "3 and 4 only"
+   },
+   "topics": [
+    "chemistry/acids/general-miscellaneous"
+   ],
+   "explanation": "Not all bases dissolve in water (e.g. Cu(OH)₂). Water-soluble bases are alkalis: soapy, bitter and corrosive. Dissolving or diluting an alkali such as NaOH releases heat.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 30,
+   "text": "Which of the following statements relating to the Modern Periodic Table is/are correct ?\n1. The atomic radius increases on moving from left to right across a period.\n2. Germanium, Tellurium, and Copper are transition metals.\n3. The two isotopes of Chlorine occupy the same position in the periodic table.\n4. The metallic property of Ca, Ba, Be and Sr follows the order : Be < Ca < Sr < Ba.\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "3 only",
+    "B": "1 and 4",
+    "C": "2 and 3",
+    "D": "3 and 4"
+   },
+   "topics": [
+    "chemistry/periodic/periodic-properties"
+   ],
+   "explanation": "Atomic radius decreases across a period. Germanium and tellurium are metalloids; only copper is a transition metal. Isotopes share one place because the table is ordered by atomic number. Metallic character increases down group 2: Be < Ca < Sr < Ba.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 31,
+   "text": "Which of the following computer languages is/are assembly language(s) ?\n1. Python\n2. Java\n3. x86\n4. MIPS\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 only",
+    "B": "2 and 3 only",
+    "C": "3 and 4 only",
+    "D": "1, 3 and 4"
+   },
+   "topics": [
+    "scitech/it/computers-and-internet"
+   ],
+   "explanation": "x86 and MIPS assembly are low-level languages tied to those processor architectures. Python and Java are high-level languages.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 32,
+   "text": "Which one of the following is not a characteristic of flash memory ?",
+   "options": {
+    "A": "It is an ultraviolet erasable programmable ROM.",
+    "B": "It is an electrically erasable programmable ROM.",
+    "C": "It retains data without power.",
+    "D": "It is a non-volatile memory."
+   },
+   "topics": [
+    "scitech/it/computers-and-internet"
+   ],
+   "explanation": "Flash memory is a type of EEPROM, erased electrically in blocks, and it is non-volatile. UV erasure is the older EPROM.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 33,
+   "text": "Which one of the following statements is not correct with regard to the UNIX operating system ?",
+   "options": {
+    "A": "It is written in C.",
+    "B": "It is portable to a variety of computers.",
+    "C": "It is a multi-user operating system.",
+    "D": "It cannot be time-shared by several users."
+   },
+   "topics": [
+    "scitech/it/computers-and-internet"
+   ],
+   "explanation": "UNIX was rewritten in C (1973), which made it portable, and it was designed as a multi-user, time-sharing system.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 34,
+   "text": "In MP3 compression scheme, 60 minutes of music can be stored in about :",
+   "options": {
+    "A": "600 MB",
+    "B": "200 MB",
+    "C": "50 MB",
+    "D": "10 MB"
+   },
+   "topics": [
+    "scitech/it/computers-and-internet"
+   ],
+   "explanation": "At a typical 128 kbit/s, one minute of MP3 is about 1 MB, so an hour takes about 55-60 MB. Uncompressed CD audio would need about 600 MB.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 35,
+   "text": "Code Division Multiple Access (CDMA) technology is primarily used in :",
+   "options": {
+    "A": "Mobile phone communication",
+    "B": "X-ray",
+    "C": "Artificial Intelligence",
+    "D": "Colour Xerox"
+   },
+   "topics": [
+    "scitech/it/computers-and-internet"
+   ],
+   "explanation": "CDMA is a spread-spectrum channel-access method used in mobile telephony (e.g. cdmaOne, CDMA2000, and WCDMA in 3G).",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 36,
+   "text": "Which one of the following items comprises the major portion of Revenue Expenditure in Budget 2025 – 26 of the Union Government of India ?",
+   "options": {
+    "A": "Pension",
+    "B": "Interest Payments",
+    "C": "Road Transport and Highways",
+    "D": "Defence Services"
+   },
+   "topics": [
+    "economy/fiscal/budget-and-deficits"
+   ],
+   "explanation": "Interest payments (about ₹12.8 lakh crore in BE 2025-26) are the largest item of revenue expenditure, about a quarter of total spending.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 37,
+   "text": "Consider the following statements with respect to Pradhan Mantri Fasal Bima Yojana (PMFBY) :\n1. PMFBY provides risk insurance to farmers against crop damage due to non-preventable natural risks.\n2. PMFBY provides risk coverage of ₹ 2 lakh in case of death of the insured.\n3. PMFBY ensures flow of credit to the agriculture sector.\n4. PMFBY provides risk coverage of ₹ 2 lakh for complete disability of the insured.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 only",
+    "B": "2 and 3",
+    "C": "1 and 3",
+    "D": "1 and 4"
+   },
+   "topics": [
+    "economy/agriculture/agricultural-policy-and-msp",
+    "current-affairs/national/government-schemes"
+   ],
+   "explanation": "PMFBY insures crops against non-preventable natural risks, and one of its stated objectives is to ensure the flow of credit to agriculture. The ₹2 lakh death and disability cover belongs to PM Suraksha Bima Yojana, not PMFBY.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 38,
+   "text": "Which of the following statements with respect to the Gender Inequality Index (GII) is/are correct ?\n1. GII reflects gender-based disadvantage in work participation, property and income dimensions.\n2. GII reflects gender-based disadvantage in reproductive health, empowerment and the labour market dimensions.\n3. The value of GII ranges from 0 to 1, with a GII of 0 indicating women and men faring equally in all dimensions.\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 only",
+    "B": "3 only",
+    "C": "2 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "economy/poverty-employment/human-development"
+   ],
+   "explanation": "UNDP's GII measures reproductive health (maternal mortality, adolescent births), empowerment (parliamentary seats, education) and the labour market. It runs from 0 (equality) to 1.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 39,
+   "text": "The Multidimensional Poverty Index (MPI) is measured by :",
+   "options": {
+    "A": "Measuring each person's overlapping deprivations across the indicators in the health, education and standard of living dimensions",
+    "B": "Measuring each person's separate efficiencies across the indicators in the wealth, income and standard of living dimensions",
+    "C": "Measuring each person's poverty on the indicators of health, happiness and ownership of vehicles",
+    "D": "Measuring inequalities and deprivations in respect of wealth, income and standard of living dimensions"
+   },
+   "topics": [
+    "economy/poverty-employment/poverty"
+   ],
+   "explanation": "The global MPI (UNDP-OPHI) counts each person's overlapping deprivations across 10 indicators in health, education and standard of living.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 40,
+   "text": "The financial instruments that generate proceeds for investment in environmentally sustainable and climate-suitable projects are called as :",
+   "options": {
+    "A": "Green Bonds",
+    "B": "Carbon Bonds",
+    "C": "Climate Credit Bonds",
+    "D": "Social Impact Bonds"
+   },
+   "topics": [
+    "economy/banking/capital-markets",
+    "environment/climate-change/general-miscellaneous"
+   ],
+   "explanation": "Green bonds earmark their proceeds for environmentally sustainable or climate projects. India has issued Sovereign Green Bonds since 2023.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 41,
+   "text": "Which one among the following sectors is included in the list of the Sunrise Sectors in India ?",
+   "options": {
+    "A": "Manufacturing Sector",
+    "B": "Food Processing Sector",
+    "C": "Textile Sector",
+    "D": "Services Sector"
+   },
+   "topics": [
+    "economy/industry/industrial-policy"
+   ],
+   "explanation": "The government repeatedly calls food processing a 'sunrise sector' because of its growth potential and its links to farm incomes.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "LOW CONFIDENCE: 'sunrise sector' is not a formal statutory list; no official key located yet."
+  },
+  {
+   "n": 42,
+   "text": "Which of the following countries were the founding members of the South Asian Association for Regional Cooperation (SAARC), established in 1985 ?\n1. India\n2. Nepal\n3. Maldives\n4. Afghanistan\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "1, 2 and 3 only",
+    "C": "3 and 4 only",
+    "D": "1, 2, 3 and 4"
+   },
+   "topics": [
+    "current-affairs/international/international-organisations"
+   ],
+   "explanation": "SAARC was founded at Dhaka in 1985 by Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan and Sri Lanka. Afghanistan joined in 2007.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 43,
+   "text": "The Government of India has announced a 6-year Mission for Aatmanirbharta (Self-reliance) in Pulses with a special focus to ensure 100 percent procurement at MSP of :",
+   "options": {
+    "A": "Urad, Soyabean and Masoor",
+    "B": "Tur, Urad and Masoor",
+    "C": "Masoor, Chana and Tur",
+    "D": "Moong, Tur and Soyabean"
+   },
+   "topics": [
+    "economy/agriculture/agricultural-policy-and-msp",
+    "current-affairs/national/government-schemes"
+   ],
+   "explanation": "Announced in Budget 2025-26 and approved in October 2025, the six-year Mission for Aatmanirbharta in Pulses focuses on tur (arhar), urad and masoor, with central agencies procuring 100% of what farmers offer at MSP.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 44,
+   "text": "Which one among the following statements correctly defines the Infant Mortality Rate (IMR) ?",
+   "options": {
+    "A": "IMR is the average number of infants born to a woman over her lifetime.",
+    "B": "IMR is the average number of infants born in a year per 1000 deaths before attaining one year of age.",
+    "C": "IMR is the number of deaths of infants under one year old per 1000 live births in a year.",
+    "D": "IMR is the number of deaths of infants under one year of age per year."
+   },
+   "topics": [
+    "geography/indian/population",
+    "economy/poverty-employment/human-development"
+   ],
+   "explanation": "IMR is the number of deaths of children under one year per 1,000 live births in a given year. Option (a) describes the total fertility rate.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 45,
+   "text": "Which one of the following indexes is used to assess the state of governance across the States and UTs ?",
+   "options": {
+    "A": "Sustainable Governance Index",
+    "B": "E-Governance Index",
+    "C": "Urban Governance Index",
+    "D": "Good Governance Index"
+   },
+   "topics": [
+    "polity/state-government/general-miscellaneous",
+    "current-affairs/economy/reports-and-indices"
+   ],
+   "explanation": "The Good Governance Index (DARPG, 2019 and 2021) ranks States and UTs on sectors such as agriculture, economic governance, health and public safety.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 46,
+   "text": "Swami Vivekananda's speech in the World Parliament of Religions at Chicago in 1893 opened with which of the following words ?",
+   "options": {
+    "A": "Sisters and brothers of America",
+    "B": "Dear citizens of the world",
+    "C": "Brothers and sisters of the world",
+    "D": "Esteemed brothers and sisters"
+   },
+   "topics": [
+    "history/modern/socio-religious-reform-movements"
+   ],
+   "explanation": "Vivekananda opened his address on 11 September 1893 with 'Sisters and Brothers of America'.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 47,
+   "text": "Who among the following was called by Gandhiji as his Rajya Guru in May, 1915 ?",
+   "options": {
+    "A": "Bal Gangadhar Tilak",
+    "B": "Gopal Krishna Gokhale",
+    "C": "G.G. Agarkar",
+    "D": "Dadabhai Naoroji"
+   },
+   "topics": [
+    "history/national-movement/personalities"
+   ],
+   "explanation": "Gandhi regarded Gopal Krishna Gokhale (died February 1915) as his political guru (rajya guru).",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 48,
+   "text": "With reference to the Swadeshi Movement, consider the following statements :\n1. The Swadeshi Movement had its genesis in the Anti-Partition movement, which was started to oppose the British decision to partition Bengal.\n2. Aurobindo Ghosh was in favour of extending the movement to the rest of India and carrying it beyond the programme of just Swadeshi and Boycott to a full-fledged political mass struggle.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "history/national-movement/partition-of-bengal-and-swadeshi"
+   ],
+   "explanation": "Bipan Chandra traces Swadeshi to the anti-partition agitation of 1905. The Extremists, Aurobindo among them, wanted to extend it beyond Bengal and turn it into a mass political struggle for swaraj.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 49,
+   "text": "With reference to the Junagadh inscription of Rudradaman, consider the following statements :\n1. The script of this inscription is Kharosthi and the language is Prakrit.\n2. The inscription records the restoration of a reservoir called Sudarshana Lake.\n3. It is an undated inscription.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "1 and 2 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "history/ancient/post-mauryan-period",
+    "history/ancient/ancient-literature-and-sources"
+   ],
+   "explanation": "Rudradaman's Junagadh (Girnar) inscription is in Brahmi script and Sanskrit, the first long Sanskrit inscription. It is dated (Saka year 72, about 150 CE) and records the repair of the Sudarshana lake.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 50,
+   "text": "The Bower Manuscript is known for being a valuable source on which one of the following subjects in ancient India ?",
+   "options": {
+    "A": "Medicine",
+    "B": "Mathematics",
+    "C": "Astronomy",
+    "D": "Chemistry"
+   },
+   "topics": [
+    "history/ancient/ancient-literature-and-sources"
+   ],
+   "explanation": "The Bower Manuscript (birch bark, about 5th-6th century, found at Kucha) contains medical treatises such as the Navanitaka. The Bakhshali manuscript is the mathematical one.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 51,
+   "text": "Who among the following was the only Indian member to be present when the Vernacular Press Bill came up before the Legislative Council ?",
+   "options": {
+    "A": "Jotendra Mohan Tagore",
+    "B": "Peary Mohan Mukherjea",
+    "C": "Dinshaw Petit",
+    "D": "Dadabhai Naoroji"
+   },
+   "topics": [
+    "history/modern/press-and-education"
+   ],
+   "explanation": "Maharaja Jotindra Mohan Tagore was the only Indian member present in the Imperial Legislative Council when Lytton's Vernacular Press Bill was rushed through in a single sitting in March 1878.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "LOW CONFIDENCE: no official key located yet."
+  },
+  {
+   "n": 52,
+   "text": "With reference to the Ranigumpha Cave (Odisha), consider the following statements :\n1. Ranigumpha Cave is plain and contains no murals or sculptures.\n2. Ranigumpha Cave is two-storeyed.\n3. Ranigumpha Cave consists of an oval courtyard.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "1 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "history/art-culture/architecture-and-temples"
+   ],
+   "explanation": "Ranigumpha at Udayagiri (near Bhubaneswar), a Jaina cave of the Kharavela period, is double-storeyed and richly carved with friezes, so it is far from plain. Its wings enclose a rectangular open courtyard.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "LOW CONFIDENCE on statement 3 (shape of the courtyard); no official key located yet."
+  },
+  {
+   "n": 53,
+   "text": "The Mesolithic site of Bagor is one of the most well-documented sites. It is located in :",
+   "options": {
+    "A": "Rajasthan",
+    "B": "Madhya Pradesh",
+    "C": "Haryana",
+    "D": "Punjab"
+   },
+   "topics": [
+    "history/ancient/prehistoric-period"
+   ],
+   "explanation": "Bagor, on the Kothari river in Bhilwara district, Rajasthan, is a key Mesolithic site with evidence of early animal domestication.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 54,
+   "text": "Extensive pit-dwellings have been identified at the two Neolithic sites of :",
+   "options": {
+    "A": "Piklihal and Maski",
+    "B": "Chirand and Tekkalkota",
+    "C": "Kodekal and Hallur",
+    "D": "Burzahom and Gufkral"
+   },
+   "topics": [
+    "history/ancient/prehistoric-period"
+   ],
+   "explanation": "The Kashmir Neolithic sites of Burzahom and Gufkral are known for pit-dwellings.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 55,
+   "text": "The Chalcolithic Ahar Culture has been identified in which of the following river systems ?",
+   "options": {
+    "A": "Sarayu and Ganga river systems",
+    "B": "Krishna and Tungabhadra river systems",
+    "C": "Banas and Berach river systems",
+    "D": "Brahmaputra and Meghna river systems"
+   },
+   "topics": [
+    "history/ancient/prehistoric-period"
+   ],
+   "explanation": "The Ahar-Banas culture (south-east Rajasthan: Ahar, Balathal, Gilund) lies in the Banas and Berach valleys.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 56,
+   "text": "Which one of the following is a Neolithic site ?",
+   "options": {
+    "A": "Bhimbetka",
+    "B": "Utnur",
+    "C": "Adamgarh",
+    "D": "Birbhanpur"
+   },
+   "topics": [
+    "history/ancient/prehistoric-period"
+   ],
+   "explanation": "Utnur (Telangana) is a southern Neolithic ash-mound site. Bhimbetka, Adamgarh and Birbhanpur are mainly Palaeolithic and Mesolithic.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 57,
+   "text": "During the period 100 BCE – 200 CE, valuable evidence of India's maritime trade links has been identified from which of the following sites on the Coromandel Coast ?",
+   "options": {
+    "A": "Arikamedu",
+    "B": "Tamralipti",
+    "C": "Bharukachcha",
+    "D": "Muchiri"
+   },
+   "topics": [
+    "history/ancient/sangam-age"
+   ],
+   "explanation": "Arikamedu near Puducherry, on the Coromandel coast, has Roman amphorae and Arretine ware. Tamralipti is in Bengal, Bharukachcha (Broach) in Gujarat, and Muchiri (Muziris) on the Malabar coast.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 58,
+   "text": "Consider the following statements about the Gupta administrative system :\n1. The Gupta kings assumed imperial titles such as Maharajadhiraja, Parama-bhattaraka and Parameshvara.\n2. The Gupta kings also connected themselves with the Gods through epithets such as Parama-daivata and Parama-bhagavata.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "history/ancient/gupta-empire"
+   ],
+   "explanation": "Gupta rulers took grand titles (Maharajadhiraja, Paramabhattaraka, Parameshvara) and religious epithets (Paramadaivata, Paramabhagavata, a devotee of Vishnu).",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 59,
+   "text": "Who was the author of the book of travels, called Rihla, written in Arabic, providing extremely rich and interesting details about India ?",
+   "options": {
+    "A": "Al-Biruni",
+    "B": "Ibn Battuta",
+    "C": "François Bernier",
+    "D": "Nizamuddin Ahmad"
+   },
+   "topics": [
+    "history/medieval/delhi-sultanate"
+   ],
+   "explanation": "Ibn Battuta's Rihla describes his years in Muhammad bin Tughlaq's India (1333-42).",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 60,
+   "text": "The twelfth century witnessed the emergence of a new movement in Karnataka, led by Basavanna (1106-68 CE) who was a minister in the court of a Kalachuri ruler. His followers were known as :",
+   "options": {
+    "A": "Virashaivas",
+    "B": "Pushtimargis",
+    "C": "Avadhoots",
+    "D": "Nathpanthis"
+   },
+   "topics": [
+    "history/medieval/bhakti-movement"
+   ],
+   "explanation": "Basavanna's followers were the Virashaivas (Lingayats), as NCERT's Themes in Indian History explains.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 61,
+   "text": "With reference to the Industrial Revolution, consider the following statements :\n1. The Industrial Revolution saw the replacement of handicrafts by power-driven machinery.\n2. The industrialised countries became dependent upon other countries for the supply of raw materials necessary for their industries.\n3. Large-scale production started with the help of machinery in factories.\nWhich of the statements given above are correct ?",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "2 and 3 only",
+    "C": "1 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "history/world/revolutions"
+   ],
+   "explanation": "Machines replaced handicrafts, factories made mass production possible, and the industrial nations came to depend on colonies and other countries for raw materials such as cotton.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 62,
+   "text": "Which of the pairs of Ashokan inscription and location is/are correctly matched ?\n1. Jaugada : Karnataka\n2. Bahapur : New Delhi\n3. Rajula-Mandagiri : Andhra Pradesh\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 only",
+    "B": "1, 2 and 3",
+    "C": "3 only",
+    "D": "2 and 3 only"
+   },
+   "topics": [
+    "history/ancient/mauryan-empire"
+   ],
+   "explanation": "Jaugada (Major Rock Edicts) is in Ganjam, Odisha, not Karnataka. Bahapur (Minor Rock Edict) is in New Delhi, and Rajula-Mandagiri (Minor Rock Edict) is in Kurnool, Andhra Pradesh.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 63,
+   "text": "With reference to the Indo-Roman trade in ancient India, the term 'aurei' refers to :",
+   "options": {
+    "A": "Perfume",
+    "B": "Wine",
+    "C": "Black Pepper",
+    "D": "Coins"
+   },
+   "topics": [
+    "history/ancient/post-mauryan-period"
+   ],
+   "explanation": "Aurei (singular aureus) were Roman gold coins. Hoards of them in south India show the scale of Indo-Roman trade.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 64,
+   "text": "Basohli, a bold and intense style of miniature painting, is associated with which one of the following regions of India ?",
+   "options": {
+    "A": "Bihar",
+    "B": "Chhattisgarh",
+    "C": "Madhya Pradesh",
+    "D": "Himachal Pradesh"
+   },
+   "topics": [
+    "history/art-culture/sculpture-and-painting"
+   ],
+   "explanation": "Basohli is the earliest school of Pahari miniature painting, the painting tradition of the western Himalayan hill states, the region of present Himachal Pradesh and Jammu.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "Basohli town itself is in Kathua district, Jammu and Kashmir; among the options only Himachal Pradesh belongs to the Pahari painting region."
+  },
+  {
+   "n": 65,
+   "text": "Which of the following factors was/were responsible for the rise of Magadha as the most powerful Mahajanapada during the 6th century BCE ?\n1. Region of productive agriculture\n2. Accessibility to iron-mines\n3. Availability of elephants in the region\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 only",
+    "B": "1 and 2 only",
+    "C": "2 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "history/ancient/mahajanapadas"
+   ],
+   "explanation": "NCERT's Themes in Indian History lists fertile agricultural land, nearby iron ore (in present Jharkhand) and elephants from the forests among the reasons for Magadha's rise, along with the Ganga for communication.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 66,
+   "text": "Which of the following pairs of theories about origin of the Earth and their propounders is/are correctly matched ?\n1. Gaseous Hypothesis : Kant\n2. Binary Star Hypothesis : Russell\n3. Planetesimal Hypothesis : Chamberlin\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 only",
+    "B": "2 and 3 only",
+    "C": "1 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "geography/physical/universe-and-solar-system"
+   ],
+   "explanation": "Kant proposed the gaseous (nebular) hypothesis (revised by Laplace), H. N. Russell a binary-star hypothesis, and Chamberlin and Moulton the planetesimal hypothesis.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 67,
+   "text": "Which one among the following statements regarding igneous rock is correct ?",
+   "options": {
+    "A": "When magma cools deep in the Earth's interior, it results in the formation of fine-grained igneous rocks.",
+    "B": "Basalt is a type of intrusive igneous rock.",
+    "C": "Most of the minerals of igneous rocks are silicates.",
+    "D": "Extrusive igneous rocks often undergo lithification."
+   },
+   "topics": [
+    "geography/physical/rocks-and-minerals"
+   ],
+   "explanation": "Igneous rocks are mostly silicate minerals (feldspar, quartz, pyroxene, olivine). Slow deep cooling gives coarse grains, basalt is extrusive, and lithification is a sedimentary process.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 68,
+   "text": "Consider the following statements regarding metamorphic rocks :\n1. Ortho-metamorphic rocks are formed from igneous rocks.\n2. Intense heat of the intruding magmas results in metamorphism of the surrounding rocks, a process known as dynamic metamorphism.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "geography/physical/rocks-and-minerals"
+   ],
+   "explanation": "Ortho-metamorphic rocks come from igneous parents (para-metamorphic from sedimentary ones). Baking by intruding magma is thermal (contact) metamorphism; dynamic metamorphism comes from pressure and deformation.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 69,
+   "text": "Consider the following statements regarding Volcanic Cones :\n1. During volcanic eruptions, acid lava cones are formed by highly viscous lavas.\n2. Viscous lavas have high mobility and can travel for long distances.\n3. Acid lavas result in the formation of high cones with steep slopes.\n4. Composite cones are the highest volcanic cones.\nWhich of the statements given above are correct ?",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "2, 3 and 4 only",
+    "C": "1, 3 and 4 only",
+    "D": "1, 2, 3 and 4"
+   },
+   "topics": [
+    "geography/geomorphology/earthquakes-and-volcanoes"
+   ],
+   "explanation": "Acid (silica-rich) lava is viscous, flows only a short distance and builds steep, high cones. Composite cones (stratovolcanoes) such as Fuji are described as the highest and most common volcanic cones. Statement 2 is wrong.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 70,
+   "text": "Consider the following statements about Mechanical Weathering :\n1. More compact and highly consolidated rocks are least affected by freeze-thaw weathering.\n2. Shattering of rocks is more common in hot deserts.\n3. Crystalline rocks are often prone to exfoliation.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "1 only",
+    "C": "2 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "geography/geomorphology/weathering-and-erosion"
+   ],
+   "explanation": "Freeze-thaw needs pores and cracks, so compact rocks resist it. Large daily temperature ranges in hot deserts make rocks shatter. Granite and other crystalline rocks peel off in sheets (exfoliation).",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "LOW CONFIDENCE: no official key located yet."
+  },
+  {
+   "n": 71,
+   "text": "Consider the following statements about the causes of ground surface inversion of temperature :\n1. Ground surface inversion is also termed as radiation inversion.\n2. The existence of negative lapse rate results in surface inversion.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "geography/climatology/atmosphere"
+   ],
+   "explanation": "A surface inversion forms by rapid night-time radiation cooling of the ground (radiation inversion). Temperature rising with height is a negative lapse rate.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 72,
+   "text": "Match List-I with List-II and select the answer using the codes given below the Lists :\nList-I (Forest type)\nA. Tropical Moist Forest\nB. Littoral and Swamp Forest\nC. Tropical Thorn Forest\nD. Alpine Forest\nList-II (Specie)\n1. Kail\n2. Khair\n3. Sonneratia\n4. Rosewood",
+   "options": {
+    "A": "A-4, B-3, C-2, D-1",
+    "B": "A-4, B-2, C-3, D-1",
+    "C": "A-1, B-2, C-3, D-4",
+    "D": "A-1, B-3, C-2, D-4"
+   },
+   "topics": [
+    "geography/indian/natural-vegetation"
+   ],
+   "explanation": "Rosewood grows in tropical moist (evergreen) forests, Sonneratia is a mangrove (littoral and swamp), khair (Acacia catechu) grows in thorn and dry forests, and kail (blue pine) in the high Himalayan/alpine belt.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 73,
+   "text": "Consider the following statements regarding the Northwestern Himalayas :\n1. Karewa formations in Kashmir consist of thick deposits of glacial clay and other materials embedded with moraines.\n2. Pangong Tso and Tso Moriri in Ladakh are freshwater lakes.\n3. River Jhelum exhibits meanders in the Kashmir Valley.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 only",
+    "B": "1 and 3 only",
+    "C": "2 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "geography/indian/location-and-physiography"
+   ],
+   "explanation": "NCERT describes the karewas (glacial clay with moraines, good for saffron) and the young Jhelum's meanders in the Kashmir valley. Pangong Tso and Tso Moriri are brackish or salt-water lakes, not freshwater.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 74,
+   "text": "Consider the following statements about the types of drought in India :\n1. A meteorological drought occurs when the mean annual rainfall is less than 75%.\n2. Agricultural drought arises out of extreme moisture stress.\n3. Soil moisture drought is related to meteorological drought.\nWhich of the statements given above are correct ?",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "2 and 3 only",
+    "C": "1 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "geography/indian/climate-and-monsoon"
+   ],
+   "explanation": "IMD treats a rainfall deficiency of more than 25% (rainfall below 75% of normal) as meteorological drought. Agricultural drought, also called soil-moisture drought (NCERT), comes from moisture stress in crops, so soil-moisture drought belongs with agricultural, not meteorological, drought.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "LOW CONFIDENCE: statement 3 is open to interpretation (soil-moisture drought ultimately follows rainfall deficit); no official key located yet."
+  },
+  {
+   "n": 75,
+   "text": "Match List-I with List-II and select the answer using the codes given below the Lists :\nList-I (Forest Research Institute)\nA. Tropical Forest Research Institute\nB. Rain Forest Research Institute\nC. Himalayan Forest Research Institute\nD. Forest Research Centre for Eco-Rehabilitation\nList-II (Location)\n1. Prayagraj\n2. Jorhat\n3. Jabalpur\n4. Shimla",
+   "options": {
+    "A": "A-1, B-2, C-4, D-3",
+    "B": "A-1, B-4, C-2, D-3",
+    "C": "A-3, B-2, C-4, D-1",
+    "D": "A-3, B-4, C-2, D-1"
+   },
+   "topics": [
+    "environment/conventions/indian-laws-and-institutions"
+   ],
+   "explanation": "ICFRE institutes: TFRI Jabalpur, RFRI Jorhat, HFRI Shimla, FRC-ER Prayagraj. So A-3, B-2, C-4, D-1.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 76,
+   "text": "Which of the following statements about the Black Soils of India is/are correct ?\n1. Black Soils cover most of the Deccan Plateau.\n2. Also known as 'Regur', they are generally clayey, deep and impermeable.\n3. Since they are impermeable, rainfed crops do not grow well in Black Soils.\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "2 only",
+    "C": "1, 2 and 3",
+    "D": "3 only"
+   },
+   "topics": [
+    "geography/indian/soils"
+   ],
+   "explanation": "Black (regur) soils cover most of the Deccan lava plateau and are clayey, deep and impermeable (NCERT). Because they hold moisture for long, they suit rainfed crops such as cotton, so statement 3 is wrong.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 77,
+   "text": "Which one of the following rivers is also known by the name of \"Dihang\" in Northeast India ?",
+   "options": {
+    "A": "Dikhow",
+    "B": "Brahmaputra",
+    "C": "Subansiri",
+    "D": "Teesta"
+   },
+   "topics": [
+    "geography/indian/rivers-and-drainage"
+   ],
+   "explanation": "The Tsangpo enters Arunachal Pradesh as the Siang or Dihang, and becomes the Brahmaputra after the Dibang and Lohit join it.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 78,
+   "text": "'Shipki La', a high altitude pass in the Himalayas, is located in :",
+   "options": {
+    "A": "Chumbi Valley",
+    "B": "Brahmaputra Valley",
+    "C": "Satluj Valley",
+    "D": "Teesta Valley"
+   },
+   "topics": [
+    "geography/indian/location-and-physiography"
+   ],
+   "explanation": "Shipki La (Kinnaur, Himachal Pradesh) is where the Satluj enters India from Tibet.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 79,
+   "text": "During chemical weathering, when minerals in feldspar change to kaolinite clays, the process is termed as :",
+   "options": {
+    "A": "Carbonation",
+    "B": "Chelation",
+    "C": "Hydration",
+    "D": "Oxidation"
+   },
+   "topics": [
+    "geography/geomorphology/weathering-and-erosion"
+   ],
+   "explanation": "Feldspar turns into kaolinite clay by reacting with water. Of the options, this is the water-based process (hydration); geologists more precisely call it hydrolysis.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "Strictly this reaction is hydrolysis, which is not among the options; (c) hydration is the closest."
+  },
+  {
+   "n": 80,
+   "text": "Which one among the following pairs of National Parks and locations is not correctly matched ?",
+   "options": {
+    "A": "Ranthambore : Rajasthan",
+    "B": "Gir : Gujarat",
+    "C": "Nandankanan : Odisha",
+    "D": "Keibul Lamjao : Arunachal Pradesh"
+   },
+   "topics": [
+    "environment/biodiversity/protected-areas"
+   ],
+   "explanation": "Keibul Lamjao, the floating national park on Loktak lake and home of the sangai deer, is in Manipur.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 81,
+   "text": "Which one among the following is the first and the oldest Government-owned coal mining company in India ?",
+   "options": {
+    "A": "Neyveli Lignite Corporation Limited",
+    "B": "Eastern Coalfields Limited",
+    "C": "Singareni Collieries Company Limited",
+    "D": "Mahanadi Coalfields Limited"
+   },
+   "topics": [
+    "geography/indian/mineral-and-energy-resources"
+   ],
+   "explanation": "Singareni Collieries (incorporated 1920, taken over by the Hyderabad State in 1945, now a Telangana-Centre joint venture) is India's oldest government-owned coal company. ECL (1975) and MCL (1992) came much later.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 82,
+   "text": "Consider the following statements regarding ocean currents :\n1. Difference in water density is the main cause for the formation of ocean currents.\n2. Density of water depends on temperature, salinity and pressure.\n3. As a rule, ocean waters move from areas of higher density to areas of lower density as a current.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "1 only",
+    "C": "1, 2 and 3",
+    "D": "2 and 3 only"
+   },
+   "topics": [
+    "geography/oceanography/ocean-currents"
+   ],
+   "explanation": null,
+   "hasFigure": false,
+   "answer": null,
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": null,
+   "notes": "AMBIGUITY: statement 2 is clearly correct, but textbooks differ on statement 1 (winds are usually given as the main driver of surface currents) and on statement 3 (surface water generally flows from lower- to higher-density areas), so no option can be settled confidently. No answer stored until an official key is available."
+  },
+  {
+   "n": 83,
+   "text": "Consider the following statements about the Sargasso Sea :\n1. It is the only sea without a land boundary.\n2. The Sargasso Sea records the lowest salinity in the Atlantic Ocean.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "geography/oceanography/general-miscellaneous",
+    "geography/world/straits-seas-and-islands"
+   ],
+   "explanation": "The Sargasso Sea is bounded only by ocean currents (the North Atlantic gyre), not land. It is among the saltiest parts of the Atlantic (about 36-37‰), not the least salty.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 84,
+   "text": "Match List-I with List-II and select the answer using the codes given below the Lists :\nList-I (Type of Tide)\nA. Spring Tides\nB. Neap Tides\nC. Apogean Tides\nD. Equinoctial Spring Tides\nList-II (Characteristic)\n1. Low tides caused when the Sun, Earth and Moon are in the position of quadrature\n2. Occur when the Moon is the farthest from the Earth\n3. Tides recurring at an interval of six months\n4. Very high tides caused when the Sun, Moon and Earth are almost in the same line",
+   "options": {
+    "A": "A-3, B-1, C-2, D-4",
+    "B": "A-3, B-2, C-1, D-4",
+    "C": "A-4, B-2, C-1, D-3",
+    "D": "A-4, B-1, C-2, D-3"
+   },
+   "topics": [
+    "geography/oceanography/tides"
+   ],
+   "explanation": "Spring tides occur at syzygy (Sun, Moon and Earth in line), neap tides at quadrature, apogean tides when the Moon is farthest, and equinoctial spring tides recur about every six months (near the equinoxes). So A-4, B-1, C-2, D-3.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 85,
+   "text": "Which of the following pairs of major sea ports of India and their characteristics are correctly matched ?\n1. Deendayal Port : Tidal Port\n2. Jawaharlal Nehru Port : Landlocked Port\n3. V.O. Chidambaranar Port : Artificial Deep-Sea Harbour\n4. Paradip Port : Natural Shallow Water Port\nSelect the answer using the code given below :",
+   "options": {
+    "A": "1 and 3 only",
+    "B": "2 and 4 only",
+    "C": "1, 2 and 3 only",
+    "D": "1, 2, 3 and 4"
+   },
+   "topics": [
+    "geography/indian/transport"
+   ],
+   "explanation": "Kandla (Deendayal) is a tidal port, and Tuticorin (V.O. Chidambaranar) is an artificial deep-sea harbour. JNPT is a modern deep-water port, not landlocked (Visakhapatnam is the classic landlocked harbour), and Paradip is an artificial deep-water port.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 86,
+   "text": "Consider the following statements about the position of the Chief of Defence Staff :\n1. He is the Head of the Department of Military Affairs within the Ministry of Defence.\n2. He is the Permanent Chairman of the Chiefs of Staff Committee.\n3. He does not exercise any military command over the three Service Chiefs.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 only",
+    "B": "2 and 3 only",
+    "C": "1 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "current-affairs/defence-security/armed-forces-and-capfs"
+   ],
+   "explanation": "The CDS (created in 2019) heads the Department of Military Affairs as its Secretary and is permanent Chairman of the Chiefs of Staff Committee. He does not command the three Service Chiefs.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 87,
+   "text": "Match List-I with List-II and select the answer using the codes given below the Lists :\nList-I (Name of the Institution)\nA. Indian Military Academy\nB. National Defence Academy\nC. National Defence College\nD. Officers Training Academy\nList-II (Type of Training)\n1. Training cadets for Short Service Commission\n2. Training the persons joining the Army as officers\n3. Training cadets of three services of Defence forces before inducting them into respective pre-commissioning training academies\n4. Training of selected senior officers of the armed forces and civil service officers",
+   "options": {
+    "A": "A-1, B-3, C-4, D-2",
+    "B": "A-1, B-4, C-3, D-2",
+    "C": "A-2, B-3, C-4, D-1",
+    "D": "A-2, B-4, C-3, D-1"
+   },
+   "topics": [
+    "current-affairs/defence-security/armed-forces-and-capfs"
+   ],
+   "explanation": "IMA Dehradun trains Army officer cadets (permanent commission). NDA trains joint-services cadets before they go to IMA, Naval Academy or Air Force Academy. NDC New Delhi trains senior military and civil officers, and OTA Chennai trains Short Service Commission cadets.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 88,
+   "text": "Which of the following statements about 'Saansad Adarsh Gram Yojana' (SAGY) is/are correct ?\n1. It comes under the Ministry of Parliamentary Affairs, Government of India.\n2. It was launched in 2014 on the birth anniversary of Jayaprakash Narayan.\n3. Mahatma Gandhi's vision of Gram Swaraj is the inspiration behind this scheme.\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "2 and 3 only",
+    "C": "1, 2 and 3",
+    "D": "1 only"
+   },
+   "topics": [
+    "current-affairs/national/government-schemes",
+    "polity/local-government/panchayati-raj"
+   ],
+   "explanation": "SAGY was launched on 11 October 2014, Jayaprakash Narayan's birth anniversary, inspired by Gandhi's idea of Gram Swaraj. It is run by the Ministry of Rural Development, not Parliamentary Affairs.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 89,
+   "text": "Consider the following former Presidents of India :\n1. Dr. Sarvepalli Radhakrishnan\n2. Dr. Zakir Hussain\n3. Neelam Sanjiva Reddy\nHow many of the above Presidents has/have also served as Vice-President of India ?",
+   "options": {
+    "A": "None",
+    "B": "1",
+    "C": "2",
+    "D": "3"
+   },
+   "topics": [
+    "polity/union-executive/vice-president",
+    "polity/union-executive/president"
+   ],
+   "explanation": "Radhakrishnan (VP 1952-62) and Zakir Husain (VP 1962-67) were Vice-Presidents before becoming President. Sanjiva Reddy was Lok Sabha Speaker, never Vice-President.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 90,
+   "text": "Which one among the following statements regarding the Fundamental Rights of the Constitution of India is not correct ?",
+   "options": {
+    "A": "They provide for equality of opportunity in matters of public employment.",
+    "B": "They guarantee freedom of conscience and free profession, practice and propagation of religion.",
+    "C": "They prohibit discrimination on the grounds only of religion, race and caste.",
+    "D": "They are legally enforceable."
+   },
+   "topics": [
+    "polity/rights-duties/fundamental-rights"
+   ],
+   "explanation": "Article 15 prohibits discrimination on grounds only of religion, race, caste, sex or place of birth. Leaving out sex and place of birth makes (c) incomplete and so incorrect.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 91,
+   "text": "Consider the following statements regarding the amendment procedure under Article 368 of the Constitution of India :\n1. Constitutional amendment bills can be introduced in either House of the Parliament.\n2. Constitutional amendment bills should be passed in each House by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting.\n3. All Constitutional amendment bills must be ratified by the Legislature of not less than one-half of the States.\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "1 only",
+    "C": "2 and 3 only",
+    "D": "1, 2 and 3"
+   },
+   "topics": [
+    "polity/amendments/amendment-procedure"
+   ],
+   "explanation": "Amendment bills may start in either House and need a special majority in each. Ratification by half the States is needed only for amendments to the federal provisions listed in Article 368(2), not for all.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 92,
+   "text": "Consider the following statements regarding the qualifications of a person for appointment as a Judge of the Supreme Court of India :\n1. The person has to be, for at least five years, a Judge of a High Court or of two or more such Courts in succession.\n2. The person has to be, for at least ten years, an advocate of a High Court or of two or more such Courts in succession.\n3. The person is, in the opinion of the Chief Justice of India, a distinguished jurist.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1, 2 and 3",
+    "B": "3 only",
+    "C": "1 and 2 only",
+    "D": "1 and 3 only"
+   },
+   "topics": [
+    "polity/judiciary/supreme-court"
+   ],
+   "explanation": "Article 124(3) requires five years as a High Court judge, or ten years as a High Court advocate, or that the person be a distinguished jurist in the opinion of the President, not the Chief Justice.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 93,
+   "text": "Which one among the following pairs of Article and Provision with reference to the Constitution of India is not correctly matched ?",
+   "options": {
+    "A": "Article 243A : Gram Sabha",
+    "B": "Article 243B : Constitution of Panchayats",
+    "C": "Article 243C : Composition of Panchayats",
+    "D": "Article 243D : Election to the Panchayats"
+   },
+   "topics": [
+    "polity/local-government/panchayati-raj"
+   ],
+   "explanation": "Article 243D deals with reservation of seats. Elections to Panchayats are under Article 243K (State Election Commission).",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 94,
+   "text": "Consider the following statements with regard to the UN Peacekeeping Operation :\n1. The power to authorize a Peacekeeping Operation is exclusively vested with the General Assembly.\n2. UN Peacekeeping Operations are deployed with the consent of the main parties to the conflict.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "current-affairs/international/international-organisations"
+   ],
+   "explanation": "Peacekeeping missions are authorised by the Security Council, not exclusively the General Assembly. Consent of the main parties is one of the three basic principles, with impartiality and minimal use of force.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 95,
+   "text": "Which one among the following items is not included in the State List of the Constitution of India ?",
+   "options": {
+    "A": "Public Order",
+    "B": "Economic and Social Planning",
+    "C": "Land",
+    "D": "Local Government"
+   },
+   "topics": [
+    "polity/federalism/schedules"
+   ],
+   "explanation": "Economic and social planning is Concurrent List entry 20. Public order (1), local government (5) and land (18) are State List entries.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 96,
+   "text": "Which one among the following pairs of Articles of the Constitution of India and special provisions given therein is not correctly matched ?",
+   "options": {
+    "A": "Article 371A : Special provision with respect to the State of Nagaland",
+    "B": "Article 371B : Special provision with respect to the State of Assam",
+    "C": "Article 371C : Special provision with respect to the State of Manipur",
+    "D": "Article 371D : Special provision with respect to the State of Sikkim"
+   },
+   "topics": [
+    "polity/federalism/special-provisions-and-scheduled-areas"
+   ],
+   "explanation": "Article 371D concerns Andhra Pradesh (and Telangana). Sikkim's special provisions are in Article 371F.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 97,
+   "text": "Which of the following are administered under the Ministry of Defence, Government of India ?\n1. Territorial Army\n2. Hydrographic surveys and preparation of navigational charts\n3. National Cadet Corps\n4. All matters relating to Coast Guard Organization\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1, 2, 3 and 4",
+    "B": "1, 3 and 4 only",
+    "C": "2 and 4 only",
+    "D": "1 and 3 only"
+   },
+   "topics": [
+    "current-affairs/defence-security/armed-forces-and-capfs"
+   ],
+   "explanation": "The Allocation of Business Rules give the Department of Defence the Territorial Army, NCC, hydrographic surveys and navigational charts (through the National Hydrographic Office), and the Coast Guard Organisation.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 98,
+   "text": "Consider the following statements about the powers of the Governor of a State :\n1. The Governor has the power to appoint the Advocate-General.\n2. Advocate-General holds office during the pleasure of the Governor.\n3. The members of the State Public Service Commission are appointed by the Governor.\n4. The members of the State Public Service Commission can be removed by the President of India on the report of the Governor.\nWhich of the statements given above are correct ?",
+   "options": {
+    "A": "1, 2, 3 and 4",
+    "B": "1, 3 and 4 only",
+    "C": "2 and 4 only",
+    "D": "1, 2 and 3 only"
+   },
+   "topics": [
+    "polity/state-government/governor",
+    "polity/constitutional-bodies/upsc-and-state-pscs"
+   ],
+   "explanation": "The Governor appoints the Advocate-General, who serves at the Governor's pleasure (Art. 165), and appoints SPSC members (Art. 316). SPSC members are removed only by the President, on grounds in Article 317 (misbehaviour after a Supreme Court inquiry), not on the Governor's report. The Governor can only suspend.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 99,
+   "text": "Which one of the following statements about BIMSTEC (Bay of Bengal Initiative for Multi-Sectoral, Technical and Economic Cooperation) is not correct ?",
+   "options": {
+    "A": "Bangladesh, Bhutan, India, Myanmar, Nepal, Pakistan, Sri Lanka and Thailand are member-states of BIMSTEC.",
+    "B": "Its secretariat is located in Dhaka.",
+    "C": "India is the lead country of its security sector.",
+    "D": "Thailand is the lead country of its connectivity sector."
+   },
+   "topics": [
+    "current-affairs/international/international-organisations"
+   ],
+   "explanation": "BIMSTEC has seven members (Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand); Pakistan is not one. Its secretariat is in Dhaka. In the 2022 restructuring India leads security and Thailand connectivity.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 100,
+   "text": "Which one of the following statements is not correct ?",
+   "options": {
+    "A": "Chaudhary Charan Singh founded Bharatiya Kranti Dal.",
+    "B": "Jagjivan Ram was a member of the Constituent Assembly.",
+    "C": "Morarji Desai was the Prime Minister of India from 1977 to 1980.",
+    "D": "Jayaprakash Narayan was the founder General Secretary of the Congress Socialist Party."
+   },
+   "topics": [
+    "history/national-movement/personalities",
+    "polity/union-executive/prime-minister-and-council-of-ministers"
+   ],
+   "explanation": "Morarji Desai was Prime Minister from March 1977 to July 1979. Charan Singh followed (1979-80), and Indira Gandhi returned in January 1980.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 101,
+   "text": "Which one of the following Acts is correctly paired with the year of its enactment ?",
+   "options": {
+    "A": "The Consumer Protection Act : 2012",
+    "B": "The Right to Information Act : 2004",
+    "C": "The Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act : 2006",
+    "D": "The Protection of Children from Sexual Offences Act : 2010"
+   },
+   "topics": [
+    "current-affairs/national/policies-and-legislation"
+   ],
+   "explanation": "The Forest Rights Act is of 2006. The Consumer Protection Acts are of 1986 and 2019, the RTI Act 2005, and POCSO 2012.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 102,
+   "text": "Which of the following statements related to the National Commission for Backward Classes is/are correct ?\n1. It is a constitutional body.\n2. The National Commission for Backward Classes Act, 1993 has been repealed.\n3. The Secretary, Ministry of Social Justice and Empowerment, Government of India heads the Commission.\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "2 and 3 only",
+    "C": "1, 2 and 3",
+    "D": "1 only"
+   },
+   "topics": [
+    "polity/constitutional-bodies/national-commissions-sc-st-bc"
+   ],
+   "explanation": "The 102nd Amendment (2018) made the NCBC a constitutional body (Art. 338B) and the 1993 Act was repealed. It is headed by a Chairperson, not a ministry Secretary.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 103,
+   "text": "Which of the following acts/behaviour shall amount to 'sexual harassment' as per the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 ?\n1. Verbal remarks of sexual nature\n2. Non-verbal conduct of sexual nature\n3. Physical conduct of sexual nature\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "2 and 3 only",
+    "C": "1, 2 and 3",
+    "D": "3 only"
+   },
+   "topics": [
+    "current-affairs/national/policies-and-legislation"
+   ],
+   "explanation": "Section 2(n) of the POSH Act covers unwelcome physical contact and advances, sexually coloured remarks, showing pornography, and any other unwelcome physical, verbal or non-verbal conduct of a sexual nature.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 104,
+   "text": "Which among the following tribes inhabit the Andaman and Nicobar Islands ?\n1. Onge\n2. Jarawas\n3. Sentinelese\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 and 2 only",
+    "B": "2 and 3 only",
+    "C": "1, 2 and 3",
+    "D": "1 and 3 only"
+   },
+   "topics": [
+    "geography/human-economic/tribes"
+   ],
+   "explanation": "The Onge (Little Andaman), the Jarawa (South and Middle Andaman) and the Sentinelese (North Sentinel Island) are all Andamanese PVTGs.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 105,
+   "text": "Arrange the following dignitaries in the correct sequence with respect to their rank precedence, as per the 'Table of Precedence' approved by the President of India :\n1. Chief Justice of India\n2. Governors within their respective states\n3. Former Presidents\n4. Deputy Prime Minister\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1, 3, 4, 2",
+    "B": "2, 3, 4, 1",
+    "C": "1, 2, 4, 3",
+    "D": "2, 3, 1, 4"
+   },
+   "topics": [
+    "polity/union-executive/general-miscellaneous"
+   ],
+   "explanation": "In the Table of Precedence, Governors within their States rank 4, former Presidents 5, the Deputy Prime Minister 5A and the Chief Justice of India 6.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 106,
+   "text": "Which of the following statements about the 'SMART VILLAGE' project, launched by the Council of Scientific and Industrial Research (CSIR) is/are correct ?\n1. This is a pilot project, which focuses on the integrated village development.\n2. The distinctive aspect of this project is that CSIR is following the guiding principle of 'Land to Lab' in improving the condition of villages through indigenous technologies.\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "current-affairs/scitech/general-miscellaneous",
+    "current-affairs/national/government-schemes"
+   ],
+   "explanation": "CSIR's Smart Village initiative is a pilot for integrated village development using CSIR technologies. CSIR's guiding principle is 'Lab to Land' (taking lab technology to the field), not 'Land to Lab'.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "LOW CONFIDENCE: depends on the exact wording of the CSIR announcement; no official key located yet."
+  },
+  {
+   "n": 107,
+   "text": "Which of the following measures has/have been undertaken by the Government of India for supporting the cotton exporters and the textile sector ?\n1. Credit Guarantee Scheme for Exporters (CGSE)\n2. RBI Trade Relief 2025\n3. Rebate of State and Central Taxes and Levies (RoSCTL) for cotton and cotton-based products\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1, 2 and 3",
+    "B": "2 and 3 only",
+    "C": "1 and 3 only",
+    "D": "2 only"
+   },
+   "topics": [
+    "economy/external/foreign-exchange-and-trade",
+    "current-affairs/economy/economic-developments"
+   ],
+   "explanation": "In late 2025, after higher US tariffs, the government approved a Credit Guarantee Scheme for Exporters, the RBI announced trade-relief measures for exporters (e.g. extended export credit and moratoria), and RoSCTL continued for apparel and made-ups.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "LOW CONFIDENCE: 2025 support package details not fully verified; no official key located yet."
+  },
+  {
+   "n": 108,
+   "text": "Which of the following statements about Government programmes/schemes is/are correct ?\n1. Skill Training of Rural Youth (STRY) is a programme meant for improving skills of the rural youth in different thematic areas of agriculture.\n2. Deendayal Antyodaya Yojana – National Rural Livelihoods Mission (DAY – NRLM) focuses on creating income generation opportunities for Self-Help Group (SHG) women.\n3. Start-up Village Entrepreneurship Programme (SVEP) is meant for creating an enabling rural business development ecosystem for supporting all women except for those engaged with Self-Help Groups (SHGs).\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1, 2 and 3",
+    "B": "1 and 2 only",
+    "C": "2 and 3 only",
+    "D": "3 only"
+   },
+   "topics": [
+    "economy/poverty-employment/welfare-schemes",
+    "current-affairs/national/government-schemes"
+   ],
+   "explanation": "STRY (Ministry of Agriculture) trains rural youth in agriculture and allied areas, and DAY-NRLM builds livelihoods for SHG women. SVEP, a DAY-NRLM sub-scheme, supports rural entrepreneurs, especially from SHG households, so the 'except SHGs' claim is wrong.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 109,
+   "text": "Which one of the following schemes is not meant for the development of agriculture sector in India ?",
+   "options": {
+    "A": "Pradhan Mantri Kisan Maandhan Yojana (PM-KMY)",
+    "B": "Modified Interest Subvention Scheme (MISS)",
+    "C": "PM SVANidhi",
+    "D": "National Food Security and Nutrition Mission"
+   },
+   "topics": [
+    "current-affairs/national/government-schemes",
+    "economy/agriculture/general-miscellaneous"
+   ],
+   "explanation": "PM SVANidhi gives micro-credit to urban street vendors (Ministry of Housing and Urban Affairs). The others are farm-sector schemes: a farmers' pension, cheap crop loans and food-security production.",
+   "hasFigure": false,
+   "answer": "C",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 110,
+   "text": "Which of the following statements is/are not correct ?\n1. The 3rd WHO Global Summit on Traditional Medicine was held in New Delhi in December 2025.\n2. The theme for the 11th International Yoga Day 2025 was 'Yoga for One Earth, One Health'.\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "current-affairs/international/global-events",
+    "current-affairs/places-events/important-days-and-themes"
+   ],
+   "explanation": "The New Delhi summit of December 2025 was the 2nd WHO Global Summit on Traditional Medicine (the 1st was at Gandhinagar in 2023), so statement 1 is not correct. The 2025 International Day of Yoga theme was 'Yoga for One Earth, One Health'.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 111,
+   "text": "Which one of the following statements about the bridges of India is not correct ?",
+   "options": {
+    "A": "Atal Setu, also known as the Mumbai Trans Harbour Link, is India's longest sea bridge.",
+    "B": "The Chenab bridge is the world's highest railway arch bridge.",
+    "C": "The Bhupen Hazarika Setu is built over the Lohit river.",
+    "D": "The New Pamban bridge is an arch bridge."
+   },
+   "topics": [
+    "geography/indian/transport",
+    "current-affairs/national/general-miscellaneous"
+   ],
+   "explanation": "The New Pamban bridge (opened April 2025) is India's first vertical-lift railway sea bridge, not an arch bridge. The other statements are true; the Dhola-Sadiya (Bhupen Hazarika) bridge spans the Lohit.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 112,
+   "text": "Which of the following statements about India's Green Energy target is/are correct ?\n1. ONGC Green has set a plan to achieve 10 GW of green energy capacity by 2030.\n2. ONGC Green and IIM Nagpur have signed a Memorandum of Understanding (MoU), which aims at contributing to India's broader goal of achieving net zero emissions by 2050.\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "environment/climate-change/general-miscellaneous",
+    "current-affairs/economy/economic-developments"
+   ],
+   "explanation": "ONGC (through ONGC Green) targets about 10 GW of renewable capacity by 2030. India's national net-zero target is 2070, not 2050, so statement 2 is wrong as worded.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "LOW CONFIDENCE: details of the ONGC Green-IIM Nagpur MoU not verified; no official key located yet."
+  },
+  {
+   "n": 113,
+   "text": "In which one of the following cities of India was the PESA (Panchayats (Extension to Scheduled Areas)) Mahotsav 2025 held ?",
+   "options": {
+    "A": "Visakhapatnam",
+    "B": "Kochi",
+    "C": "Ranchi",
+    "D": "Raipur"
+   },
+   "topics": [
+    "polity/local-government/panchayati-raj",
+    "current-affairs/places-events/important-days-and-themes"
+   ],
+   "explanation": "The Ministry of Panchayati Raj held the PESA Mahotsav in Visakhapatnam, Andhra Pradesh, in December 2025, marking the PESA Act's anniversary (24 December).",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "LOW CONFIDENCE: no official key located yet."
+  },
+  {
+   "n": 114,
+   "text": "The Sujalam Bharat App, launched in December 2025, aims at :",
+   "options": {
+    "A": "Monitoring irrigation facilities being provided to farmers",
+    "B": "Achieving the goal of cleaning river water",
+    "C": "Resolving the grievances related to drinking water-supply in the NCT of Delhi",
+    "D": "Transforming rural drinking water governance"
+   },
+   "topics": [
+    "current-affairs/national/government-schemes"
+   ],
+   "explanation": "The Sujalam Bharat app (Ministry of Jal Shakti, December 2025) is meant to strengthen rural drinking-water service delivery and governance under the Jal Jeevan Mission.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "LOW CONFIDENCE: no official key located yet."
+  },
+  {
+   "n": 115,
+   "text": "Operation Sagar Bandhu was launched by India to provide Search & Rescue and Humanitarian Assistance & Disaster Relief (HADR) support to which one of the following countries ?",
+   "options": {
+    "A": "Thailand",
+    "B": "Sri Lanka",
+    "C": "Indonesia",
+    "D": "Vietnam"
+   },
+   "topics": [
+    "current-affairs/defence-security/exercises-and-operations",
+    "current-affairs/international/bilateral-relations-and-summits"
+   ],
+   "explanation": "India launched Operation Sagar Bandhu in late November 2025 to help Sri Lanka after Cyclone Ditwah.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 116,
+   "text": "India and New Zealand have signed a Free Trade Agreement (FTA) in December 2025. In which of the following areas has cooperation under the FTA been agreed upon between the two countries ?\n1. AYUSH\n2. Audio-Visual tourism\n3. Traditional knowledge system\n4. Horticulture\nSelect the answer using the codes given below :",
+   "options": {
+    "A": "1, 2, 3 and 4",
+    "B": "2 and 4 only",
+    "C": "1 and 3 only",
+    "D": "1, 3 and 4 only"
+   },
+   "topics": [
+    "current-affairs/international/bilateral-relations-and-summits",
+    "economy/external/foreign-exchange-and-trade"
+   ],
+   "explanation": "Announcements of the India-New Zealand FTA (December 2025) listed cooperation in AYUSH and traditional medicine, audio-visual co-production and tourism, traditional knowledge, and agricultural and horticultural productivity (e.g. kiwifruit and apple).",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "LOW CONFIDENCE: based on press summaries of the FTA; no official key located yet."
+  },
+  {
+   "n": 117,
+   "text": "Which one of the following statements is correct about the PM-MITRA scheme ?",
+   "options": {
+    "A": "Its goal is to develop at least one energy park, in every state of India.",
+    "B": "It aims at developing integrated textile parks in India.",
+    "C": "Its goal is to open employment parks in every district of India.",
+    "D": "It aims at opening agro parks in India."
+   },
+   "topics": [
+    "economy/industry/industrial-policy",
+    "current-affairs/national/government-schemes"
+   ],
+   "explanation": "PM MITRA (PM Mega Integrated Textile Region and Apparel) parks are large integrated textile parks; seven have been approved.",
+   "hasFigure": false,
+   "answer": "B",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 118,
+   "text": "Who, amongst the following, was not a part of the Indian Squash team that won the first ever World Cup title at the SDAT Squash World Cup 2025 ?",
+   "options": {
+    "A": "Joshna Chinnappa",
+    "B": "Anahat Singh",
+    "C": "Abhay Singh",
+    "D": "Arjun Erigaisi"
+   },
+   "topics": [
+    "current-affairs/awards-sports/sports"
+   ],
+   "explanation": "India won the SDAT Squash World Cup in Chennai (December 2025) with Joshna Chinappa, Anahat Singh, Abhay Singh and Velavan Senthilkumar. Arjun Erigaisi is a chess grandmaster.",
+   "hasFigure": false,
+   "answer": "D",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 119,
+   "text": "Defence Research and Development Organization (DRDO) and Rashtriya Raksha University (RRU) have signed a Memorandum of Understanding (MoU) in December 2025. Which of the following statements is/are correct in the context of this MoU ?\n1. This MoU aims to foster collaboration in the areas of training and technology support for defence and internal security.\n2. RRU is an institution of eminence under the Ministry of Education, Government of India.\nSelect the answer using the code given below :",
+   "options": {
+    "A": "1 only",
+    "B": "2 only",
+    "C": "Both 1 and 2",
+    "D": "Neither 1 nor 2"
+   },
+   "topics": [
+    "current-affairs/defence-security/internal-security",
+    "scitech/defence/general-miscellaneous"
+   ],
+   "explanation": "The DRDO-RRU MoU covers training, research and technology support for defence and internal security. RRU (Gandhinagar) is an Institution of National Importance under the Ministry of Home Affairs, not an 'institution of eminence' under the Ministry of Education.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": null
+  },
+  {
+   "n": 120,
+   "text": "Who among the following has recently scripted history by becoming the first Indian cricketer to secure 100 wickets and 1000 runs in T20 Internationals ?",
+   "options": {
+    "A": "Hardik Pandya",
+    "B": "Ravindra Jadeja",
+    "C": "Axar Patel",
+    "D": "Washington Sundar"
+   },
+   "topics": [
+    "current-affairs/awards-sports/sports"
+   ],
+   "explanation": "Hardik Pandya became the first Indian (male) cricketer to reach the T20I double of 1,000 runs and 100 wickets.",
+   "hasFigure": false,
+   "answer": "A",
+   "dropped": false,
+   "status": "NEEDS_REVIEW",
+   "answerSource": "Provisional answer worked out by the maintainer; no official UPSC key located yet",
+   "notes": "LOW CONFIDENCE: no official key located yet."
+  }
+ ]
+}

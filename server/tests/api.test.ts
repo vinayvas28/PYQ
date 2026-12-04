@@ -33,6 +33,21 @@ describe('question bank', () => {
     expect((await api.get('/api/questions?q=question 3&year=2099')).body.total).toBe(1);
     expect((await api.get('/api/questions?q=buddhism')).body.total).toBe(2);
   });
+  it('keeps a CDS paper of the same year separate and filters by exam', async () => {
+    const cds = { ...fixturePaper(), exam: 'CDS-I', paper: 'GK' };
+    expect((await api.post('/api/admin/import/json').send(cds)).body).toMatchObject({ ok: true, imported: 4 });
+    try {
+      expect((await api.get('/api/questions?year=2099')).body.total).toBe(8);
+      const r = (await api.get('/api/questions?year=2099&exam=CDS-I')).body;
+      expect(r.total).toBe(4);
+      expect(r.items[0].exam).toBe('CDS-I');
+      expect((await api.get('/api/questions?year=2099&exam=CAPF')).body.total).toBe(4);
+    } finally {
+      const p = await prisma.examPaper.findFirstOrThrow({ where: { exam: 'CDS-I', year: 2099 } });
+      await prisma.question.deleteMany({ where: { examPaperId: p.id } });
+      await prisma.examPaper.delete({ where: { id: p.id } });
+    }
+  });
   it('rejects an invalid import without touching the bank', async () => {
     const bad = fixturePaper(); bad.year = 2098; bad.questions[0].options.A = '';
     const r = await api.post('/api/admin/import/json').send(bad);

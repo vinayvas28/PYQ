@@ -1,0 +1,21 @@
+{
+ "exam": "CSE",
+ "year": 2026,
+ "paper": "GS-I",
+ "title": "General Studies Paper I",
+ "totalQuestions": 100,
+ "maxMarks": 200,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "Civil Services (Preliminary) Examination 2026, General Studies Paper I, booklet Series A (TDMN-A-ASO). 100 questions, 200 marks, two hours, one-third negative marking. UPSC publishes the Prelims answer key only after the final CSE result, so all answers are the maintainer's provisional answers. Re-run build_paper.py with keys/cse2026.json once the official key is out.",
+ "questionPaper": {
+  "title": "UPSC Civil Services (Preliminary) Examination 2026: General Studies Paper I, Series A (TDMN-A-ASO)",
+  "url": "https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/upsc/cse/2026_gs1.pdf",
+  "isOfficial": true,
+  "series": "A"
+ },
+ "answerKey": null
+}

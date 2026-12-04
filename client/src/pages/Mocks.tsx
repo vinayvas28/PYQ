@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
-import { api, type Letter, type Question } from '../api';
+import { api, paperName, type Letter, type PaperRow, type Question } from '../api';
 import { useApi } from '../hooks';
 import { QuestionText } from '../components/QuestionCard';
 
@@ -12,15 +12,16 @@ type AttemptDetail = MockAttempt & { responses: Responses; mockTest: Omit<Mock, 
 
 export function MockList() {
   const { data, error, reload } = useApi<Mock[]>('/mocks');
-  const { data: years } = useApi<{ year: number; questions: number }[]>('/years');
+  const { data: papers } = useApi<PaperRow[]>('/years');
   const [params] = useSearchParams();
-  const [year, setYear] = useState(params.get('year') ?? '');
+  // '' = mixed CAPF mock, 'mix:CDS' / 'mix:CSE' = mixed mock of one exam, a number = a full paper
+  const [choice, setChoice] = useState(params.get('paperId') ?? '');
   const [err, setErr] = useState<string>();
   const nav = useNavigate();
   const create = async () => {
     setErr(undefined);
     try {
-      const m = await api.post<{ id: number }>('/mocks', year ? { year: Number(year) } : { size: 125 });
+      const m = await api.post<{ id: number }>('/mocks', choice.startsWith('mix:') ? { exam: choice.slice(4), size: choice === 'mix:CSE' ? 100 : 120 } : choice ? { paperId: Number(choice) } : { exam: 'CAPF', size: 125 });
       const a = await api.post<{ id: number }>(`/mocks/${m.id}/attempts`);
       nav(`/mocks/run/${a.id}`);
     } catch (e) { setErr((e as Error).message); reload(); }
@@ -30,11 +31,13 @@ export function MockList() {
       <h1 className="h1">Mock tests</h1>
       <section className="panel p-5">
         <h2 className="h2">Start a new mock</h2>
-        <p className="mt-1 text-sm text-muted">A full paper uses that year's actual questions and its own marking scheme. A mixed mock draws 125 questions across years. Only questions with a known answer are included, and dropped questions are left out.</p>
+        <p className="mt-1 text-sm text-muted">A full paper uses that sitting's actual questions and its own marking scheme. A mixed mock draws questions across years of one exam (125 for CAPF, 120 for CDS GK, 100 for CSE Prelims) and uses that exam's latest marking scheme. Only questions with a known answer are included, and dropped questions are left out.</p>
         <div className="mt-3 flex flex-wrap gap-2">
-          <select className="field max-w-xs" value={year} onChange={e => setYear(e.target.value)} aria-label="Paper">
-            <option value="">Mixed mock (125 questions)</option>
-            {years?.map(y => <option key={y.year} value={y.year}>Paper I {y.year} ({y.questions} questions)</option>)}
+          <select className="field max-w-xs" value={choice} onChange={e => setChoice(e.target.value)} aria-label="Paper">
+            <option value="">Mixed CAPF mock (125 questions)</option>
+            {papers?.some(p => p.exam.startsWith('CDS')) && <option value="mix:CDS">Mixed CDS GK mock (120 questions)</option>}
+            {papers?.some(p => p.exam === 'CSE') && <option value="mix:CSE">Mixed CSE Prelims GS I mock (100 questions)</option>}
+            {papers?.map(p => <option key={p.id} value={p.id}>{paperName(p.exam, p.year)} full paper ({p.questions} questions)</option>)}
           </select>
           <button className="btn btn-primary" onClick={create}>Start mock test</button>
         </div>
@@ -118,7 +121,7 @@ export function MockRun() {
       {saveErr && <p role="alert" className="mb-3 text-sm text-wrong">{saveErr}</p>}
       <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_16rem]">
         <article className="panel p-5 sm:p-7">
-          <p className="mb-3 text-sm font-semibold">Question {i + 1} <span className="font-normal text-muted">(from {q.year}, Q{q.number})</span></p>
+          <p className="mb-3 text-sm font-semibold">Question {i + 1} <span className="font-normal text-muted">(from {paperName(q.exam, q.year)}, Q{q.number})</span></p>
           <QuestionText text={q.text} />
           {q.hasFigure && <p className="mt-3 rounded bg-brass-soft px-3 py-2 text-sm text-brass">This question has a figure in the original paper.</p>}
           <fieldset className="mt-5 min-w-0 space-y-2.5"><legend className="sr-only">Options</legend>
@@ -184,7 +187,7 @@ export function MockResult() {
           const sel = data.responses[q.id]?.selected;
           return (
             <li key={q.id} className="panel p-5">
-              <p className="mb-2 text-sm font-semibold">Q{q.position} <span className="font-normal text-muted">({q.year}, Q{q.number}; {q.tags[0]?.subject} › {q.tags[0]?.chapter})</span></p>
+              <p className="mb-2 text-sm font-semibold">Q{q.position} <span className="font-normal text-muted">({paperName(q.exam, q.year)}, Q{q.number}; {q.tags[0]?.subject} › {q.tags[0]?.chapter})</span></p>
               <QuestionText text={q.text} />
               <ul className="mt-3 space-y-1.5">
                 {(['A', 'B', 'C', 'D'] as Letter[]).map(l => (

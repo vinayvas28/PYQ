@@ -1,0 +1,1286 @@
+==============================================================================
+                   CAPF PYQ MASTER - COMPLETE PROJECT GUIDE
+==============================================================================
+
+A plain-language guide to everything in this project: what it is, how it
+was built, where the questions came from, and how every part works.
+Last updated: 3 December 2026.
+
+CONTENTS
+
+  PART A - THE APP AT A GLANCE
+    1.  What the project is
+    2.  The big picture (three programs)
+    3.  Languages and tools used
+    4.  How to set it up and run it
+
+  PART B - THE DATABASE
+    5.  PostgreSQL without installing it
+    6.  Why PostgreSQL and not MongoDB (or anything else)
+    7.  The tables, and what each one stores
+
+  PART C - THE BACKEND
+    8.  How the backend is built
+    9.  The API: every endpoint, with small examples
+
+  PART D - THE FRONTEND
+    10. How the frontend is built
+    11. Every menu item: what it does, which file, which API
+    12. How data flows: one click from start to finish
+
+  PART E - THE QUESTIONS (RESEARCH)
+    13. How the question papers were downloaded
+    14. How the questions were extracted
+    15. How the answers were found
+    16. How the explanations were written
+    17. Checks that caught mistakes
+    18. Where the questions are stored (every location)
+    19. Status of every year, and what to trust
+
+  PART F - REFERENCE
+    20. File-by-file map (which code is used where)
+    21. Common tasks (add a year, apply a new key, backups)
+    22. Tests
+    23. GitHub, hosting and privacy
+    24. Known limitations
+    25. Common problems and fixes
+    26. Glossary
+
+
+==============================================================================
+PART A - THE APP AT A GLANCE
+==============================================================================
+
+------------------------------------------------------------------------------
+1. WHAT THE PROJECT IS
+------------------------------------------------------------------------------
+
+CAPF PYQ Master is a practice app for UPSC CAPF (Assistant Commandant)
+Paper I - General Ability and Intelligence. It holds 1,375 previous-year
+questions (PYQs) from 2016 to 2026: all 125 questions of every year.
+
+You can:
+  - practise by subject, chapter, topic or year, or search any text
+  - choose an option, then press "Show answer" to see if you were right
+  - read an explanation, the answer's source and how reliable it is
+  - take full 125-question mock tests with a 2-hour timer and UPSC's
+    negative marking (one third of a question's marks per wrong answer)
+  - see your performance on a dashboard and per subject/chapter/topic
+  - bookmark questions, mark them for revision or for review
+  - report a mistake in a question
+  - back up and restore your progress
+  - switch between light and dark mode
+  - (admin) edit questions, import new papers, export the bank
+
+Every attempt is saved permanently in the database, so progress survives
+closing the browser or restarting the computer.
+
+
+------------------------------------------------------------------------------
+2. THE BIG PICTURE (THREE PROGRAMS)
+------------------------------------------------------------------------------
+
+   +------------------+        +------------------+        +------------------+
+   |    FRONTEND      |  HTTP  |     BACKEND      |  SQL   |     DATABASE     |
+   |  (the website)   | -----> |   (API server)   | -----> |   (PostgreSQL)   |
+   |                  | <----- |                  | <----- |                  |
+   |  React, port     |  JSON  |  Express, port   |  rows  |  port 5433       |
+   |  5173            |        |  4000            |        |  files: data/pg  |
+   +------------------+        +------------------+        +------------------+
+     what you see and          the "brain": checks          where everything
+     click in the browser      rules, reads and writes      is stored on disk
+                               the database
+
+  - FRONTEND: pages, buttons and charts in the browser. It never touches
+    the database. It only asks the backend.
+  - BACKEND: receives requests such as "give me 2019 questions" or "I chose
+    B for question 512", applies the rules, talks to the database and
+    replies in JSON.
+  - DATABASE: stores questions, the syllabus tree, your attempts,
+    bookmarks and mock results.
+
+That is why there are three commands, one per terminal:
+    npm run db       -> database
+    npm run dev:api  -> backend
+    npm run dev:web  -> frontend
+
+
+------------------------------------------------------------------------------
+3. LANGUAGES AND TOOLS USED
+------------------------------------------------------------------------------
+
+LANGUAGE: the frontend AND the backend are written in TypeScript.
+
+  TypeScript = JavaScript + types. A type describes the shape of data, so
+  mistakes are caught before the program runs:
+
+      // JavaScript: nothing stops you passing text by mistake
+      function score(correct, wrong) { return correct * 2 - wrong * 2 / 3; }
+
+      // TypeScript: the editor objects if a non-number is passed
+      function score(correct: number, wrong: number): number {
+        return correct * 2 - wrong * 2 / 3;
+      }
+
+  One language on both sides means a "Question" or an "Attempt" has the
+  same shape everywhere.
+
+  Other languages used:
+    - SQL       the database language (generated for us by Prisma)
+    - CSS       styling, mostly through Tailwind class names
+    - JSON      the data format between frontend and backend, and the
+                format of the question files
+    - Python    ONLY for the research scripts that render PDF pages and
+                build the question files. Not needed to run the app.
+    - Bash      the download script (fetch_sources.sh)
+
+FRONTEND TOOLS (client/package.json)
+  React 19          builds the page from reusable components
+  Vite              development server with instant reload; also the
+                    build tool that makes the final website files
+  Tailwind CSS 4    styling with short classes like "p-4", "text-sm"
+  Recharts 3        dashboard charts
+  React Router      page switching without reloading (/, /practice ...)
+  Fontsource        the two typefaces (Source Serif 4, IBM Plex Sans),
+                    bundled so they work offline
+
+BACKEND TOOLS (server/package.json)
+  Node.js           runs TypeScript/JavaScript outside the browser
+  Express 5         web framework that maps URLs to code
+  Prisma 7          database toolkit (ORM): schema, migrations, queries
+  Zod 4             checks incoming data before it is used
+  tsx               runs TypeScript directly in development
+  cors              lets the browser call the API
+  embedded-postgres the PostgreSQL programs packaged as an npm module
+
+TESTING
+  Vitest + Supertest  automated tests that call the real API
+
+RESEARCH TOOLS (only used to build the question bank)
+  PyMuPDF (Python)  turns PDF pages into PNG images
+  curl              downloads files
+  Internet Archive  (web.archive.org) for papers UPSC no longer hosts
+
+
+------------------------------------------------------------------------------
+4. HOW TO SET IT UP AND RUN IT
+------------------------------------------------------------------------------
+
+Requirement: Node.js 20 or newer. Nothing else.
+
+FIRST TIME ONLY
+  1. Open a terminal in the CAPF folder.
+  2. npm run db          (wait for "PostgreSQL ready on ...")
+  3. In a second terminal: npm run setup
+       - installs packages for server and client
+       - creates the tables (prisma migrate deploy)
+       - loads the syllabus tree and all 1,375 questions (seed)
+
+EVERY TIME AFTER THAT (three terminals)
+  npm run db         terminal 1, wait for "PostgreSQL ready"
+  npm run dev:api    terminal 2, backend on http://localhost:4000
+  npm run dev:web    terminal 3, open http://localhost:5173
+
+TO STOP: Ctrl+C in each terminal, database last.
+
+ALL ROOT COMMANDS (package.json in CAPF/)
+  npm run db        start the database
+  npm run dev:api   start the backend (restarts itself when code changes)
+  npm run dev:web   start the frontend (reloads the page when code changes)
+  npm run setup     install + create tables + load data
+  npm test          run the automated tests
+  npm run build     build the frontend into client/dist for hosting
+
+SETTINGS FILE: server/.env (not uploaded to GitHub; copy .env.example)
+  DATABASE_URL="postgresql://capf:capf@localhost:5433/capf"
+  PORT=4000
+
+  DATABASE_URL explained:
+     postgresql://  capf  :  capf   @ localhost : 5433 / capf
+     (type)        (user) (password) (computer)  (port) (database name)
+
+
+==============================================================================
+PART B - THE DATABASE
+==============================================================================
+
+------------------------------------------------------------------------------
+5. POSTGRESQL WITHOUT INSTALLING IT
+------------------------------------------------------------------------------
+
+You never installed PostgreSQL, MySQL or MongoDB, yet the app has a real
+database. This is how.
+
+THE TRICK: the npm package "embedded-postgres"
+  "npm install" in the server folder downloads
+  @embedded-postgres/windows-x64. That package contains the genuine
+  PostgreSQL 18 programs (postgres.exe, initdb.exe, ...) in:
+     server/node_modules/@embedded-postgres/windows-x64/native/
+  It is the same PostgreSQL companies install, just kept inside the
+  project instead of Program Files. No installer, no admin rights, no
+  Windows service, no Docker.
+
+WHAT "npm run db" DOES (file: server/scripts/db.mjs)
+  1. Checks whether data/pg/ already holds a database (file PG_VERSION).
+  2. First run only: runs "initdb" to create an empty database cluster in
+     data/pg/ with UTF-8 encoding (so ₹, ≡ and Hindi text work).
+  3. Starts postgres.exe on port 5433.
+  4. Creates the database "capf" if missing.
+  5. Checks the encoding is UTF-8 and warns if not.
+  6. Prints "PostgreSQL ready ..." and runs until Ctrl+C.
+
+  Simplified:
+      import EmbeddedPostgres from 'embedded-postgres';
+      const pg = new EmbeddedPostgres({
+        databaseDir: '../data/pg',          // where data files live
+        user: 'capf', password: 'capf',
+        port: 5433,
+        persistent: true,                   // keep data after stopping
+        initdbFlags: ['--encoding=UTF8', '--locale=C'],
+      });
+      if (firstRun) await pg.initialise();
+      await pg.start();
+      await pg.createDatabase('capf');
+
+  Why UTF-8 is forced: on the first attempt Windows created the database
+  in its own encoding (WIN1252), and importing "≡" failed. The import
+  rolled back completely (nothing half-saved), the cluster was recreated
+  in UTF-8, and a test was added so it cannot happen again.
+
+WHERE THE DATA LIVES
+  Everything is in data/pg/. Deleting that folder deletes the database
+  and your progress. It is excluded from GitHub (.gitignore).
+
+PORT 5433 (not the usual 5432) avoids a clash if you ever install a
+normal PostgreSQL later.
+
+HOW TABLES GET CREATED
+  server/prisma/schema.prisma   describes the tables
+  server/prisma/migrations/     SQL generated from it
+  "npm --prefix server run migrate" runs that SQL (prisma migrate deploy).
+  "npm --prefix server run seed" fills the tables (prisma/seed.ts).
+
+MOVING ONLINE LATER
+  Because this is real PostgreSQL, a hosted database (Neon, Supabase,
+  Render...) only needs a different DATABASE_URL. No code changes.
+
+
+------------------------------------------------------------------------------
+6. WHY POSTGRESQL AND NOT MONGODB (OR ANYTHING ELSE)
+------------------------------------------------------------------------------
+
+The data is RELATIONAL: records point to other records.
+
+    Subject  --has many-->  Chapters  --has many-->  Topics
+    Topic    <--many-to-many-->  Question  (a question can have several topics)
+    Question --belongs to-->  ExamPaper (a year)
+    Attempt  --belongs to-->  Question and User
+    MockTest --contains-->  Questions in a fixed order
+
+  1. RELATIONSHIPS ARE ENFORCED. PostgreSQL refuses an attempt for a
+     question that does not exist, or two questions with the same year and
+     number. In MongoDB those rules must be hand-written.
+  2. ANALYTICS NEED JOINS AND GROUPING. "Accuracy per chapter" combines
+     Attempts + Questions + Topics + Chapters. One SQL query does it.
+  3. ALL-OR-NOTHING SAVES (TRANSACTIONS). A 125-question import fully
+     succeeds or changes nothing. Revealing an answer saves the attempt and
+     the progress snapshot together.
+  4. NO INSTALL NEEDED. embedded-postgres made a database possible with
+     zero downloads. MongoDB has no equally simple drop-in package for
+     Windows, which is why you were never asked to install anything.
+  5. THE BRIEF ASKED FOR IT: PostgreSQL + Prisma, and not browser
+     storage (localStorage) for progress.
+  6. EASY TO HOST: almost every hosting service offers PostgreSQL.
+
+  Alternatives considered:
+  - MongoDB : good for loose document data; weaker for this relational,
+              statistics-heavy data; needs a separate install.
+  - MySQL   : would work, but needs an install.
+  - SQLite  : no install either, but the brief asked for PostgreSQL and
+              hosting services use PostgreSQL.
+  - localStorage : progress lost if browser data is cleared; one device only.
+
+
+------------------------------------------------------------------------------
+7. THE TABLES, AND WHAT EACH ONE STORES
+------------------------------------------------------------------------------
+
+Defined in server/prisma/schema.prisma (full details in DATABASE_SCHEMA.md).
+
+  SYLLABUS
+  Subject           11 subjects (History, Geography, Polity, Economy,
+                    Biology, Physics, Chemistry, Environment, Sci & Tech,
+                    General Mental Ability, Current Affairs)
+  Chapter           86 chapters, each belongs to a subject
+  Topic             406 topics, each belongs to a chapter. Every chapter
+                    has a "General / Miscellaneous" topic so no question is
+                    forced into a wrong topic.
+
+  QUESTIONS
+  ExamPaper         one row per year: total questions (125), max marks
+                    (250), duration (120 min), negative marking (1/3),
+                    booklet series, links to its question paper and key
+  SourceDocument    every PDF used: original URL, archive URL, local path,
+                    SHA-256 checksum, official or not, series
+  Question          question text, options A-D, correct option, whether
+                    UPSC dropped it, explanation, answer source,
+                    verification status, notes about doubts, whether it has
+                    a figure. Unique on (paper, question number).
+  QuestionTopic     links a question to one or more topics; one is primary
+  AnswerVerification history of every answer/status change (audit trail)
+
+  YOUR PROGRESS
+  User              one local user (id 1); ready for logins later
+  Attempt           EVERY answer you ever gave. Never edited or deleted.
+  UserQuestionState your LATEST result per question + bookmark, revision,
+                    review flags and the option you picked but not revealed
+  MockTest          a mock paper (year or mixed), its timer and marking
+  MockTestQuestion  which questions are in a mock, in order
+  MockAttempt       one sitting of a mock: your responses, score, counts
+  ErrorReport       "Report an error" submissions
+
+  VERIFICATION STATUS (shown on every question)
+  OFFICIALLY_VERIFIED     answer from UPSC's official final key
+  INDEPENDENTLY_VERIFIED  answer backed by a cited source (not used yet)
+  NEEDS_REVIEW            provisional answer worked out without a key
+  DISPUTED                UPSC dropped the question; no answer; not scored
+
+  Why two tables for progress?
+  - Attempt keeps the full history (wrong, then right), used for
+    "accuracy over time" and attempts per day.
+  - UserQuestionState keeps only the latest result, so filters like
+    "show my incorrect questions" are fast.
+
+
+==============================================================================
+PART C - THE BACKEND
+==============================================================================
+
+------------------------------------------------------------------------------
+8. HOW THE BACKEND IS BUILT
+------------------------------------------------------------------------------
+
+Folder server/   Language TypeScript   Address http://localhost:4000
+
+STARTING UP
+  src/index.ts   starts the server on PORT (4000)
+  src/app.ts     sets it up:
+
+      const app = express();
+      app.use(cors());                // allow browser calls
+      app.use(express.json());        // read JSON bodies (up to 20 MB)
+      app.use('/api', api);           // routes/api.ts
+      app.use('/api/admin', admin);   // routes/admin.ts
+      // error handler: invalid input -> 400 with clear messages
+
+TALKING TO THE DATABASE (src/db.ts)
+      export const prisma = new PrismaClient({ adapter: new PrismaPg(...) });
+      export const USER_ID = 1;       // single local user for now
+
+  Prisma lets us write TypeScript instead of SQL:
+      // what we write
+      await prisma.question.findMany({ where: { year: 2019 }, take: 10 });
+      // what PostgreSQL receives
+      SELECT * FROM "Question" WHERE year = 2019 LIMIT 10;
+
+CHECKING INPUT (Zod)
+      const body = z.object({ selected: z.enum(['A','B','C','D']).nullish() })
+                    .parse(req.body);
+  Invalid input (selected: "E") -> reply 400 with a message.
+
+HELPER FILES (src/lib/)
+  importer.ts  validates a paper file and loads it in one transaction;
+               the same rules apply to JSON import, CSV import and admin
+               edits (e.g. "officially verified" needs an official key)
+  scoring.ts   mock-test scoring: +2 per correct, minus a third of that
+               per wrong, dropped/unanswerable questions excluded
+  csv.ts       reads and writes CSV files (for Excel)
+  slug.ts      turns names into URL-safe ids ("Cell Biology" -> cell-biology)
+
+RULES THE BACKEND ENFORCES
+  - The correct answer is NEVER sent with the question list, only after
+    "Show answer". It cannot be peeked at with browser developer tools.
+  - Mock answers are revealed only after submitting.
+  - A mock cannot be submitted twice (409 error).
+  - Dropped questions never count in scores.
+  - Every answer change is recorded in AnswerVerification.
+
+
+------------------------------------------------------------------------------
+9. THE API: EVERY ENDPOINT, WITH SMALL EXAMPLES
+------------------------------------------------------------------------------
+
+An API is a list of URLs the frontend can call; each returns JSON. With the
+backend running you can open GET ones in a browser, e.g.
+http://localhost:4000/api/years
+
+MAIN API - server/src/routes/api.ts
+  GET  /api/taxonomy                  subjects > chapters > topics + counts
+  GET  /api/years                     each year and its question count
+  GET  /api/questions                 list questions (filters below)
+  GET  /api/questions/:id             one question
+  POST /api/questions/:id/reveal      save your answer, get the correct one
+  PUT  /api/questions/:id/state       bookmark / revision / review / draft
+  GET  /api/questions/:id/attempts    your history for one question
+  POST /api/questions/:id/report      report an error
+  GET  /api/stats                     every dashboard number
+  GET  /api/history                   your recent attempts
+  GET  /api/coverage                  research progress per year
+  GET  /api/mocks                     mock tests and your attempts
+  POST /api/mocks                     create a mock (a year, or mixed)
+  GET  /api/mocks/:id                 one mock
+  POST /api/mocks/:id/attempts        start (or resume) a sitting
+  PUT  /api/mock-attempts/:id         autosave answers during a mock
+  POST /api/mock-attempts/:id/submit  submit and score
+  GET  /api/mock-attempts/:id         a sitting (answers only after submit)
+  GET  /api/backup                    download all progress as JSON
+  POST /api/backup/restore            restore progress from a backup
+
+ADMIN API - server/src/routes/admin.ts
+  POST   /api/admin/questions         add a question
+  GET    /api/admin/questions/:id     read one (with answer)
+  PUT    /api/admin/questions/:id     edit (answer changes are logged)
+  DELETE /api/admin/questions/:id     delete
+  GET    /api/admin/review-queue      questions needing review + reports
+  PUT    /api/admin/reports/:id       mark a report resolved
+  GET    /api/admin/duplicates        possible duplicate questions
+  POST   /api/admin/import/json       import a whole paper file
+  POST   /api/admin/import/csv        import from a spreadsheet
+  GET    /api/admin/export?format=json|csv   download the whole bank
+
+FILTERS FOR GET /api/questions
+  subjectId, chapterId, topicId, year, number, q (search text),
+  progress = all | attempted | unattempted | correct | incorrect |
+             bookmarked | revision | review,
+  verification, random=true, limit (max 500), offset
+
+(Ids such as 1519 below are illustrative; field names and shapes are
+exactly what the API returns.)
+
+EXAMPLE 1 - list the years
+  GET /api/years
+  -> [ { "id": 3, "year": 2019, "paper": "I", "questions": 125, "totalQuestions": 125 }, ... ]
+
+EXAMPLE 2 - unattempted 2023 Biology questions (no answer included)
+  GET /api/questions?subjectId=5&year=2023&progress=unattempted&limit=1
+  -> {
+       "total": 9,
+       "items": [{
+         "id": 1519, "year": 2023, "number": 19,
+         "text": "Which organelle other than nucleus in eukaryotic cells has its own DNA ...",
+         "options": { "A": "Golgi", "B": "Mitochondria", "C": "Lysosomes", "D": "Nucleosomes" },
+         "verificationStatus": "OFFICIALLY_VERIFIED",
+         "tags": [{ "subject": "Biology", "chapter": "...", "topic": "Cell Organelles", "primary": true }],
+         "source": { "paper": "UPSC CAPF (ACs) Examination 2023, Paper I ...", "series": "A" },
+         "state": null
+       }]
+     }
+
+EXAMPLE 3 - answer a question
+  POST /api/questions/1519/reveal   body { "selected": "B", "timeSpentSec": 42, "mode": "practice" }
+  -> { "isCorrect": true, "selected": "B", "correctOption": "B", "isDropped": false,
+       "explanation": "Mitochondria (and chloroplasts) carry their own circular DNA ...",
+       "answerSource": "UPSC final answer key, Series A",
+       "answerKey": { "title": "UPSC final answer key ...", "official": true } }
+
+  The backend code (shortened, server/src/routes/api.ts):
+    api.post('/questions/:id/reveal', async (req, res) => {
+      const body = z.object({ selected: letter.nullish(), ... }).parse(req.body);
+      const q = await prisma.question.findUnique({ where: { id } });
+      const isCorrect = body.selected === q.correctOption;
+      await prisma.$transaction([
+        prisma.attempt.create({ data: { questionId: id, selectedOption: body.selected, isCorrect } }),
+        prisma.userQuestionState.upsert({ ... attemptsCount: { increment: 1 } ... }),
+      ]);
+      res.json({ isCorrect, correctOption: q.correctOption, explanation: q.explanation, ... });
+    });
+
+EXAMPLE 4 - bookmark
+  PUT /api/questions/1519/state   body { "bookmarked": true }
+
+EXAMPLE 5 - start a 2020 mock
+  POST /api/mocks           body { "year": 2020 }  -> { "id": 7, ... }
+  POST /api/mocks/7/attempts                       -> { "id": 12, ... }
+  PUT  /api/mock-attempts/12  body { "responses": { "845": { "selected": "C" } } }
+  POST /api/mock-attempts/12/submit
+     -> { "score": 151.33, "correct": 84, "incorrect": 25, "unanswered": 16, ... }
+
+EXAMPLE 6 - invalid input
+  POST /api/questions/1519/reveal   body { "selected": "E" }
+  -> 400 { "errors": ["selected: Invalid option ..."] }
+
+FROM A TERMINAL
+  curl http://localhost:4000/api/years
+  curl "http://localhost:4000/api/questions?year=2020&limit=1"
+
+
+==============================================================================
+PART D - THE FRONTEND
+==============================================================================
+
+------------------------------------------------------------------------------
+10. HOW THE FRONTEND IS BUILT
+------------------------------------------------------------------------------
+
+Folder client/   Language TypeScript (React .tsx files)   http://localhost:5173
+
+REACT IN ONE PARAGRAPH
+  The page is made of components: functions that return HTML-like code
+  (JSX). When data changes, React redraws just that part.
+      function YearBadge({ year }: { year: number }) {
+        return <span className="rounded bg-olive-soft px-2">{year}</span>;
+      }
+      // used as <YearBadge year={2019} />
+
+START-UP CHAIN
+  index.html  -> sets light/dark theme before anything draws, loads main.tsx
+  main.tsx    -> loads fonts and index.css, renders <App />
+  App.tsx     -> list of pages (routes), all wrapped in <Layout />
+  Layout.tsx  -> sidebar menu + dark-mode button + the current page
+
+CALLING THE BACKEND - three layers
+  1. client/src/api.ts : one wrapper around the browser's fetch()
+       async function req(path, init) {
+         const res = await fetch(`/api${path}`, init);
+         const data = await res.json();
+         if (!res.ok) throw new Error(data.errors.join('\n'));
+         return data;
+       }
+       export const api = { get, post, put, del };
+     It also defines the TypeScript types (Question, Subject, QState...).
+
+  2. client/src/hooks.ts : useApi(path) loads data for a page and tracks
+     loading and errors:
+       const { data, error, loading, reload } = useApi('/stats');
+
+  3. Pages use it:
+       const { data: s, loading, error } = useApi('/stats');
+       if (loading) return <p>Loading dashboard...</p>;
+       if (error)   return <p>Could not load the dashboard: {error}</p>;
+       return <p>{s.totalQuestions} PYQs, accuracy {s.accuracy}%</p>;
+
+WHY "/api" REACHES PORT 4000
+  The page runs on 5173, the backend on 4000. Vite forwards every /api
+  request (client/vite.config.ts):
+       server: { proxy: { '/api': 'http://localhost:4000' } }
+
+STYLING AND DARK MODE
+  - Colours are CSS variables in client/src/index.css (--paper, --ink,
+    --olive, --correct green, --wrong red, --brass...), with one set for
+    light and one for [data-theme=dark].
+  - Tailwind classes use those colours (e.g. "text-correct").
+  - The Dark mode button (Layout.tsx) sets <html data-theme="dark"> and
+    remembers it in localStorage. Settings has the same choice. Only the
+    theme is kept in the browser; progress is in the database.
+  - Charts use the same variables, so they switch with the theme.
+  - Motion is reduced for people who set "reduce motion" in their system.
+
+
+------------------------------------------------------------------------------
+11. EVERY MENU ITEM: WHAT IT DOES, WHICH FILE, WHICH API
+------------------------------------------------------------------------------
+
+The sidebar is drawn by client/src/components/Layout.tsx. It loads the
+subject list with  GET /api/taxonomy  (for the "Question bank" group).
+On phones it becomes a "Menu" button at the top.
+
+Most question screens use client/src/components/QuestionCard.tsx, which
+draws one question and makes these calls:
+  - choose an option           -> PUT  /api/questions/:id/state {draftSelected}
+                                  (remembered even if you leave the page)
+  - Show answer                -> POST /api/questions/:id/reveal
+  - Bookmark / Revision / Mark for review
+                               -> PUT  /api/questions/:id/state
+  - Report an error            -> POST /api/questions/:id/report
+  - Try again                  -> clears the screen only; the next reveal
+                                  is saved as a new attempt
+  It colours your wrong choice red and the right one green, shows the
+  explanation, the answer source, the verification status, and a yellow
+  "provisional answer" banner for unverified or disputed questions.
+
+------------------------------------------------------------------
+MENU ITEM              PAGE FILE (client/src/)      API CALLS
+------------------------------------------------------------------
+
+OVERVIEW
+ Dashboard        /    pages/Dashboard.tsx          GET /api/stats
+                                                    GET /api/history?limit=8
+   Totals (bank, attempted, correct, incorrect, accuracy), charts
+   (subject-wise performance, accuracy over time, attempts per day,
+   questions per year), correct-vs-incorrect bar, weakest subjects and
+   chapters, most-missed topics, recent attempts, revision progress.
+   Backend: /stats in routes/api.ts reads Attempt, UserQuestionState,
+   Question, QuestionTopic, Topic, Chapter, Subject.
+
+ Search  /search       pages/Practice.tsx           GET /api/taxonomy
+                       (search mode)                GET /api/years
+                                                    GET /api/questions?q=...
+   Searches question text, options, and subject/chapter/topic names.
+   Nothing loads until you type or pick a filter.
+
+QUESTION BANK (one entry per subject; "+" opens its chapters)
+ History, Geography ... Current Affairs
+   /practice?subjectId=..   pages/Practice.tsx      GET /api/questions?subjectId=..
+   Chapter under "+"        /practice?chapterId=..  GET /api/questions?chapterId=..
+   The number beside a chapter is how many questions are tagged there.
+
+PRACTICE
+ Chapter practice   /bank  pages/Bank.tsx           GET /api/taxonomy
+   Every subject, chapter and topic with counts; click one to practise.
+
+ Year-wise practice /practice/years  pages/Years.tsx  GET /api/years
+   One button per year; opens /practice?year=YYYY.
+
+ Incorrect questions  /practice?progress=incorrect      GET /api/questions?progress=incorrect
+ Unattempted questions /practice?progress=unattempted   GET /api/questions?progress=unattempted
+ Revision mode       /practice?progress=revision        GET /api/questions?progress=revision
+ Random practice     /practice?random=true&limit=25     GET /api/questions?random=true
+   All four use pages/Practice.tsx with a ready-made filter.
+
+ The Practice page itself (pages/Practice.tsx):
+   - filter bar: search text, year, question number, subject, chapter,
+     topic, progress, verification status (all kept in the URL, so a
+     filtered view can be bookmarked)
+   - a numbered palette of the results, coloured by your latest result
+   - one QuestionCard at a time with Previous / Next
+
+ Mock tests   /mocks          pages/Mocks.tsx (MockList)
+                                                    GET  /api/mocks
+                                                    GET  /api/years
+                                                    POST /api/mocks
+                                                    POST /api/mocks/:id/attempts
+   Choose "Mixed mock" (125 random answerable questions) or a year's
+   full paper. Lists past sittings with scores and resumes unfinished ones.
+   Taking the test  /mocks/run/:id   (MockRun)
+                                                    GET  /api/mock-attempts/:id
+                                                    PUT  /api/mock-attempts/:id   (autosave)
+                                                    POST /api/mock-attempts/:id/submit
+     120-minute countdown, question palette (answered / marked for review
+     / not visited), mark-for-review, autosave every change, automatic
+     submit when time runs out. No answers are visible during the test.
+   Result  /mocks/result/:id   (MockResult)         GET /api/mock-attempts/:id
+     Score with negative marking, correct/incorrect/unanswered, and every
+     question with your answer, the correct answer and the explanation.
+     Submitting also records each answer as an Attempt, so mocks count
+     towards the dashboard.
+
+PERFORMANCE
+ Overall analytics   /             same as Dashboard
+ Subject and chapter performance  /performance   pages/Performance.tsx
+                                                    GET /api/stats
+   Tables of attempted, correct, incorrect and accuracy per subject,
+   chapter and topic, with "Practise" / "Revise mistakes" links.
+ Revision tracker    /performance#revision   same page, revision section
+
+MANAGE
+ Research coverage   /coverage   pages/Coverage.tsx   GET /api/coverage
+   One row per year 2016-2026: questions in the source paper, extracted,
+   verified, awaiting verification, disputed, classified, explained,
+   status and source links. Backend: /coverage in routes/api.ts.
+
+ Question admin      /admin      pages/Admin.tsx, five tabs:
+   Review queue  GET /api/admin/review-queue, PUT /api/admin/reports/:id
+                 questions marked NEEDS_REVIEW or DISPUTED, and error reports
+   Add question  POST /api/admin/questions, GET /api/taxonomy (topic picker)
+   Edit (from the queue)  GET/PUT/DELETE /api/admin/questions/:id
+   Import        POST /api/admin/import/json, POST /api/admin/import/csv
+                 validates everything and shows exact errors; nothing is
+                 saved unless the whole file is valid
+   Export        link to /api/admin/export?format=json or csv
+   Duplicates    GET /api/admin/duplicates
+
+ Settings and backup /settings   pages/Settings.tsx
+   Theme (light/dark), "Download backup" (link to GET /api/backup),
+   "Restore from a backup file" (POST /api/backup/restore). Backups match
+   questions by year + number, so they survive a rebuilt database.
+
+DARK MODE BUTTON (top of sidebar / top bar on phones)
+   components/Layout.tsx (ThemeToggle). No API call; browser only.
+
+
+------------------------------------------------------------------------------
+12. HOW DATA FLOWS: ONE CLICK FROM START TO FINISH
+------------------------------------------------------------------------------
+
+Scenario: Year-wise practice > 2023, choose B on question 19, Show answer.
+
+  1. Browser opens /practice?year=2023. React Router shows Practice.tsx.
+  2. Practice.tsx calls api.get('/questions?year=2023&limit=500')
+     -> fetch('/api/questions?...') -> Vite proxy -> localhost:4000.
+  3. routes/api.ts receives it, Zod checks the filters, buildWhere() turns
+     them into a Prisma query, Prisma sends SQL, PostgreSQL returns rows,
+     toDto() removes the answers, JSON goes back.
+  4. React draws the palette and a QuestionCard. No answer in the browser.
+  5. You click B. QuestionCard saves it as a draft:
+     PUT /api/questions/1519/state { draftSelected: "B" }.
+  6. You press Show answer:
+     POST /api/questions/1519/reveal { selected: "B", timeSpentSec: 42 }.
+  7. The backend compares B with the stored answer and, in ONE
+     transaction, inserts an Attempt row and updates UserQuestionState.
+     It replies with the correct option, explanation and source.
+  8. React colours the options, shows the explanation, and the palette
+     square turns green or red.
+  9. Next time the Dashboard opens, GET /api/stats counts these rows.
+
+  Click -> React -> fetch -> Vite proxy -> Express -> Zod -> Prisma
+        -> PostgreSQL -> Prisma -> Express -> JSON -> React -> screen
+
+
+==============================================================================
+PART E - THE QUESTIONS (RESEARCH)
+==============================================================================
+
+The questions were not typed from memory, generated, or copied from
+"memory-based" coaching lists. Every question was transcribed from an
+image of a printed UPSC question booklet. All research files are in the
+research/ folder, and every step can be re-run.
+
+Who did this work: the transcription, answers and explanations were
+produced by Claude (the AI assistant working in this project), referred to
+in the files as "the maintainer". This matters for how much to trust
+answers that do not come from an official UPSC key (see section 19).
+
+------------------------------------------------------------------------------
+13. HOW THE QUESTION PAPERS WERE DOWNLOADED
+------------------------------------------------------------------------------
+
+STEP 1 - TRY UPSC'S OWN WEBSITE
+  UPSC rebuilt its website in 2026. The new site
+  (upsc.gov.in/previous-exam-details, and its data endpoint
+  /api/exam-resources/remaining) lists the CAPF question paper only for
+  2026. That PDF was downloaded directly.
+
+STEP 2 - THE INTERNET ARCHIVE (Wayback Machine)
+  The old UPSC site stored PDFs at addresses like
+     https://upsc.gov.in/sites/default/files/QP-CAPF-20-Gen_Ability_Intelligence.pdf
+  Those addresses no longer work, but web.archive.org saved copies.
+  a) Finding file names: the Archive's capture index (CDX API) can list
+     every saved address that starts with a prefix, e.g.
+        http://web.archive.org/cdx/search/cdx?url=upsc.gov.in/sites/default/files/QP-CAPF&matchType=prefix
+     Searching prefixes such as QP-CAPF, AnsKey-CAPF, CAPF-20 revealed
+     the papers and answer keys for many years.
+  b) Finding the exam pages: archived copies of UPSC's "Central Armed
+     Police Forces (ACs) Examination, <year>" pages were read for their
+     PDF links. This is how the 2018 paper (CAPF-2018-GENERAL-ABILITY.pdf)
+     and the 2021 paper (GENERAL ABILITY AND INTELLIGENCE_0.pdf) were found.
+  c) Downloading the raw file: adding "id_" after the capture date gives
+     the original bytes without the Archive's toolbar, e.g.
+        https://web.archive.org/web/20220816024347id_/https://upsc.gov.in/sites/default/files/QP-CAPF-20-Gen_Ability_Intelligence.pdf
+
+STEP 3 - CHECK EVERY DOWNLOAD IS COMPLETE
+  Some archived copies are broken: cut off at exactly 1,048,576 bytes
+  (1 MB), or an HTML error page saved under a .pdf name. A file is
+  accepted only if it starts with "%PDF-", is not exactly 1 MB, and ends
+  with "%%EOF". Otherwise the next capture is tried.
+  This is automated in research/scripts/fetch_sources.sh, which reads
+  research/sources/urls.txt (local name + original URL), tries the live
+  site first, then every archived capture newest-first, waits between
+  requests to avoid being rate-limited, and finally writes SHA-256
+  checksums to research/sources/SHA256SUMS.
+  (research/scripts/cdx_retry.sh retries capture lookups that failed.)
+
+STEP 4 - WHEN NO OFFICIAL COPY EXISTS (2016, 2017, 2025)
+  No archived upsc.gov.in copy of the 2016, 2017 or 2025 papers could be
+  found. Web searches found scanned copies of the printed booklets:
+    2016  IASExamPortal scan of the Series A booklet (B-ABNG-P-HBJ)
+    2017  IASExamPortal scan of the Series A booklet (U-GIA-JBOS)
+    2025  Testbook PDF of phone photos of a candidate's Series C booklet
+          (FKKB-O-GAIT), which also contained Testbook's unofficial key
+  These are kept separately in research/sources/thirdparty/ and marked
+  isOfficial: false. They show the booklet's own printed pages (series
+  code, page numbers, layout), not retyped text.
+
+STEP 5 - ANSWER KEYS
+  Official UPSC final answer keys were downloaded the same way:
+    2016, 2017, 2019, 2020, 2022, 2023  found
+    2018, 2021, 2024                    not found
+    2025  the file name is known (AnsKey-CAPFACs-Exam-2025-GAI-110826.pdf)
+          but every copy returns a web page, not the PDF
+    2026  UPSC publishes keys only after the final result
+
+STEP 6 - RECORD PROVENANCE
+  For each year, research/meta/<year>.json records the paper's title,
+  original URL, archive URL, local path, series and whether it is official.
+  These details are imported into the SourceDocument table and shown under
+  every question in the app ("Source").
+
+
+------------------------------------------------------------------------------
+14. HOW THE QUESTIONS WERE EXTRACTED
+------------------------------------------------------------------------------
+
+THE PROBLEM
+  UPSC papers are scanned images inside a PDF: there is no text to copy.
+  Every page is bilingual (Hindi and English pages alternate). OCR
+  (automatic text recognition) on these scans makes many errors with
+  symbols, subscripts, fractions and two-column layouts.
+
+STEP 1 - TURN PAGES INTO IMAGES
+  research/scripts/render_pages.py uses PyMuPDF:
+      python -I research/scripts/render_pages.py research/sources/upsc/2023_paper1.pdf research/pages/qp2023 130
+  This saves research/pages/qp2023_p01.png, _p02.png ... at 130 dpi.
+  (research/pages/ is not on GitHub; it can be regenerated anytime.)
+
+STEP 2 - FIND THE ENGLISH PAGES AND THE SERIES
+  Page 1 (the cover) shows the booklet series (A/B/C/D) and code, e.g.
+  "Series A, FWLB-F-GAI". The English pages were the odd pages in most
+  booklets and the even pages in the 2016 scan. Ad pages inserted by
+  coaching sites were skipped.
+
+STEP 3 - READ AND TYPE EACH QUESTION
+  Each English page image was read and every question typed exactly as
+  printed: same wording, spelling, punctuation, numbering, option order,
+  "Select the correct answer using the code given below", typos included.
+  Conventions:
+  - Symbols kept as printed (≡, ₹, √, π, subscripts like H₂O, x²).
+  - Statement lists, "Match List I with List II" tables and codes are
+    written line by line inside the question text.
+  - Figures (maps, dice, number wheels, diagrams) are described in
+    [square brackets], the question is marked hasFigure: true, and a note
+    asks to check the original page.
+  - Pen marks on the 2025 photos were ignored.
+
+STEP 4 - TAG TOPICS
+  Each question gets one or more topics from server/prisma/taxonomy.json
+  written as subject/chapter/topic, e.g.
+      "biology/cell/cell-organelles"
+  The first tag is the primary one.
+
+STEP 5 - SAVE, ONE LINE PER QUESTION
+  research/transcription/<year>.jsonl, for example:
+    {"n": 19,
+     "text": "Which organelle other than nucleus in eukaryotic cells has its own DNA, ribosomes and proteins ?",
+     "options": {"A": "Golgi", "B": "Mitochondria", "C": "Lysosomes", "D": "Nucleosomes"},
+     "proposed": "B",
+     "topics": ["biology/cell/cell-organelles"],
+     "explanation": "Mitochondria (and chloroplasts) carry their own circular DNA ...",
+     "notes": "optional: doubts, ambiguity, source caveats",
+     "hasFigure": false}
+  Every line is checked to be valid JSON, and every year is checked to
+  have exactly questions 1 to 125.
+
+
+------------------------------------------------------------------------------
+15. HOW THE ANSWERS WERE FOUND
+------------------------------------------------------------------------------
+
+Two kinds of answer exist, and the app always tells you which one you see.
+
+A) OFFICIAL ANSWERS (2016, 2017, 2019, 2020, 2022, 2023)
+  1. The answer-key PDF was rendered to an image and the letters for the
+     matching booklet series were typed into research/keys/<year>.json:
+        {"series": "A", "answers": "DBBACCADBC...X...", "source": "..."}
+     125 letters, one per question; "X" means UPSC dropped the question.
+  2. UPSC keys differ per booklet series (A, B, C, D), so the build
+     refuses to apply a key whose series differs from the transcribed
+     booklet.
+  3. The build uses the key's letter as the answer and marks the question
+     OFFICIALLY_VERIFIED, answer source "UPSC final answer key, Series A".
+  4. Dropped questions become DISPUTED, with no answer, excluded from
+     mock scoring. Dropped: 2016 Q92, Q108; 2017 Q25; 2019 Q14;
+     2022 Q40; 2023 Q70, Q102, Q111.
+
+B) PROVISIONAL ANSWERS (2018, 2021, 2024, 2025, 2026)
+  No official key was available, so each answer was worked out ("proposed"
+  in the transcription) using:
+   - subject knowledge (NCERT-level facts, Constitution articles, Acts)
+   - calculation for maths and reasoning questions; trickier ones were
+     checked with small Python calculations (e.g. counting arrangements,
+     clock angles, number puzzles)
+   - web searches for recent current affairs (for example the IRENA 2026
+     renewable statistics, the SHANTI Act 2025, Budget 2026-27 figures)
+   - for 2025, comparison with Testbook's unofficial key; every
+     disagreement (22 questions) is written in that question's note
+  These are stored as NEEDS_REVIEW, with answer source "Provisional answer
+  worked out by the maintainer; no official UPSC key located yet", and the
+  app shows a "provisional answer" banner.
+
+  Where an answer is uncertain, the note says so, starting with:
+    "AMBIGUITY"        two options can be argued (both are explained)
+    "LOW CONFIDENCE"   the best available answer, weakly supported
+    "NO SOURCE FOUND"  no source could confirm the answer
+  Examples: 2024 Q54 and 2026 Q41 have no fully correct option as printed;
+  2025 Q18, Q21, Q28 and Q107 could not be confirmed from any source.
+
+THE CROSS-CHECK (official years)
+  For official years the answers were ALSO worked out independently first
+  and then compared with the key by the build script. A disagreement keeps
+  the official answer, clears the explanation that argued for the other
+  option, and adds a note. For 2016, 2017, 2019, 2022 and 2023 the final
+  build shows no disagreement. For 2020, questions 56, 57, 72 and 95
+  disagreed; their explanations now present the official answer's
+  reasoning and the notes record the disagreement. In 2020 Q50, Q57 and
+  Q72 the official key also conflicts with standard sources (NCERT,
+  Heywood); this is stated in the explanation.
+
+
+------------------------------------------------------------------------------
+16. HOW THE EXPLANATIONS WERE WRITTEN
+------------------------------------------------------------------------------
+
+  - Every explanation was written for this project (not copied from
+    coaching sites), usually in one to three sentences.
+  - It says WHY the answer is right and, for "which is NOT correct" or
+    statement questions, why the other statements are wrong.
+  - Facts are drawn from standard references: NCERT textbooks (often
+    named, e.g. "NCERT 'Colonial Cities'"), the Constitution (article
+    numbers), Acts and rules, government press releases and well-known
+    data (Census 2011, Economic Survey).
+  - Maths questions show the working (e.g. "36 + 54 + 7 + ? = 100, so 3").
+  - When an explanation relies on something not fully verified, the note
+    says what to confirm.
+  - Result: every answered question in the bank has an explanation; 2023
+    Q105 only restates the official key, because no source for those
+    textile-tax terms could be found (its note says so).
+
+
+------------------------------------------------------------------------------
+17. CHECKS THAT CAUGHT MISTAKES
+------------------------------------------------------------------------------
+
+  - Series check: a key cannot be applied to the wrong booklet series.
+  - Disagreement check: the build lists every question where the worked
+    answer differs from the official key. This caught misread key letters
+    in the 2016 and 2017 scans (fixed by re-reading the key image), and
+    two 2017 answers (Q31, Q44) that were corrected to the official key.
+  - Note check: every note that quotes a key letter was compared with the
+    key file; three wrong quotations were fixed.
+  - Completeness check: every year must have exactly questions 1-125.
+  - Import validation (server/src/lib/importer.ts): rejects duplicate
+    numbers, unknown topics, "officially verified" without an official
+    key, dropped questions that still have an answer, etc. One error
+    rejects the whole file.
+  - Encoding test: Unicode text survives the round trip.
+
+
+------------------------------------------------------------------------------
+18. WHERE THE QUESTIONS ARE STORED (EVERY LOCATION)
+------------------------------------------------------------------------------
+
+  research/sources/upsc/          official PDFs (papers and keys)
+  research/sources/thirdparty/    scans for 2016, 2017, 2025
+  research/sources/urls.txt       original address of every file
+  research/sources/SHA256SUMS     checksum of every PDF
+  research/pages/                 page images (rebuildable, not on GitHub)
+  research/transcription/<year>.jsonl   the typed questions (the master copy)
+  research/keys/<year>.json       official answer letters
+  research/keys/2025_testbook_unofficial.json  cross-check only
+  research/meta/<year>.json       paper details and sources
+  research/extracted/<year>.json  final files built by build_paper.py
+  PostgreSQL (data/pg/)           tables Question, QuestionTopic, ExamPaper,
+                                  SourceDocument after import
+  GitHub (vinayvas28/PYQ)         everything above except data/ and pages/
+
+  THE BUILD AND IMPORT CHAIN
+    transcription/2023.jsonl + keys/2023.json + meta/2023.json
+        |  python -I research/scripts/build_paper.py 2023
+        v
+    extracted/2023.json   (125 questions with answers, statuses, sources)
+        |  npm --prefix server run import -- ../research/extracted/2023.json
+        |  (or: Question admin > Import, or "npm run setup" for all years)
+        v
+    PostgreSQL tables  ->  API  ->  the app
+
+  The transcription file is the source of truth. To fix a typo or an
+  explanation: edit transcription/<year>.jsonl, rebuild, re-import.
+  Re-importing updates questions in place (matched by year + number), so
+  your attempts and bookmarks are kept.
+
+
+------------------------------------------------------------------------------
+19. STATUS OF EVERY YEAR, AND WHAT TO TRUST
+------------------------------------------------------------------------------
+
+  Year  Paper source                    Series  Answers
+  2016  scan (IASExamPortal)            A       official key (2 dropped)
+  2017  scan (IASExamPortal)            A       official key (1 dropped)
+  2018  official UPSC PDF (archived)    A       provisional
+  2019  official UPSC PDF               A       official key (1 dropped)
+  2020  official UPSC PDF               A       official key
+  2021  official UPSC PDF (archived)    A       provisional
+  2022  official UPSC PDF               A       official key (1 dropped)
+  2023  official UPSC PDF               A       official key (3 dropped)
+  2024  official UPSC PDF               A       provisional
+  2025  phone photos (Testbook)         C       provisional (Testbook cross-check)
+  2026  official UPSC PDF (new site)    A       provisional (key not yet out)
+
+  How much to trust:
+  - Highest: official-key answers. For 2016 and 2017 the scans matched the
+    official key on every question, which shows the scans are faithful.
+  - Medium: provisional answers on stable facts and maths.
+  - Lowest: provisional current-affairs answers, anything with a
+    LOW CONFIDENCE / NO SOURCE FOUND note, and 2025 overall (photos, no
+    official key).
+  Full details: RESEARCH_SOURCES.md.
+
+  CDS GENERAL KNOWLEDGE (added December 2026, 720 questions)
+  Only the GK paper of CDS is included (not English or Maths), for six
+  sittings. It sits in the same bank as CAPF, mixed together: every paper and
+  question carries an "exam" value (CAPF, CDS-I or CDS-II), questions are
+  labelled e.g. "CDS 2024-I", Practice has an Exam filter, the Year-wise page
+  lists one row per sitting, and Mock tests offer each CDS paper in full or a
+  mixed 120-question CDS mock (CDS marking: 100 marks / 120 questions, 1/3
+  negative). Old progress backups still restore (no exam = CAPF).
+
+  Sitting      Paper source                         Series  Answers
+  CDS-I 2024   official UPSC PDF (archived)          A       official key (Q55 dropped)
+  CDS-II 2024  official UPSC PDF (archived)          A       provisional
+  CDS-I 2025   official UPSC PDF (archived)          A       provisional
+  CDS-II 2025  re-typeset copy (The Cavalier)        A       official key (none dropped)
+  CDS-I 2026   official UPSC PDF (new site)          A       provisional
+  CDS-II 2026  official UPSC PDF (new site)          A       provisional (key not yet out)
+
+  Files follow the CAPF pattern with a "cds" prefix: research/meta/cds2024-I.json,
+  research/transcription/cds2024-I.jsonl, research/keys/cds2024-I.json,
+  research/extracted/cds2024-I.json; sources in research/sources/upsc/cds/.
+  Two helper scripts were added: research/scripts/addq.py (appends transcribed
+  questions and refuses duplicates) and research/scripts/parse_text_paper.py
+  (turns a text-layer PDF such as the CDS-II 2025 copy into question rows).
+  The database change is migration server/prisma/migrations/20261204100000_exam.
+
+  UPSC CSE PRELIMS, GS PAPER I (added December 2026, 200 questions)
+  Only General Studies Paper I is included (CSAT is out of scope: the topic
+  list has no reading-comprehension topic). Stored with exam = "CSE" and
+  paper = "GS-I"; labelled e.g. "CSE 2025"; mixed with the other exams, with
+  "CSE Prelims (GS I)" in the Exam filter and a mixed 100-question CSE mock
+  (CSE marking: 2 marks a question, 1/3 negative, 2 hours). No database
+  change was needed, only the new exam value.
+
+  Year  Paper source                 Series  Answers
+  2025  official UPSC PDF (new site)  A      official key (none dropped)
+  2026  official UPSC PDF (new site)  A      provisional (key comes after the
+                                             final CSE 2026 result)
+
+  Files use a "cse" prefix: research/meta/cse2025.json, research/transcription/
+  cse2025.jsonl, research/keys/cse2025.json, research/extracted/cse2025.json;
+  sources in research/sources/upsc/cse/. The 2025 key had already been
+  downloaded before transcription; the maintainer's answers differed from it
+  on Q3 and Q64, which keep the official answer and carry a note. 2026
+  questions with no answer: Q16, Q64 (no option fits), Q77, Q78 (no source).
+
+
+==============================================================================
+PART F - REFERENCE
+==============================================================================
+
+------------------------------------------------------------------------------
+20. FILE-BY-FILE MAP (WHICH CODE IS USED WHERE)
+------------------------------------------------------------------------------
+
+ROOT
+  package.json            shortcut commands (section 4)
+  .gitignore              keeps node_modules, data/, .env, pages/ off GitHub
+  README.md, SETUP.md, DATABASE_SCHEMA.md, DATA_IMPORT_GUIDE.md,
+  RESEARCH_SOURCES.md, DEVELOPMENT_PROGRESS.md, PROJECT_INFORMATION.txt
+
+FRONTEND - client/
+  index.html              page shell; applies saved theme before drawing
+  vite.config.ts          React + Tailwind plugins; /api proxy to port 4000
+  src/main.tsx            entry: fonts, CSS, <App />
+  src/App.tsx             routes (URL -> page), all inside Layout
+  src/api.ts              fetch wrapper + data types + status labels
+  src/hooks.ts            useApi(): load data with loading/error/reload
+  src/index.css           colour tokens (light + dark), shared classes
+                          (.btn, .panel, .field, .h1, .bubble ...)
+  src/components/Layout.tsx       sidebar, subject list, theme toggle,
+                                  mobile menu                 [/taxonomy]
+  src/components/QuestionCard.tsx one question: options, reveal, colours,
+                                  explanation, bookmarks, report form
+                                  [/questions/:id/state, /reveal, /report]
+  src/pages/Dashboard.tsx         dashboard          [/stats, /history]
+  src/pages/Practice.tsx          practice + search  [/taxonomy, /years, /questions]
+  src/pages/Bank.tsx              chapter practice   [/taxonomy]
+  src/pages/Years.tsx             year-wise practice [/years]
+  src/pages/Mocks.tsx             MockList, MockRun, MockResult
+                                  [/mocks, /years, /mock-attempts/...]
+  src/pages/Performance.tsx       subject/chapter/topic tables [/stats]
+  src/pages/Coverage.tsx          research coverage  [/coverage]
+  src/pages/Admin.tsx             admin tabs         [/admin/..., /taxonomy]
+  src/pages/Settings.tsx          theme, backup, restore [/backup, /backup/restore]
+
+BACKEND - server/
+  .env / .env.example     DATABASE_URL and PORT
+  package.json            scripts: db, dev, start, migrate, seed, import,
+                          test, typecheck
+  prisma.config.ts        tells Prisma where schema, migrations, seed are
+  scripts/db.mjs          starts embedded PostgreSQL
+  scripts/reset-progress.ts  deletes all attempts/progress (needs --yes)
+  prisma/schema.prisma    table design
+  prisma/migrations/      SQL that creates the tables
+  prisma/taxonomy.json    11 subjects / 86 chapters / 406 topics
+  prisma/seed.ts          loads taxonomy + every research/extracted/*.json
+  src/index.ts            starts the server
+  src/app.ts              Express setup, routes, error handler
+  src/db.ts               Prisma client, USER_ID
+  src/routes/api.ts       all /api endpoints (section 9)
+  src/routes/admin.ts     all /api/admin endpoints
+  src/lib/importer.ts     validate + import paper files
+  src/lib/scoring.ts      mock scoring and accuracy
+  src/lib/csv.ts          CSV read/write
+  src/lib/slug.ts         names -> URL-safe ids
+  src/cli/import.ts       "npm run import -- files..."
+  src/generated/prisma/   code Prisma generates (not on GitHub)
+  tests/                  automated tests (section 22)
+
+RESEARCH - research/
+  scripts/fetch_sources.sh   download PDFs (live site, then Archive)
+  scripts/cdx_retry.sh       retry Archive index lookups
+  scripts/render_pages.py    PDF pages -> PNG images
+  scripts/build_paper.py     transcription + key + meta -> extracted JSON
+  (folders listed in section 18)
+
+
+------------------------------------------------------------------------------
+21. COMMON TASKS
+------------------------------------------------------------------------------
+
+APPLY A NEWLY PUBLISHED ANSWER KEY (e.g. 2026)
+  1. Save the PDF in research/sources/upsc/2026_answerkey.pdf.
+  2. Render it: python -I research/scripts/render_pages.py research/sources/upsc/2026_answerkey.pdf research/pages/ak2026 150
+  3. Type the Series A letters into research/keys/2026.json:
+        {"series": "A", "answers": "<125 letters, X for dropped>"}
+  4. Add an "answerKey" block to research/meta/2026.json.
+  5. python -I research/scripts/build_paper.py 2026
+     -> lists every disagreement with the provisional answers.
+  6. npm --prefix server run import -- ../research/extracted/2026.json
+  All 2026 answers become officially verified; your progress is kept.
+
+FIX A QUESTION
+  Either Question admin > Review queue > Edit in the app (quick, recorded
+  in the audit trail), or edit research/transcription/<year>.jsonl, rebuild
+  and re-import (keeps the research files in sync; preferred).
+
+ADD QUESTIONS FROM A SPREADSHEET
+  Question admin > Import > CSV. Columns: number, question, option_a,
+  option_b, option_c, option_d, answer, dropped, status, answer_source,
+  explanation, topics (separated by ;), notes, has_figure.
+  See DATA_IMPORT_GUIDE.md.
+
+BACK UP / RESTORE PROGRESS
+  Settings > Download backup (a JSON file of every attempt and flag).
+  Settings > Restore from a backup file. Restoring replaces current progress.
+
+RESET ALL PROGRESS (careful)
+  cd server, then:  npx tsx scripts/reset-progress.ts --yes
+  (download a backup first; questions are not touched)
+
+START COMPLETELY FRESH
+  Stop the database, delete data/pg/, run npm run db, then npm run setup.
+
+
+------------------------------------------------------------------------------
+22. TESTS
+------------------------------------------------------------------------------
+
+  npm test   (the database must be running)
+  Tests use a separate throwaway database (capf_test), created fresh each
+  run, so your real progress is never touched. 23 tests check:
+  - answers stay hidden until reveal; reveal records an attempt
+  - correct / incorrect evaluation; history keeps "wrong then right"
+  - bookmarks, revision flags, accuracy
+  - mock scoring with negative marking; dropped questions excluded
+  - data survives a fresh database connection
+  - JSON and CSV import validation; admin audit trail; export
+  - coverage numbers; backup and restore round trip
+  - Unicode (₹, ≡, Hindi) storage
+  In addition, the screens were checked with headless-browser screenshots
+  (desktop and phone widths, light and dark).
+
+
+------------------------------------------------------------------------------
+23. GITHUB, HOSTING AND PRIVACY
+------------------------------------------------------------------------------
+
+GITHUB: https://github.com/vinayvas28/PYQ (branch main)
+  Uploaded: all code, documents and research files including the PDFs.
+  Not uploaded: node_modules, data/ (your database and progress),
+  server/.env, generated Prisma code, rendered page images.
+  The 2024 paper PDF (66 MB) triggers GitHub's "large file" warning but is
+  under the 100 MB limit. If the repository is public, the coaching-site
+  scans in research/sources/thirdparty/ are publicly downloadable too.
+
+WHY GITHUB PAGES DOES NOT WORK
+  GitHub Pages only serves static files. It cannot run the backend or the
+  database, so https://vinayvas28.github.io/PYQ/ only shows the README.
+  To put the app online:
+   - backend + frontend on a Node host (Render, Railway, Fly.io)
+   - database on hosted PostgreSQL (Neon, Supabase), set as DATABASE_URL
+   - add a login or password first: there is no login now, so anyone with
+     the link could see the admin page and change questions.
+
+PRIVACY
+  Everything runs on your computer. No progress or personal data is sent
+  anywhere. The only browser storage used is the light/dark preference.
+
+
+------------------------------------------------------------------------------
+24. KNOWN LIMITATIONS
+------------------------------------------------------------------------------
+
+  - Single user, no login.
+  - Official answer keys missing for 2018, 2021, 2024, 2025 (and 2026 not
+    yet published), so those answers are provisional.
+  - 2016, 2017 and 2025 question text comes from non-official copies.
+  - Hindi text is not transcribed (the database supports it; English only).
+  - Figure-based questions are described in words, not shown as images.
+  - Current-affairs answers reflect the facts at the time of each exam.
+  - On wide screens the dashboard can show a small sideways scrollbar.
+
+
+------------------------------------------------------------------------------
+25. COMMON PROBLEMS AND FIXES
+------------------------------------------------------------------------------
+
+  "Could not load the dashboard ... Check that the API server is running"
+      -> start npm run db, then npm run dev:api.
+  localhost:5173 does not open
+      -> start npm run dev:web.
+  "Found another Vite dev process" when starting the web app
+      -> one is already running; just open localhost:5173.
+  Database "pre-existing shared memory block" / will not start
+      -> close the old postgres in Task Manager, delete
+         data/pg/postmaster.pid, run npm run db again.
+  Programs stop by themselves
+      -> your computer ran low on memory (Claude Code stops background
+         programs then). Start them again.
+  Import says "OFFICIALLY_VERIFIED needs an official answer key source"
+      -> the paper's meta file has no official answerKey; use NEEDS_REVIEW.
+
+
+------------------------------------------------------------------------------
+26. GLOSSARY
+------------------------------------------------------------------------------
+
+  API          a set of URLs a program can call to get or change data
+  Endpoint     one of those URLs, e.g. GET /api/years
+  JSON         text format for data: { "year": 2019, "questions": 125 }
+  JSONL        "JSON lines": one JSON object per line
+  GET/POST/PUT/DELETE   read / create or act / update / remove
+  Frontend     the part in the browser
+  Backend      the server program with the rules and data access
+  Database     permanent storage
+  PostgreSQL   a free, widely used relational (table-based) database
+  ORM (Prisma) a tool for using the database from code without SQL
+  Migration    SQL that creates or changes tables
+  Seed         loading starting data into the database
+  Transaction  several database changes that succeed or fail together
+  Component    a reusable piece of the React interface
+  Hook         a React function (like useApi) that adds behaviour
+  Proxy        forwarding requests from one address to another
+  Port         a numbered "door" a program listens on
+               (5173 frontend, 4000 backend, 5433 database)
+  localhost    your own computer
+  PYQ          previous-year question
+  Booklet series  UPSC prints each paper in series A-D with shuffled
+               question order; answer keys are per series
+  Dropped      a question UPSC cancelled in its final key
+  Provisional  an answer not confirmed by an official UPSC key
+  Wayback / Internet Archive  web.archive.org, which stores old web pages
+  CDX          the Internet Archive's index of saved addresses
+  SHA-256      a fingerprint of a file; any change alters it
+  OCR          automatic text recognition from images (not used here)
+  Render       turning a PDF page into an image
+
+==============================================================================
+                                 END OF FILE
+==============================================================================

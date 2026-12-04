@@ -35,6 +35,37 @@ All 11 years are in the bank: **1,375 questions**.
 | 2025 | ⚠ Phone photos of a candidate's Series C booklet via Testbook | ⚠ Official key not retrievable; Testbook's unofficial key used only for cross-checking | 125/125, provisional answers |
 | 2026 | ✅ Official (Series A) | Not yet published | 125/125, provisional answers |
 
+### CDS General Knowledge (2024-I to 2026-II)
+
+The CDS GK paper (120 questions, 100 marks, one-third negative marking) is in the bank for six sittings: **720 questions**. It is stored with `exam` = `CDS-I` / `CDS-II` and `paper` = `GK`. All are Series A booklets.
+
+| Sitting | Question paper | Answer key | In the bank |
+|---|---|---|---|
+| CDS-I 2024 | ✅ Official (SRSU-S-GKL, Wayback copy of `QP_CDSI2024_GENERAL-KNOWLEDGE_22042024.pdf`) | ✅ Official (Q55 dropped) | 120/120, officially verified |
+| CDS-II 2024 | ✅ Official (RAKU-S-GKL, Wayback copy) | **Not found** | 120/120, provisional |
+| CDS-I 2025 | ✅ Official (CEBN-S-GKL, Wayback copy) | **Not found** | 120/120, provisional |
+| CDS-II 2025 | ⚠ Re-typeset Series A copy (ANFB-S-GKL) by a coaching institute (The Cavalier); no official copy online or archived | ✅ Official (`upsc.gov.in/uploads/2026/08/AnsKey-CDS-II-Examination-2025-GK-130826.pdf`, none dropped) | 120/120, officially verified |
+| CDS-I 2026 | ✅ Official (KPRS-S-KLG, `upsc.gov.in/uploads/2026/07/...`) | **Not found** | 120/120, provisional |
+| CDS-II 2026 | ✅ Official (BFVS-S-LKG, `upsc.gov.in/uploads/2026/09/...`) | Not yet published | 120/120, provisional |
+
+- The new UPSC site stores files under `www.upsc.gov.in/uploads/YYYY/MM/<original file name>`; the 2025-II key and the 2026 papers were found there.
+- CDS-I 2024: the maintainer's answers agreed with the official key on every question.
+- CDS-II 2025: the question text comes from a re-typeset (not photographic) copy, so wording may differ slightly from the printed booklet. Its question order and options were confirmed by the official Series A key, which agreed with the maintainer's independent answers on all 120 questions. Marked `isOfficial: false`.
+- Questions left without an answer (note says why): 2024-II Q57; 2025-I Q14, Q61; 2026-I Q82; 2026-II Q3, Q47, Q55, Q84, Q98, Q99, Q101, Q103.
+- CDS topics use the same taxonomy as CAPF (history, geography, polity, economy, science, environment, current affairs).
+
+### UPSC CSE Prelims, General Studies Paper I (2025, 2026)
+
+GS Paper I (100 questions, 200 marks, two hours, one-third negative marking) is in the bank for two years: **200 questions**. It is stored with `exam` = `CSE` and `paper` = `GS-I`. CSAT (Paper II) is not included. Both are Series A booklets, listed on the new UPSC site's previous-papers page.
+
+| Year | Question paper | Answer key | In the bank |
+|---|---|---|---|
+| 2025 | ✅ Official (LVPK-O-PSO, `upsc.gov.in/uploads/2026/07/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf`) | ✅ Official (`upsc.gov.in/uploads/2026/05/AnsKeyCivilServicesP-Exam-2025-GeneralStudies-I-130526.pdf`, none dropped) | 100/100, officially verified |
+| 2026 | ✅ Official (TDMN-A-ASO, `upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf`) | Not yet published (UPSC releases it after the final CSE result) | 100/100, provisional |
+
+- 2025: the key had already been downloaded before the questions were transcribed, so the comparison is weaker than for other years. The maintainer's answers differed from the key on Q3 and Q64; both keep the official answer and carry a note.
+- 2026: 96 provisional answers. Q16 and Q64 have no answer because no option fits the maintainer's reading. Q77 (NIRANTAR) and Q78 (outcomes of the German Chancellor's visit) have no answer because no source was found. Doubtful answers are marked "LOW CONFIDENCE".
+
 **Non-official copies (2016, 2017, 2025).** UPSC no longer hosts these papers and no archived copy was found. The question text was transcribed from scans/photos of the printed booklets, which carry the booklet's own series code and page layout. They are marked `isOfficial: false` in the paper metadata. For 2016 and 2017 every transcribed question was checked against the official UPSC key with no disagreements, which confirms the scans match the official Series A booklets.
 
 **Provisional answers.** For 2018, 2021, 2024, 2025 and 2026 the answers are the maintainer's own and are labelled provisional in the app. Wherever an answer is uncertain, ambiguous, or has no source, the question's note says so (look for "AMBIGUITY", "LOW CONFIDENCE" or "NO SOURCE FOUND"). For 2025, every answer that differs from Testbook's unofficial key (22 questions) says so in its note.

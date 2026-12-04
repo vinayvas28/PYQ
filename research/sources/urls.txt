@@ -18,3 +18,14 @@
 # thirdparty/2016_iasexamportal.pdf https://iasexamportal.com/sites/default/files/Download-UPSC-CAPF-AC-Exam-Paper-2016-General-Ability-and-Intelligence_www.iasexaportal.com_.pdf
 # thirdparty/2017_iasexamportal.pdf https://iasexamportal.com/sites/default/files/Download-UPSC-CAPF-AC-Exam-Paper-2017-general-ability-and-intelligence_www.iasexaportal.com_.pdf
 # thirdparty/2025_testbook_setC.pdf https://cdn.testbook.com/1754209553241-UPSC%20CAPF%20AC%20Set-%20C%20Answer%20Key%20%26%20Question%20Paper.pdf/1754209555.pdf
+upsc/cds/2024-I_gk.pdf https://web.archive.org/web/20240426102410id_/https://upsc.gov.in/sites/default/files/QP_CDSI2024_GENERAL-KNOWLEDGE_22042024.pdf
+upsc/cds/2024-I_gk_answerkey.pdf https://web.archive.org/web/20250113223403id_/https://upsc.gov.in/sites/default/files/AnsKey-CDS-I-2024-GeneralKnowledge-130125.pdf
+upsc/cds/2024-II_gk.pdf https://web.archive.org/web/20241105120830id_/https://upsc.gov.in/sites/default/files/QP-CDSE-II-24-GENERAL-KNOWLEDGE-020924.pdf?utm_source=careers360
+upsc/cds/2025-I_gk.pdf https://web.archive.org/web/20250417162700id_/https://upsc.gov.in/sites/default/files/QP-CDSE-I-25-GENERAL-KNOWLEDGE-150425.pdf
+upsc/cds/2025-II_gk_answerkey.pdf https://www.upsc.gov.in/uploads/2026/08/AnsKey-CDS-II-Examination-2025-GK-130826.pdf
+upsc/cds/2026-I_gk.pdf https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf
+upsc/cds/2026-II_gk.pdf https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf
+# thirdparty/cds2025-II_gk_cavalier.pdf https://www.cavalier.in/pyq-pdf/cds-ii-2025-general-knowledge-question-paper.pdf
+upsc/cse/2025_gs1.pdf https://www.upsc.gov.in/uploads/2026/07/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf
+upsc/cse/2025_gs1_answerkey.pdf https://www.upsc.gov.in/uploads/2026/05/AnsKeyCivilServicesP-Exam-2025-GeneralStudies-I-130526.pdf
+upsc/cse/2026_gs1.pdf https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf

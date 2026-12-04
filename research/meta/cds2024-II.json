@@ -1,0 +1,21 @@
+{
+ "exam": "CDS-II",
+ "year": 2024,
+ "paper": "GK",
+ "title": "General Knowledge",
+ "totalQuestions": 120,
+ "maxMarks": 100,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "CDS Examination (II) 2024, General Knowledge, booklet Series A (RAKU-S-GKL). 120 questions, 100 marks; one-third of a question's marks deducted per wrong answer (instruction 10 on the cover). No official UPSC final answer key located yet, so answers are provisional.",
+ "questionPaper": {
+  "title": "UPSC CDS Examination (II) 2024: General Knowledge (Series A)",
+  "url": "https://upsc.gov.in/sites/default/files/QP-CDSE-II-24-GENERAL-KNOWLEDGE-020924.pdf",
+  "archiveUrl": "https://web.archive.org/web/20241105120830id_/https://upsc.gov.in/sites/default/files/QP-CDSE-II-24-GENERAL-KNOWLEDGE-020924.pdf?utm_source=careers360",
+  "localPath": "research/sources/upsc/cds/2024-II_gk.pdf",
+  "isOfficial": true,
+  "series": "A"
+ },
+ "answerKey": null
+}

@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { prisma, USER_ID } from '../db.js';
 import type { Prisma } from '../generated/prisma/client.js';
 import { accuracy, scoreTest, type Letter } from '../lib/scoring.js';
+import { examSchema } from '../lib/importer.js';
 
 export const api = Router();
 const letter = z.enum(['A', 'B', 'C', 'D']);
@@ -19,7 +20,7 @@ type QWithAll = Prisma.QuestionGetPayload<{ include: typeof questionInclude }>;
 function toDto(q: QWithAll, reveal = false) {
   const st = q.states[0];
   return {
-    id: q.id, year: q.year, number: q.originalQuestionNumber, text: q.questionText,
+    id: q.id, exam: q.exam, year: q.year, number: q.originalQuestionNumber, text: q.questionText,
     options: { A: q.optionA, B: q.optionB, C: q.optionC, D: q.optionD },
     hasFigure: q.hasFigure, extractionNotes: q.extractionNotes, verificationStatus: q.verificationStatus,
     tags: q.topics.map(t => ({
@@ -56,8 +57,8 @@ api.get('/taxonomy', async (_req, res) => {
 });
 
 api.get('/years', async (_req, res) => {
-  const papers = await prisma.examPaper.findMany({ orderBy: { year: 'asc' }, include: { _count: { select: { questions: true } } } });
-  res.json(papers.map(p => ({ id: p.id, year: p.year, paper: p.paper, questions: p._count.questions, totalQuestions: p.totalQuestions })));
+  const papers = await prisma.examPaper.findMany({ orderBy: [{ year: 'asc' }, { exam: 'asc' }], include: { _count: { select: { questions: true } } } });
+  res.json(papers.map(p => ({ id: p.id, exam: p.exam, year: p.year, paper: p.paper, questions: p._count.questions, totalQuestions: p.totalQuestions })));
 });
 
 // ---------- questions ----------
@@ -65,6 +66,8 @@ const listQuery = z.object({
   subjectId: z.preprocess(int, z.number().int().optional()),
   chapterId: z.preprocess(int, z.number().int().optional()),
   topicId: z.preprocess(int, z.number().int().optional()),
+  exam: examSchema.optional().catch(undefined),
+  paperId: z.preprocess(int, z.number().int().optional()),
   year: z.preprocess(int, z.number().int().optional()),
   number: z.preprocess(int, z.number().int().optional()),
   q: z.string().trim().optional(),
@@ -80,6 +83,8 @@ export function buildWhere(f: z.infer<typeof listQuery>): Prisma.QuestionWhereIn
   if (f.topicId) and.push({ topics: { some: { topicId: f.topicId } } });
   else if (f.chapterId) and.push({ topics: { some: { topic: { chapterId: f.chapterId } } } });
   else if (f.subjectId) and.push({ topics: { some: { topic: { chapter: { subjectId: f.subjectId } } } } });
+  if (f.exam) and.push({ exam: f.exam });
+  if (f.paperId) and.push({ examPaperId: f.paperId });
   if (f.year) and.push({ year: f.year });
   if (f.number) and.push({ originalQuestionNumber: f.number });
   if (f.verification) and.push({ verificationStatus: f.verification });
@@ -114,7 +119,7 @@ api.get('/questions', async (req, res) => {
   }
   const rows = await prisma.question.findMany({
     where: ids ? { id: { in: ids } } : where, include: questionInclude,
-    orderBy: [{ year: 'desc' }, { originalQuestionNumber: 'asc' }], skip: ids ? 0 : f.offset, take: f.limit,
+    orderBy: [{ year: 'desc' }, { exam: 'asc' }, { originalQuestionNumber: 'asc' }], skip: ids ? 0 : f.offset, take: f.limit,
   });
   if (ids) rows.sort((a, b) => ids!.indexOf(a.id) - ids!.indexOf(b.id));
   res.json({ total, items: rows.map(r => toDto(r)) });
@@ -222,14 +227,14 @@ api.get('/history', async (req, res) => {
   const take = Math.min(Number(req.query.limit ?? 30), 200);
   const rows = await prisma.attempt.findMany({
     where: { userId: USER_ID }, orderBy: { createdAt: 'desc' }, take,
-    include: { question: { select: { year: true, originalQuestionNumber: true, questionText: true } } },
+    include: { question: { select: { exam: true, year: true, originalQuestionNumber: true, questionText: true } } },
   });
   res.json(rows);
 });
 
 /** Research coverage tracker: what exists in the DB vs. what the source paper contains. */
 api.get('/coverage', async (_req, res) => {
-  const papers = await prisma.examPaper.findMany({ orderBy: { year: 'asc' }, include: { questionPaper: true, answerKey: true } });
+  const papers = await prisma.examPaper.findMany({ orderBy: [{ exam: 'asc' }, { year: 'asc' }], include: { questionPaper: true, answerKey: true } });
   const rows = await Promise.all(papers.map(async p => {
     const base = { examPaperId: p.id };
     const [extracted, official, independent, review, disputed, classified, noted, explained] = await Promise.all([
@@ -243,7 +248,7 @@ api.get('/coverage', async (_req, res) => {
       prisma.question.count({ where: { ...base, explanation: { not: null } } }),
     ]);
     return {
-      year: p.year, paper: p.paper, totalInSource: p.totalQuestions, extracted, verified: official + independent, official, independent,
+      id: p.id, exam: p.exam, year: p.year, paper: p.paper, totalInSource: p.totalQuestions, extracted, verified: official + independent, official, independent,
       awaitingVerification: review, disputed, classified, withExtractionNotes: noted, explained,
       reconciled: extracted === p.totalQuestions, questionPaper: p.questionPaper?.url, answerKey: p.answerKey?.url ?? null,
     };
@@ -257,21 +262,27 @@ api.get('/mocks', async (_req, res) => {
 });
 
 api.post('/mocks', async (req, res) => {
-  const body = z.object({ year: z.number().int().nullish(), size: z.number().int().min(5).max(200).default(125) }).parse(req.body ?? {});
-  let paper = body.year ? await prisma.examPaper.findUnique({ where: { year_paper: { year: body.year, paper: 'I' } } }) : null;
-  if (body.year && !paper) return void res.status(400).json({ error: `no paper for ${body.year}` });
+  const body = z.object({
+    paperId: z.number().int().nullish(), year: z.number().int().nullish(), // year alone = CAPF Paper I (older clients)
+    exam: z.enum(['CAPF', 'CDS-I', 'CDS-II', 'CDS', 'CSE']).nullish(), // 'CDS' = both CDS sittings
+    size: z.number().int().min(5).max(200).default(125),
+  }).parse(req.body ?? {});
+  const full = body.paperId || body.year;
+  let paper = body.paperId ? await prisma.examPaper.findUnique({ where: { id: body.paperId } })
+    : body.year ? await prisma.examPaper.findUnique({ where: { exam_year_paper: { exam: 'CAPF', year: body.year, paper: 'I' } } }) : null;
+  if (full && !paper) return void res.status(400).json({ error: `no such paper` });
   // Mock tests only use questions with a usable answer.
   const pool = await prisma.question.findMany({
-    where: { isDropped: false, correctOption: { not: null }, ...(paper ? { examPaperId: paper.id } : {}) },
+    where: { isDropped: false, correctOption: { not: null }, ...(paper ? { examPaperId: paper.id } : body.exam ? { exam: examWhere(body.exam) } : {}) },
     select: { id: true, originalQuestionNumber: true }, orderBy: { originalQuestionNumber: 'asc' },
   });
   if (pool.length === 0) return void res.status(400).json({ error: 'no answerable questions available yet' });
   const picked = paper ? pool : shuffle(pool).slice(0, body.size);
-  // Mixed mocks use the most recent paper's scheme; full papers use their own year's scheme.
-  paper ??= await prisma.examPaper.findFirst({ orderBy: { year: 'desc' } });
+  // Mixed mocks use the most recent paper's scheme of that exam (CAPF when mixing exams); full papers use their own.
+  paper ??= await prisma.examPaper.findFirst({ where: { exam: examWhere(body.exam ?? 'CAPF') }, orderBy: { year: 'desc' } });
   const mock = await prisma.mockTest.create({ data: {
-    title: body.year ? `Paper I ${body.year} (full paper)` : `Mixed mock — ${picked.length} questions`,
-    year: body.year ?? null, durationMinutes: paper ? Math.round(paper.durationMinutes * picked.length / paper.totalQuestions) : 120,
+    title: full && paper ? `${paperLabel(paper)} (full paper)` : `Mixed ${body.exam ? body.exam + ' ' : ''}mock — ${picked.length} questions`,
+    year: full ? paper!.year : null, durationMinutes: paper ? Math.round(paper.durationMinutes * picked.length / paper.totalQuestions) : 120,
     marksPerQuestion: paper ? paper.maxMarks / paper.totalQuestions : 2, negativeMarkFraction: paper?.negativeMarkFraction ?? 1 / 3,
     questions: { create: picked.map((q, i) => ({ questionId: q.id, position: i + 1 })) },
   } });
@@ -333,8 +344,8 @@ api.get('/mock-attempts/:id', async (req, res) => {
 // ---------- progress backup ----------
 api.get('/backup', async (_req, res) => {
   const [attempts, states, mockAttempts, reports] = await Promise.all([
-    prisma.attempt.findMany({ where: { userId: USER_ID }, include: { question: { select: { year: true, originalQuestionNumber: true } } } }),
-    prisma.userQuestionState.findMany({ where: { userId: USER_ID }, include: { question: { select: { year: true, originalQuestionNumber: true } } } }),
+    prisma.attempt.findMany({ where: { userId: USER_ID }, include: { question: { select: { exam: true, year: true, originalQuestionNumber: true } } } }),
+    prisma.userQuestionState.findMany({ where: { userId: USER_ID }, include: { question: { select: { exam: true, year: true, originalQuestionNumber: true } } } }),
     prisma.mockAttempt.findMany({ where: { userId: USER_ID } }),
     prisma.errorReport.findMany(),
   ]);
@@ -342,23 +353,24 @@ api.get('/backup', async (_req, res) => {
   res.json({ version: 1, exportedAt: new Date(), attempts, states, mockAttempts, reports });
 });
 
-/** Restores attempts + flags. Questions are matched by (year, original number), so a backup survives a DB rebuild. */
+/** Restores attempts + flags. Questions are matched by (exam, year, original number), so a backup survives a DB rebuild. */
 api.post('/backup/restore', async (req, res) => {
   const body = z.object({ version: z.literal(1), attempts: z.array(z.any()), states: z.array(z.any()) }).parse(req.body);
-  const qs = await prisma.question.findMany({ select: { id: true, year: true, originalQuestionNumber: true } });
-  const key = (y: number, n: number) => `${y}-${n}`;
-  const idOf = new Map(qs.map(q => [key(q.year, q.originalQuestionNumber), q.id]));
+  const qs = await prisma.question.findMany({ select: { id: true, exam: true, year: true, originalQuestionNumber: true } });
+  // Backups made before CDS was added have no exam: those are CAPF.
+  const key = (q: { exam?: string; year: number; originalQuestionNumber: number }) => `${q.exam ?? 'CAPF'}-${q.year}-${q.originalQuestionNumber}`;
+  const idOf = new Map(qs.map(q => [key(q), q.id]));
   let restoredAttempts = 0, restoredStates = 0, skipped = 0;
   await prisma.$transaction(async tx => {
     await tx.attempt.deleteMany({ where: { userId: USER_ID } });
     await tx.userQuestionState.deleteMany({ where: { userId: USER_ID } });
     for (const a of body.attempts) {
-      const qid = idOf.get(key(a.question.year, a.question.originalQuestionNumber)); if (!qid) { skipped++; continue; }
+      const qid = idOf.get(key(a.question)); if (!qid) { skipped++; continue; }
       await tx.attempt.create({ data: { userId: USER_ID, questionId: qid, selectedOption: a.selectedOption, isCorrect: a.isCorrect, revealed: a.revealed, timeSpentSec: a.timeSpentSec, mode: a.mode, createdAt: new Date(a.createdAt) } });
       restoredAttempts++;
     }
     for (const s of body.states) {
-      const qid = idOf.get(key(s.question.year, s.question.originalQuestionNumber)); if (!qid) { skipped++; continue; }
+      const qid = idOf.get(key(s.question)); if (!qid) { skipped++; continue; }
       await tx.userQuestionState.create({ data: {
         userId: USER_ID, questionId: qid, attemptsCount: s.attemptsCount, correctCount: s.correctCount, lastSelected: s.lastSelected, lastIsCorrect: s.lastIsCorrect,
         lastAttemptAt: s.lastAttemptAt ? new Date(s.lastAttemptAt) : null, bookmarked: s.bookmarked, markedForRevision: s.markedForRevision, markedForReview: s.markedForReview,
@@ -368,6 +380,11 @@ api.post('/backup/restore', async (req, res) => {
   }, { timeout: 120_000 });
   res.json({ restoredAttempts, restoredStates, skipped });
 });
+
+const examWhere = (e: string) => (e === 'CDS' ? { startsWith: 'CDS-' } : e);
+
+export const paperLabel = (p: { exam: string; year: number; paper: string }) =>
+  p.exam === 'CAPF' ? `CAPF ${p.year} Paper ${p.paper}` : `${p.exam.replace('-', ' ')} ${p.year} ${p.paper}`;
 
 function shuffle<T>(a: T[]): T[] {
   const r = [...a];

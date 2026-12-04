@@ -1,0 +1,28 @@
+{
+ "exam": "CSE",
+ "year": 2025,
+ "paper": "GS-I",
+ "title": "General Studies Paper I",
+ "totalQuestions": 100,
+ "maxMarks": 200,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "Civil Services (Preliminary) Examination 2025 (25 May 2025), General Studies Paper I, booklet Series A (LVPK-O-PSO). 100 questions, 200 marks, two hours, one-third negative marking. Answers are from the official UPSC answer key (Series A, none dropped). The key had already been downloaded when the questions were transcribed; the maintainer's own answers were recorded and compared with it, and the disagreements are noted on each question.",
+ "questionPaper": {
+  "title": "UPSC Civil Services (Preliminary) Examination 2025: General Studies Paper I, Series A (LVPK-O-PSO)",
+  "url": "https://www.upsc.gov.in/uploads/2026/07/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/upsc/cse/2025_gs1.pdf",
+  "isOfficial": true,
+  "series": "A"
+ },
+ "answerKey": {
+  "title": "UPSC Civil Services (Preliminary) Examination 2025: General Studies Paper I answer key (Series A)",
+  "url": "https://www.upsc.gov.in/uploads/2026/05/AnsKeyCivilServicesP-Exam-2025-GeneralStudies-I-130526.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/upsc/cse/2025_gs1_answerkey.pdf",
+  "isOfficial": true,
+  "series": "A"
+ }
+}

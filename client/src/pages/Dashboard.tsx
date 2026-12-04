@@ -1,6 +1,7 @@
 import { Link } from 'react-router';
 import { Bar, BarChart, CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis, Legend } from 'recharts';
 import { useApi } from '../hooks';
+import { paperName } from '../api';
 
 export type Row = { id: number; name: string; parent?: string; total: number; attempted: number; correct: number; incorrect: number; accuracy: number };
 export type Stats = {
@@ -9,16 +10,16 @@ export type Stats = {
   daily: { date: string; attempted: number; correct: number; accuracy: number }[]; yearDistribution: { year: number; count: number }[];
   revision: { marked: number; nowCorrect: number };
 };
-type Hist = { id: number; createdAt: string; selectedOption: string | null; isCorrect: boolean | null; mode: string | null; question: { year: number; originalQuestionNumber: number; questionText: string } };
+type Hist = { id: number; createdAt: string; selectedOption: string | null; isCorrect: boolean | null; mode: string | null; question: { exam?: string; year: number; originalQuestionNumber: number; questionText: string } };
 
 const axis = { stroke: 'var(--muted)', fontSize: 12 };
 const tip = { contentStyle: { background: 'var(--surface)', border: '1px solid var(--line)', borderRadius: 6, color: 'var(--ink)' } };
 
-export function ChartPanel({ title, children, empty }: { title: string; children: React.ReactElement; empty?: boolean }) {
+export function ChartPanel({ title, children, empty, height }: { title: string; children: React.ReactElement; empty?: boolean; height?: number }) {
   return (
     <section className="panel p-4">
       <h2 className="h2 mb-3">{title}</h2>
-      {empty ? <p className="grid h-56 place-items-center text-sm text-muted">No data yet.</p> : <div className="h-56"><ResponsiveContainer>{children}</ResponsiveContainer></div>}
+      {empty ? <p className="grid h-56 place-items-center text-sm text-muted">No data yet.</p> : <div className="h-56" style={height ? { height } : undefined}><ResponsiveContainer>{children}</ResponsiveContainer></div>}
     </section>
   );
 }
@@ -52,10 +53,11 @@ export default function Dashboard() {
       <p className="-mt-3 text-xs text-muted">Accuracy uses your latest answer to each question. Across every attempt you have ever made it is {s.historicalAccuracy}%.</p>
 
       <div className="grid gap-4 lg:grid-cols-2">
-        <ChartPanel title="Subject-wise performance" empty={!subjects.some(x => x.attempted)}>
-          <BarChart data={subjects} layout="vertical" margin={{ left: 40 }}>
+        {/* one row per subject: interval={0} stops Recharts from skipping labels, which misaligned names with bars */}
+        <ChartPanel title="Subject-wise performance" empty={!subjects.some(x => x.attempted)} height={Math.max(224, subjects.length * 30 + 60)}>
+          <BarChart data={subjects} layout="vertical" margin={{ left: 8, right: 8 }}>
             <CartesianGrid horizontal={false} stroke="var(--line)" />
-            <XAxis type="number" {...axis} allowDecimals={false} /><YAxis type="category" dataKey="name" {...axis} width={120} />
+            <XAxis type="number" {...axis} allowDecimals={false} /><YAxis type="category" dataKey="name" {...axis} width={170} interval={0} />
             <Tooltip {...tip} /><Legend />
             <Bar isAnimationActive={false} dataKey="correct" name="Correct" stackId="a" fill="var(--correct)" />
             <Bar isAnimationActive={false} dataKey="incorrect" name="Incorrect" stackId="a" fill="var(--wrong)" />
@@ -108,7 +110,7 @@ export default function Dashboard() {
               {hist.map(h => (
                 <li key={h.id} className="flex gap-3 py-2">
                   <span className={`w-16 shrink-0 font-medium ${h.isCorrect ? 'text-correct' : h.isCorrect === false ? 'text-wrong' : 'text-muted'}`}>{h.isCorrect ? 'Correct' : h.isCorrect === false ? 'Wrong' : 'Viewed'}</span>
-                  <span className="min-w-0 flex-1 truncate">{h.question.year} Q{h.question.originalQuestionNumber}: {h.question.questionText}</span>
+                  <span className="min-w-0 flex-1 truncate">{paperName(h.question.exam, h.question.year)} Q{h.question.originalQuestionNumber}: {h.question.questionText}</span>
                   <time className="shrink-0 text-muted" dateTime={h.createdAt}>{new Date(h.createdAt).toLocaleDateString()}</time>
                 </li>
               ))}

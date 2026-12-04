@@ -26,6 +26,19 @@ function Item({ to, children }: { to: string; children: React.ReactNode }) {
   );
 }
 
+function ThemeToggle() {
+  const [dark, setDark] = useState(document.documentElement.dataset.theme === 'dark');
+  const toggle = () => {
+    const t = dark ? 'light' : 'dark';
+    document.documentElement.dataset.theme = t; localStorage.setItem('theme', t); setDark(!dark);
+  };
+  return (
+    <button className="btn text-sm" onClick={toggle} aria-pressed={dark} title={dark ? 'Switch to light mode' : 'Switch to dark mode'}>
+      <span aria-hidden="true">{dark ? '☀' : '☾'}</span> {dark ? 'Light mode' : 'Dark mode'}
+    </button>
+  );
+}
+
 function Group({ title, children }: { title: string; children: React.ReactNode }) {
   return <div className="mt-5"><p className="mb-1 px-2.5 text-xs font-semibold text-muted">{title}</p>{children}</div>;
 }
@@ -37,7 +50,7 @@ export default function Layout() {
   const loc = useLocation();
 
   const nav = (
-    <nav className="h-full overflow-y-auto px-3 pb-8" onClick={e => (e.target as HTMLElement).closest('a') && setOpen(false)}>
+    <nav className="min-h-0 flex-1 overflow-y-auto px-3 pb-8" onClick={e => (e.target as HTMLElement).closest('a') && setOpen(false)}>
       <Group title="Overview"><Item to="/">Dashboard</Item><Item to="/search">Search</Item></Group>
       <Group title="Question bank">
         {subjects?.map(s => (
@@ -69,14 +82,16 @@ export default function Layout() {
 
   return (
     <div className="min-h-screen lg:grid lg:grid-cols-[17rem_1fr]">
-      <header className="sticky top-0 z-30 flex items-center gap-3 border-b border-line bg-paper/95 px-4 py-3 backdrop-blur lg:hidden">
+      <header className="sticky top-0 z-30 flex h-14 items-center gap-3 border-b border-line bg-paper/95 px-4 backdrop-blur lg:hidden">
         <button className="btn" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="sidebar">Menu</button>
         <span className="font-semibold">CAPF PYQ Master</span>
+        <span className="ml-auto"><ThemeToggle /></span>
       </header>
-      <aside id="sidebar" className={`${open ? 'fixed inset-0 top-[57px] z-20 block bg-paper' : 'hidden'} lg:sticky lg:top-0 lg:block lg:h-screen lg:border-r lg:border-line`}>
-        <div className="hidden px-5 pb-1 pt-5 lg:block">
+      <aside id="sidebar" className={`${open ? 'fixed inset-x-0 bottom-0 top-14 z-20 flex flex-col bg-paper' : 'hidden'} lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:border-r lg:border-line`}>
+        <div className="hidden shrink-0 px-5 pb-1 pt-5 lg:block">
           <p className="text-lg font-semibold leading-tight">CAPF PYQ Master</p>
-          <p className="text-xs text-muted">UPSC CAPF (AC) Paper I, 2016–2026</p>
+          <p className="text-xs text-muted">CAPF Paper I, CDS GK and CSE Prelims GS I</p>
+          <div className="mt-3"><ThemeToggle /></div>
         </div>
         {nav}
       </aside>

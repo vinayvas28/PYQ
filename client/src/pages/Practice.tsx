@@ -1,17 +1,18 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { api, type Question, type QState, type Subject } from '../api';
+import { api, EXAMS, examLabel, paperName, type PaperRow, type Question, type QState, type Subject } from '../api';
 import { useApi } from '../hooks';
 import QuestionCard from '../components/QuestionCard';
 
 const PROGRESS = [['all', 'All'], ['unattempted', 'Unattempted'], ['attempted', 'Attempted'], ['correct', 'Correct'], ['incorrect', 'Incorrect'], ['bookmarked', 'Bookmarked'], ['revision', 'Revision list'], ['review', 'Marked for review']] as const;
 const VERIF = [['', 'Any status'], ['OFFICIALLY_VERIFIED', 'Officially verified'], ['INDEPENDENTLY_VERIFIED', 'Independently verified'], ['NEEDS_REVIEW', 'Needs review'], ['DISPUTED', 'Disputed']] as const;
-const FILTER_KEYS = ['subjectId', 'chapterId', 'topicId', 'year', 'number', 'q', 'progress', 'verification', 'random', 'limit'];
+const FILTER_KEYS = ['subjectId', 'chapterId', 'topicId', 'exam', 'paperId', 'year', 'number', 'q', 'progress', 'verification', 'random', 'limit'];
 
 export default function Practice({ search = false }: { search?: boolean }) {
   const [params, setParams] = useSearchParams();
   const { data: tax } = useApi<Subject[]>('/taxonomy');
-  const { data: years } = useApi<{ year: number }[]>('/years');
+  const { data: papers } = useApi<PaperRow[]>('/years');
+  const years = [...new Set((papers ?? []).map(p => p.year))];
   const query = useMemo(() => {
     const p = new URLSearchParams();
     for (const k of FILTER_KEYS) { const v = params.get(k); if (v) p.set(k, v); }
@@ -25,7 +26,7 @@ export default function Practice({ search = false }: { search?: boolean }) {
   const [text, setText] = useState(params.get('q') ?? '');
 
   useEffect(() => {
-    if (search && !params.get('q') && !params.get('year') && !params.get('subjectId') && !params.get('number')) { setItems([]); setTotal(0); return; }
+    if (search && !params.get('q') && !params.get('year') && !params.get('exam') && !params.get('paperId') && !params.get('subjectId') && !params.get('number')) { setItems([]); setTotal(0); return; }
     setItems(undefined); setErr(undefined); setI(0);
     api.get<{ total: number; items: Question[] }>(`/questions?${query}`).then(r => { setItems(r.items); setTotal(r.total); }, e => setErr(e.message));
   }, [query, search]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -53,7 +54,10 @@ export default function Practice({ search = false }: { search?: boolean }) {
           <input id="q" className="field" placeholder="Search question text, topic, chapter or subject" value={text} onChange={e => setText(e.target.value)} />
           <button className="btn" type="submit">Search</button>
         </div>
-        <Select label="Year" value={params.get('year') ?? ''} onChange={v => set('year', v)} options={[['', 'All years'], ...(years ?? []).map(y => [String(y.year), String(y.year)] as const)]} />
+        <Select label="Exam" value={params.get('exam') ?? ''} onChange={v => set('exam', v)} options={[['', 'All exams'], ...EXAMS.map(e => [e, examLabel(e)] as const)]} />
+        <Select label="Year" value={params.get('year') ?? ''} onChange={v => set('year', v)} options={[['', 'All years'], ...years.map(y => [String(y), String(y)] as const)]} />
+        {params.get('paperId') && <button type="button" className="btn text-sm" onClick={() => { const p = new URLSearchParams(params); p.delete('paperId'); p.delete('title'); setParams(p); }}>
+          Clear paper: {(() => { const pp = papers?.find(p => String(p.id) === params.get('paperId')); return pp ? paperName(pp.exam, pp.year) : '…'; })()}</button>}
         <label className="flex items-center gap-2 text-sm"><span className="sr-only">Question number</span>
           <input className="field" inputMode="numeric" placeholder="Question no." defaultValue={params.get('number') ?? ''} onBlur={e => set('number', e.target.value.replace(/\D/g, ''))} />
         </label>

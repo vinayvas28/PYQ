@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react';
-import { api, STATUS_LABEL, type Letter, type Subject, type Verification } from '../api';
+import { api, EXAMS, paperName, STATUS_LABEL, type Letter, type Subject, type Verification } from '../api';
 import { useApi } from '../hooks';
 import { StatusBadge } from '../components/QuestionCard';
 
-type QueueItem = { id: number; year: number; originalQuestionNumber: number; questionText: string; verificationStatus: Verification; explanation: string | null; extractionNotes: string | null; reports: { id: number; message: string }[] };
-type Full = { id: number; year: number; originalQuestionNumber: number; questionText: string; optionA: string; optionB: string; optionC: string; optionD: string; correctOption: Letter | null; isDropped: boolean; explanation: string | null; answerSource: string | null; verificationStatus: Verification; extractionNotes: string | null; hasFigure: boolean; topics: { topicId: number }[]; verifications: { id: number; createdAt: string; answer: string | null; status: Verification; method: string; notes: string | null }[]; reports: { id: number; message: string; resolved: boolean }[] };
+type QueueItem = { id: number; exam: string; year: number; originalQuestionNumber: number; questionText: string; verificationStatus: Verification; explanation: string | null; extractionNotes: string | null; reports: { id: number; message: string }[] };
+type Full = { id: number; exam: string; year: number; originalQuestionNumber: number; questionText: string; optionA: string; optionB: string; optionC: string; optionD: string; correctOption: Letter | null; isDropped: boolean; explanation: string | null; answerSource: string | null; verificationStatus: Verification; extractionNotes: string | null; hasFigure: boolean; topics: { topicId: number }[]; verifications: { id: number; createdAt: string; answer: string | null; status: Verification; method: string; notes: string | null }[]; reports: { id: number; message: string; resolved: boolean }[] };
 
 const TABS = ['Review queue', 'Add question', 'Import', 'Export', 'Duplicates'] as const;
 
@@ -40,7 +40,7 @@ function Queue({ onEdit }: { onEdit: (id: number) => void }) {
     <ul className="panel divide-y divide-line">
       {data.map(q => (
         <li key={q.id} className="flex flex-wrap items-start gap-3 p-3 text-sm">
-          <span className="w-24 shrink-0 font-medium">{q.year} Q{q.originalQuestionNumber}</span>
+          <span className="w-24 shrink-0 font-medium">{paperName(q.exam, q.year)} Q{q.originalQuestionNumber}</span>
           <div className="min-w-0 flex-1">
             <p className="truncate">{q.questionText}</p>
             <p className="mt-1 flex flex-wrap gap-2 text-xs text-muted">
@@ -60,10 +60,10 @@ function Queue({ onEdit }: { onEdit: (id: number) => void }) {
 function Editor({ id, onDone }: { id: number | null; onDone: () => void }) {
   const { data: tax } = useApi<Subject[]>('/taxonomy');
   const { data: q, error } = useApi<Full>(id ? `/admin/questions/${id}` : null);
-  const [f, setF] = useState({ year: '', number: '', questionText: '', optionA: '', optionB: '', optionC: '', optionD: '', correctOption: '' as Letter | '', isDropped: false, explanation: '', answerSource: '', verificationStatus: 'NEEDS_REVIEW' as Verification, extractionNotes: '', hasFigure: false, topicIds: [] as number[] });
+  const [f, setF] = useState({ exam: 'CAPF', year: '', number: '', questionText: '', optionA: '', optionB: '', optionC: '', optionD: '', correctOption: '' as Letter | '', isDropped: false, explanation: '', answerSource: '', verificationStatus: 'NEEDS_REVIEW' as Verification, extractionNotes: '', hasFigure: false, topicIds: [] as number[] });
   const [msg, setMsg] = useState<{ ok: boolean; text: string }>();
   useEffect(() => {
-    if (q) setF({ year: String(q.year), number: String(q.originalQuestionNumber), questionText: q.questionText, optionA: q.optionA, optionB: q.optionB, optionC: q.optionC, optionD: q.optionD, correctOption: q.correctOption ?? '', isDropped: q.isDropped, explanation: q.explanation ?? '', answerSource: q.answerSource ?? '', verificationStatus: q.verificationStatus, extractionNotes: q.extractionNotes ?? '', hasFigure: q.hasFigure, topicIds: q.topics.map(t => t.topicId) });
+    if (q) setF({ exam: q.exam, year: String(q.year), number: String(q.originalQuestionNumber), questionText: q.questionText, optionA: q.optionA, optionB: q.optionB, optionC: q.optionC, optionD: q.optionD, correctOption: q.correctOption ?? '', isDropped: q.isDropped, explanation: q.explanation ?? '', answerSource: q.answerSource ?? '', verificationStatus: q.verificationStatus, extractionNotes: q.extractionNotes ?? '', hasFigure: q.hasFigure, topicIds: q.topics.map(t => t.topicId) });
   }, [q]);
   if (error) return <p role="alert" className="text-wrong">{error}</p>;
   const set = <K extends keyof typeof f>(k: K, v: (typeof f)[K]) => setF(s => ({ ...s, [k]: v }));
@@ -74,7 +74,7 @@ function Editor({ id, onDone }: { id: number | null; onDone: () => void }) {
     const body = { ...f, correctOption: f.correctOption || null, explanation: f.explanation || null, answerSource: f.answerSource || null, extractionNotes: f.extractionNotes || null };
     try {
       if (id) await api.put(`/admin/questions/${id}`, body);
-      else await api.post('/admin/questions', { ...body, year: Number(f.year), number: Number(f.number) });
+      else await api.post('/admin/questions', { ...body, exam: f.exam, year: Number(f.year), number: Number(f.number) });
       setMsg({ ok: true, text: 'Saved.' });
     } catch (x) { setMsg({ ok: false, text: (x as Error).message }); }
   };
@@ -90,7 +90,8 @@ function Editor({ id, onDone }: { id: number | null; onDone: () => void }) {
     <form className="panel space-y-3 p-5" onSubmit={save}>
       <h2 className="h2">{id ? `Edit question ${id}` : 'Add a question'}</h2>
       {!id && <p className="text-sm text-muted">Only add questions transcribed from an original paper. The year's paper must already be imported (it carries the source documents).</p>}
-      <div className="grid grid-cols-2 gap-3 sm:w-80">
+      <div className="grid grid-cols-3 gap-3 sm:w-[30rem]">
+        <label className="text-sm"><span className="font-medium">Exam</span><select className="field mt-1" value={f.exam} disabled={!!id} onChange={e => set('exam', e.target.value)}>{EXAMS.map(x => <option key={x}>{x}</option>)}</select></label>
         <label className="text-sm"><span className="font-medium">Year</span><input className="field mt-1" value={f.year} disabled={!!id} onChange={e => set('year', e.target.value)} required /></label>
         <label className="text-sm"><span className="font-medium">Original Q no.</span><input className="field mt-1" value={f.number} disabled={!!id} onChange={e => set('number', e.target.value)} required /></label>
       </div>
@@ -137,6 +138,7 @@ function Editor({ id, onDone }: { id: number | null; onDone: () => void }) {
 function Importer() {
   const [result, setResult] = useState<{ ok: boolean; text: string }>();
   const [year, setYear] = useState('');
+  const [exam, setExam] = useState('CAPF');
   const run = async (fn: () => Promise<{ imported: number }>) => {
     setResult(undefined);
     try { const r = await fn(); setResult({ ok: true, text: `Imported ${r.imported} questions.` }); }
@@ -146,15 +148,16 @@ function Importer() {
     <div className="space-y-4">
       <section className="panel p-5">
         <h2 className="h2">Import a paper (JSON)</h2>
-        <p className="mt-1 text-sm text-muted">One file per year in the format described in DATA_IMPORT_GUIDE.md. The whole file is rejected if any question fails validation.</p>
+        <p className="mt-1 text-sm text-muted">One file per paper (sitting) in the format described in DATA_IMPORT_GUIDE.md. The whole file is rejected if any question fails validation.</p>
         <input className="mt-3 text-sm" type="file" accept=".json,application/json" aria-label="Paper JSON file" onChange={e => { const file = e.target.files?.[0]; if (file) run(async () => api.post('/admin/import/json', JSON.parse(await file.text()))); }} />
       </section>
       <section className="panel p-5">
         <h2 className="h2">Import questions (CSV)</h2>
         <p className="mt-1 text-sm text-muted">Adds or updates questions in a year whose paper JSON is already imported. Columns: number, question, option_a…option_d, answer, dropped, status, answer_source, explanation, topics (slugs separated by ;), notes, has_figure.</p>
         <div className="mt-3 flex flex-wrap items-center gap-2">
+          <select className="field w-28" value={exam} onChange={e => setExam(e.target.value)} aria-label="Exam">{EXAMS.map(x => <option key={x}>{x}</option>)}</select>
           <input className="field w-28" placeholder="Year" value={year} onChange={e => setYear(e.target.value)} aria-label="Year" />
-          <input className="text-sm" type="file" accept=".csv,text/csv" aria-label="CSV file" disabled={!year} onChange={e => { const file = e.target.files?.[0]; if (file) run(async () => api.post('/admin/import/csv', { year: Number(year), csv: await file.text() })); }} />
+          <input className="text-sm" type="file" accept=".csv,text/csv" aria-label="CSV file" disabled={!year} onChange={e => { const file = e.target.files?.[0]; if (file) run(async () => api.post('/admin/import/csv', { exam, year: Number(year), csv: await file.text() })); }} />
         </div>
       </section>
       {result && <pre role="alert" className={`panel whitespace-pre-wrap p-4 text-sm ${result.ok ? 'text-correct' : 'text-wrong'}`}>{result.text}</pre>}
@@ -173,13 +176,13 @@ function Exporter() {
 }
 
 function Duplicates({ onEdit }: { onEdit: (id: number) => void }) {
-  const { data } = useApi<{ id: number; year: number; originalQuestionNumber: number; questionText: string }[][]>('/admin/duplicates');
+  const { data } = useApi<{ id: number; exam: string; year: number; originalQuestionNumber: number; questionText: string }[][]>('/admin/duplicates');
   if (!data) return <p className="text-muted">Checking…</p>;
   if (!data.length) return <p className="text-muted">No duplicate question texts found.</p>;
   return (
     <ul className="space-y-3">{data.map((g, i) => (
       <li key={i} className="panel p-4 text-sm"><p className="mb-2 font-serif">{g[0].questionText}</p>
-        <div className="flex flex-wrap gap-2">{g.map(q => <button key={q.id} className="btn" onClick={() => onEdit(q.id)}>{q.year} Q{q.originalQuestionNumber}</button>)}</div></li>
+        <div className="flex flex-wrap gap-2">{g.map(q => <button key={q.id} className="btn" onClick={() => onEdit(q.id)}>{paperName(q.exam, q.year)} Q{q.originalQuestionNumber}</button>)}</div></li>
     ))}</ul>
   );
 }

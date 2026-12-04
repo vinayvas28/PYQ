@@ -29,9 +29,14 @@ export const questionSchema = z.object({
   hasFigure: z.boolean().default(false),
 });
 
+export const EXAMS = ['CAPF', 'CDS-I', 'CDS-II', 'CSE'] as const;
+export const examSchema = z.enum(EXAMS);
+
 export const paperFileSchema = z.object({
+  exam: examSchema.default('CAPF'),
   year: z.number().int().min(2000).max(2100),
   paper: z.string().default('I'),
+  title: z.string().trim().min(1).default('General Ability and Intelligence'),
   totalQuestions: z.number().int().positive(),
   maxMarks: z.number().positive(),
   durationMinutes: z.number().int().positive().default(120),
@@ -97,18 +102,18 @@ export async function importPaper(prisma: PrismaClient, raw: unknown): Promise<I
     const qp = await upsertSource(db, d.year, 'QUESTION_PAPER', d.questionPaper);
     const ak = d.answerKey ? await upsertSource(db, d.year, 'ANSWER_KEY', d.answerKey) : null;
     const paperData = {
-      totalQuestions: d.totalQuestions, maxMarks: d.maxMarks, durationMinutes: d.durationMinutes,
+      title: d.title, totalQuestions: d.totalQuestions, maxMarks: d.maxMarks, durationMinutes: d.durationMinutes,
       negativeMarkFraction: d.negativeMarkFraction, series: d.series ?? null, notes: d.notes ?? null,
       questionPaperId: qp.id, answerKeyId: ak?.id ?? null,
     };
     const paper = await tx.examPaper.upsert({
-      where: { year_paper: { year: d.year, paper: d.paper } },
-      create: { year: d.year, paper: d.paper, ...paperData }, update: paperData,
+      where: { exam_year_paper: { exam: d.exam, year: d.year, paper: d.paper } },
+      create: { exam: d.exam, year: d.year, paper: d.paper, ...paperData }, update: paperData,
     });
 
     for (const q of d.questions) {
       const fields = {
-        year: d.year, questionText: q.text, optionA: q.options.A, optionB: q.options.B, optionC: q.options.C, optionD: q.options.D,
+        exam: d.exam, year: d.year, questionText: q.text, optionA: q.options.A, optionB: q.options.B, optionC: q.options.C, optionD: q.options.D,
         correctOption: q.answer, isDropped: q.dropped, explanation: q.explanation ?? null, answerSource: q.answerSource ?? null,
         verificationStatus: q.status, extractionNotes: q.notes ?? null, hasFigure: q.hasFigure,
       };

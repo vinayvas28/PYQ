@@ -89,9 +89,10 @@ model SourceDocument {
   @@unique([url])
 }
 
-/// One sitting of Paper I in one year, with its own marking scheme (never hardcoded app-wide).
+/// One sitting of one exam paper (CAPF Paper I, CDS-I GK, CDS-II GK), with its own marking scheme (never hardcoded app-wide).
 model ExamPaper {
   id                   Int             @id @default(autoincrement())
+  exam                 String          @default("CAPF") // CAPF | CDS-I | CDS-II
   year                 Int
   paper                String          @default("I")
   title                String          @default("General Ability and Intelligence")
@@ -107,13 +108,14 @@ model ExamPaper {
   notes                String?
   questions            Question[]
 
-  @@unique([year, paper])
+  @@unique([exam, year, paper])
 }
 
 model Question {
   id                     Int                @id @default(autoincrement())
   examPaperId            Int
   examPaper              ExamPaper          @relation(fields: [examPaperId], references: [id], onDelete: Restrict)
+  exam                   String             @default("CAPF") // copied from the paper, like year
   year                   Int
   originalQuestionNumber Int
   questionText           String
@@ -141,6 +143,7 @@ model Question {
 
   @@unique([examPaperId, originalQuestionNumber])
   @@index([year])
+  @@index([exam])
   @@index([verificationStatus])
 }
 

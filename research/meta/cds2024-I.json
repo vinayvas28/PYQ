@@ -1,0 +1,28 @@
+{
+ "exam": "CDS-I",
+ "year": 2024,
+ "paper": "GK",
+ "title": "General Knowledge",
+ "totalQuestions": 120,
+ "maxMarks": 100,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "CDS Examination (I) 2024, General Knowledge, booklet Series A (SRSU-S-GKL). 120 questions, 100 marks; one-third of a question's marks deducted per wrong answer (instruction 10 on the cover). Official final key: Q55 dropped.",
+ "questionPaper": {
+  "title": "UPSC CDS Examination (I) 2024: General Knowledge (Series A)",
+  "url": "https://upsc.gov.in/sites/default/files/QP_CDSI2024_GENERAL-KNOWLEDGE_22042024.pdf",
+  "archiveUrl": "https://web.archive.org/web/20240426102410id_/https://upsc.gov.in/sites/default/files/QP_CDSI2024_GENERAL-KNOWLEDGE_22042024.pdf",
+  "localPath": "research/sources/upsc/cds/2024-I_gk.pdf",
+  "isOfficial": true,
+  "series": "A"
+ },
+ "answerKey": {
+  "title": "UPSC CDS Examination (I) 2024: General Knowledge final answer key (Series A)",
+  "url": "https://upsc.gov.in/sites/default/files/AnsKey-CDS-I-2024-GeneralKnowledge-130125.pdf",
+  "archiveUrl": "https://web.archive.org/web/20250113223403id_/https://upsc.gov.in/sites/default/files/AnsKey-CDS-I-2024-GeneralKnowledge-130125.pdf",
+  "localPath": "research/sources/upsc/cds/2024-I_gk_answerkey.pdf",
+  "isOfficial": true,
+  "series": "A"
+ }
+}

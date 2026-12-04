@@ -1,0 +1,21 @@
+{
+ "exam": "CDS-II",
+ "year": 2026,
+ "paper": "GK",
+ "title": "General Knowledge",
+ "totalQuestions": 120,
+ "maxMarks": 100,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "CDS Examination (II) 2026, General Knowledge, booklet Series A (BFVS-S-LKG). 120 questions, 100 marks; one-third of a question's marks deducted per wrong answer (instruction 10 on the cover). UPSC publishes CDS answer keys only after the final result, so answers are provisional.",
+ "questionPaper": {
+  "title": "UPSC CDS Examination (II) 2026: General Knowledge (Series A)",
+  "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+  "archiveUrl": null,
+  "localPath": "research/sources/upsc/cds/2026-II_gk.pdf",
+  "isOfficial": true,
+  "series": "A"
+ },
+ "answerKey": null
+}

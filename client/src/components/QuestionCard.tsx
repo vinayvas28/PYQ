@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { api, STATUS_LABEL, type Letter, type Question, type QState, type Reveal } from '../api';
+import { api, paperName, STATUS_LABEL, type Letter, type Question, type QState, type Reveal } from '../api';
 
 const LETTERS: Letter[] = ['A', 'B', 'C', 'D'];
 
@@ -77,7 +77,7 @@ export default function QuestionCard({ q, index, total, mode, onPrev, onNext, on
       <header className="mb-4 flex flex-wrap items-start justify-between gap-3 text-sm">
         <div>
           <p id={`q-${q.id}`} className="font-semibold">
-            {q.year}, Question {q.number}{index !== undefined && total ? <span className="font-normal text-muted"> ({index + 1} of {total})</span> : null}
+            {paperName(q.exam, q.year)}, Question {q.number}{index !== undefined && total ? <span className="font-normal text-muted"> ({index + 1} of {total})</span> : null}
           </p>
           {primary && <p className="text-muted">{primary.subject} › {primary.chapter} › {primary.topic}</p>}
           {q.tags.length > 1 && <p className="text-xs text-muted">Also: {q.tags.filter(t => t !== primary).map(t => t.topic).join(', ')}</p>}

@@ -1,0 +1,21 @@
+{
+ "exam": "CDS-I",
+ "year": 2025,
+ "paper": "GK",
+ "title": "General Knowledge",
+ "totalQuestions": 120,
+ "maxMarks": 100,
+ "durationMinutes": 120,
+ "negativeMarkFraction": 0.3333333333333333,
+ "series": "A",
+ "notes": "CDS Examination (I) 2025, General Knowledge, booklet Series A (CEBN-S-GKL). 120 questions, 100 marks; one-third of a question's marks deducted per wrong answer (instruction 10 on the cover). No official UPSC final answer key located yet, so answers are provisional.",
+ "questionPaper": {
+  "title": "UPSC CDS Examination (I) 2025: General Knowledge (Series A)",
+  "url": "https://upsc.gov.in/sites/default/files/QP-CDSE-I-25-GENERAL-KNOWLEDGE-150425.pdf",
+  "archiveUrl": "https://web.archive.org/web/20250417162700id_/https://upsc.gov.in/sites/default/files/QP-CDSE-I-25-GENERAL-KNOWLEDGE-150425.pdf",
+  "localPath": "research/sources/upsc/cds/2025-I_gk.pdf",
+  "isOfficial": true,
+  "series": "A"
+ },
+ "answerKey": null
+}
